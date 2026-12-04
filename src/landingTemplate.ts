@@ -21,10 +21,19 @@ body {
 }
 
 html {
-  background-size: auto 100%;
+  background-color: #0b0b14;
+  background-image:
+    radial-gradient(ellipse 60% 50% at 15% 10%, rgb(138 90 171 / 55%) 0%, transparent 70%),
+    radial-gradient(ellipse 55% 45% at 85% 20%, rgb(56 189 248 / 35%) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 55% at 50% 100%, rgb(236 72 153 / 30%) 0%, transparent 70%),
+    linear-gradient(160deg, #0b0b14 0%, #12101f 50%, #0a1220 100%);
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+html.custom-background {
   box-shadow: inset 0 0 0 2000px rgb(0 0 0 / 60%);
 }
 
@@ -170,7 +179,9 @@ button:active {
 `;
 
 export function landingTemplate(manifest: CustomManifest) {
-  const background = manifest.background || 'https://dl.strem.io/addon-background.jpg';
+  const htmlBackgroundAttributes = manifest.background
+    ? ` class="custom-background" style="background-image: url(${manifest.background});"`
+    : '';
   const logo = manifest.logo || 'https://dl.strem.io/addon-logo.png';
   const contactHTML = manifest.contactEmail
     ? `<div class="contact">
@@ -248,7 +259,7 @@ export function landingTemplate(manifest: CustomManifest) {
 
   return `
   <!DOCTYPE html>
-  <html style="background-image: url(${background});" lang="en">
+  <html${htmlBackgroundAttributes} lang="en">
 
   <head>
     <meta charset="utf-8">
