@@ -97,13 +97,22 @@ a:hover {
   gap: 16px;
 }
 
-.brand img {
+.logo-tile {
+  display: grid;
+  place-items: center;
   width: 64px;
   height: 64px;
-  border-radius: 16px;
-  background: var(--surface-strong);
-  padding: 8px;
   flex-shrink: 0;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #8b5cf6 0%, #d946ef 55%, #ec4899 100%);
+  box-shadow: 0 8px 24px rgb(217 70 239 / 35%);
+}
+
+.logo-tile img {
+  width: 44px;
+  height: 44px;
+  /* the default spider web emoji is dark grey: render it as a crisp white glyph */
+  filter: brightness(0) invert(1) drop-shadow(0 1px 2px rgb(0 0 0 / 25%));
 }
 
 .brand h1 {
@@ -194,6 +203,18 @@ a:hover {
   width: 18px;
   height: 18px;
   flex-shrink: 0;
+}
+
+.apps-hint {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.apps-hint strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
 .extra {
@@ -777,7 +798,7 @@ export function landingTemplate(manifest: CustomManifest) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b0b14">
-  <title>${manifest.name} - Stremio Addon</title>
+  <title>${manifest.name} - Stremio &amp; Nuvio Addon</title>
   <link rel="shortcut icon" href="${logo}" type="image/x-icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -788,7 +809,7 @@ export function landingTemplate(manifest: CustomManifest) {
   <main class="page">
     <aside class="card hero">
       <div class="brand">
-        <img src="${logo}" alt="">
+        <span class="logo-tile"><img src="${logo}" alt=""></span>
         <div>
           <h1>${manifest.name}</h1>
           <span class="version">v${manifest.version || '0.0.0'}</span>
@@ -802,6 +823,7 @@ export function landingTemplate(manifest: CustomManifest) {
       <div class="actions" id="heroActions">
         <a id="installLink" class="btn btn-primary js-install" href="#">${ICON_DOWNLOAD} Install in Stremio</a>
         <button type="button" class="btn btn-secondary js-copy">${ICON_COPY} Copy manifest URL</button>
+        <p class="apps-hint">Works with <strong>Stremio</strong> and <strong>Nuvio</strong>. On Nuvio, copy the manifest URL and paste it into the app's add-ons settings.</p>
       </div>
 
       ${envGet('CONFIGURATION_DESCRIPTION') ? `<div class="extra">${envGet('CONFIGURATION_DESCRIPTION')}</div>` : ''}
