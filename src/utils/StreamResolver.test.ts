@@ -311,4 +311,62 @@ describe('resolve', () => {
 
     expect(streams).toMatchSnapshot();
   });
+
+  describe('STREAM_RESOLVE_TIMEOUT', () => {
+    class DelayedSource extends Source {
+      public readonly label: string;
+
+      public readonly contentTypes: ContentType[] = ['movie'];
+
+      public readonly countryCodes: CountryCode[] = [CountryCode.de];
+
+      public readonly baseUrl = 'https://example.com';
+
+      public constructor(public readonly id: string, private readonly delay: number) {
+        super();
+        this.label = id;
+      }
+
+      public readonly handleInternal = async (): Promise<SourceResult[]> => {
+        await new Promise(resolve => setTimeout(resolve, this.delay));
+
+        return [{ url: new URL(`https://${this.id}.example.com`), meta: { countryCodes: [CountryCode.de] } }];
+      };
+    }
+
+    class PassThroughExtractor extends Extractor {
+      public readonly id = 'passthrough';
+
+      public readonly label = 'PassThrough';
+
+      public readonly supports = (): boolean => true;
+
+      protected readonly extractInternal = async (_ctx: unknown, url: URL): Promise<UrlResult[]> =>
+        [{ url, format: Format.mp4, label: url.host, ttl: this.ttl, meta: { countryCodes: [CountryCode.de] } }];
+    }
+
+    afterEach(() => {
+      delete process.env['STREAM_RESOLVE_TIMEOUT'];
+    });
+
+    test('returns only results that are ready before the deadline', async () => {
+      process.env['STREAM_RESOLVE_TIMEOUT'] = '100';
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new PassThroughExtractor(fetcher)]));
+
+      const result = await streamResolver.resolve(ctx, [new DelayedSource('fastsource', 0), new DelayedSource('slowsource', 500)], 'movie', new ImdbId('tt87654321', undefined, undefined));
+
+      expect(result.streams.map(stream => stream.url)).toStrictEqual(['https://fastsource.example.com/']);
+      expect(result.ttl).toBeUndefined();
+    });
+
+    test('returns everything with cache ttl if all sources finish before the deadline', async () => {
+      process.env['STREAM_RESOLVE_TIMEOUT'] = '1000';
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new PassThroughExtractor(fetcher)]));
+
+      const result = await streamResolver.resolve(ctx, [new DelayedSource('fastsource2', 0), new DelayedSource('slowsource2', 10)], 'movie', new ImdbId('tt87654322', undefined, undefined));
+
+      expect(result.streams.map(stream => stream.url).sort()).toStrictEqual(['https://fastsource2.example.com/', 'https://slowsource2.example.com/']);
+      expect(result.ttl).toBeDefined();
+    });
+  });
 });

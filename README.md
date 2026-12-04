@@ -95,6 +95,10 @@ Proxy configuration is passed-through and only a single session is used to save 
 
 Optional. Milliseconds FlareSolverr may take to solve a challenge. Default: `15000`. Raise it on slow hardware, e.g. `30000` on a Raspberry Pi.
 
+#### `STREAM_RESOLVE_TIMEOUT`
+
+Optional. Milliseconds after which stream requests are answered with the results that are ready. Slower sources keep running in the background and fill the cache, so their results show up on the next request. Disabled by default. E.g. `6000`
+
 #### `MANIFEST_ID`
 
 Optional. Add-on manifest ID. Default: `webstreamr`

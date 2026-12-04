@@ -7,7 +7,7 @@ import { ExtractorRegistry } from '../extractor';
 import { Source } from '../source';
 import { Context, CountryCode, Format, UrlResult } from '../types';
 import { isResolutionExcluded, showErrors, showExternalUrls } from './config';
-import { envGetAppName } from './env';
+import { envGet, envGetAppName } from './env';
 import { Id } from './id';
 import { flagFromCountryCode } from './language';
 import { getClosestResolution } from './resolution';
@@ -86,33 +86,42 @@ export class StreamResolver {
       }
     };
 
-    // Resolve non-fallback sources in parallel extracting all their results
-    const sourcePromises = sources.map(async (source) => {
-      if (!source.contentTypes.includes(type)) {
-        return;
-      }
+    const resolveAll = async () => {
+      // Resolve non-fallback sources in parallel extracting all their results
+      const sourcePromises = sources.map(async (source) => {
+        if (!source.contentTypes.includes(type)) {
+          return;
+        }
 
-      if (source.useOnlyWithMaxUrlsFound !== undefined) {
-        skippedFallbackSources.push(source);
-        return;
-      }
+        if (source.useOnlyWithMaxUrlsFound !== undefined) {
+          skippedFallbackSources.push(source);
+          return;
+        }
 
-      await handleSource(source, true);
-    });
-    await Promise.all(sourcePromises);
+        await handleSource(source, true);
+      });
+      await Promise.all(sourcePromises);
 
-    // Resolve fallback sources if we didn't get enough results already
-    const skippedFallbackSourcePromises = skippedFallbackSources.map(async (skippedFallbackSource) => {
-      const resultCount = urlResults.reduce((accumulator, urlResult) => accumulator + Number(this.arraysIntersect(skippedFallbackSource.countryCodes, /* istanbul ignore next */ urlResult.meta?.countryCodes ?? [])), 0);
-      if (resultCount > (skippedFallbackSource.useOnlyWithMaxUrlsFound as number)) {
-        return;
-      }
+      // Resolve fallback sources if we didn't get enough results already
+      const skippedFallbackSourcePromises = skippedFallbackSources.map(async (skippedFallbackSource) => {
+        const resultCount = urlResults.reduce((accumulator, urlResult) => accumulator + Number(this.arraysIntersect(skippedFallbackSource.countryCodes, /* istanbul ignore next */ urlResult.meta?.countryCodes ?? [])), 0);
+        if (resultCount > (skippedFallbackSource.useOnlyWithMaxUrlsFound as number)) {
+          return;
+        }
 
-      await handleSource(skippedFallbackSource, false);
-    });
-    await Promise.all(skippedFallbackSourcePromises);
+        await handleSource(skippedFallbackSource, false);
+      });
+      await Promise.all(skippedFallbackSourcePromises);
+    };
 
-    urlResults.sort((a, b) => {
+    // Optionally answer with what is ready after a deadline. Slower sources keep running
+    // in the background and fill the caches, so their results show up on the next request.
+    const timedOut = await this.raceDeadline(ctx, resolveAll());
+
+    const readyUrlResults = [...urlResults];
+    const readyStreams = [...streams];
+
+    readyUrlResults.sort((a, b) => {
       if (a.error || b.error) {
         return a.error ? -1 : 1;
       }
@@ -139,11 +148,11 @@ export class StreamResolver {
       return a.label.localeCompare(b.label);
     });
 
-    const errorCount = urlResults.reduce((count, urlResult) => urlResult.error ? count + 1 : count, sourceErrorCount);
-    this.logger.info(`Got ${urlResults.length} url results, including ${errorCount} errors`, ctx);
+    const errorCount = readyUrlResults.reduce((count, urlResult) => urlResult.error ? count + 1 : count, sourceErrorCount);
+    this.logger.info(`Got ${readyUrlResults.length} url results, including ${errorCount} errors${timedOut ? ' (deadline reached)' : ''}`, ctx);
 
-    streams.push(
-      ...urlResults.filter(urlResult => (!urlResult.error || showErrors(ctx.config)) && !isResolutionExcluded(ctx.config, getClosestResolution(urlResult.meta?.height)))
+    readyStreams.push(
+      ...readyUrlResults.filter(urlResult => (!urlResult.error || showErrors(ctx.config)) && !isResolutionExcluded(ctx.config, getClosestResolution(urlResult.meta?.height)))
         .filter((urlResult, index, self) =>
           // Remove duplicate URLs
           index === self.findIndex(t => t.url.href === urlResult.url.href),
@@ -164,13 +173,37 @@ export class StreamResolver {
         })),
     );
 
-    const ttl = sourceErrorCount === 0 ? this.determineTtl(urlResults) : undefined;
+    // partial results must not be cached by clients
+    const ttl = sourceErrorCount === 0 && !timedOut ? this.determineTtl(readyUrlResults) : undefined;
 
     return {
-      streams,
+      streams: readyStreams,
       ...(ttl && { ttl }),
     };
   };
+
+  /** Resolves to true if the deadline from STREAM_RESOLVE_TIMEOUT (ms) passed before the work finished. */
+  private async raceDeadline(ctx: Context, work: Promise<void>): Promise<boolean> {
+    const deadline = parseInt(envGet('STREAM_RESOLVE_TIMEOUT') ?? '');
+    if (!(deadline > 0)) {
+      await work;
+      return false;
+    }
+
+    let timer: NodeJS.Timeout | undefined;
+    const timeout = new Promise<boolean>((resolve) => {
+      timer = setTimeout(() => resolve(true), deadline);
+    });
+
+    const timedOut = await Promise.race([work.then(() => false), timeout]);
+    clearTimeout(timer);
+
+    if (timedOut) {
+      this.logger.info(`Stream resolve deadline of ${deadline}ms reached, continuing slow sources in background`, ctx);
+    }
+
+    return timedOut;
+  }
 
   private arraysIntersect<T>(arr1: T[], arr2: T[]): boolean {
     return arr1.filter(item => arr2.includes(item)).length > 0;
