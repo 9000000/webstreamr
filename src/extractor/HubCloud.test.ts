@@ -22,6 +22,19 @@ describe('HubCloud', () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.one/drive/nknlofk8snfnknh'))).toMatchSnapshot();
   });
 
+  test('keeps PixelServer link if pixeldrain file still exists', async () => {
+    const urlResults = await extractorRegistry.handle(ctx, new URL('https://hubcloud.one/drive/pixelalive0001'));
+
+    expect(urlResults.map(urlResult => urlResult.url.href)).toContain('https://pixeldrain.dev/api/file/PdAlive1?download=');
+  });
+
+  test('returns error if pixeldrain check fails for other reasons than not found', async () => {
+    const urlResults = await extractorRegistry.handle(ctx, new URL('https://hubcloud.one/drive/pixelerror0001'));
+
+    expect(urlResults).toHaveLength(1);
+    expect(urlResults[0]?.error).toBeDefined();
+  });
+
   test('handle goat 2026', async () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.foo/drive/p94k4dccjwxjcx4'))).toMatchSnapshot();
   });
