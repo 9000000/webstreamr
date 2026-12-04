@@ -265,17 +265,20 @@ export class Fetcher {
       const challengeResult = await mutex.runExclusive(async () => {
         this.logger.info(`Query FlareSolverr for ${url.href}`, ctx);
 
+        // solving can take longer than 15s on slow hardware, e.g. a Raspberry Pi
+        const maxTimeout = parseInt(envGet('FLARESOLVERR_TIMEOUT') ?? '') || 15000;
+
         const data = {
           cmd: 'request.get',
           url: url.href,
           session,
           session_ttl_minutes: 60,
-          maxTimeout: 15000,
+          maxTimeout,
           disableMedia: true,
           ...(proxyUrl && { proxy: { url: proxyUrl.href } }),
         };
 
-        const requestConfig: CustomRequestConfig = { method: 'POST', data, headers: { 'Content-Type': 'application/json' }, timeout: 15000, queueTimeout: 60000 };
+        const requestConfig: CustomRequestConfig = { method: 'POST', data, headers: { 'Content-Type': 'application/json' }, timeout: maxTimeout + 5000, queueTimeout: 60000 + maxTimeout };
         return JSON.parse((await this.queuedFetch(ctx, new URL('/v1', flareSolverrEndpoint), requestConfig)).data) as FlareSolverrResult;
       });
 

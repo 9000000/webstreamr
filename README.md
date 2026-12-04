@@ -91,6 +91,10 @@ Optional. Comma separated list of sources which should be disabled. E.g. `frembe
 Optional. If domains show Cloudflare challenges, FlareSolverr can be used to work around them. E.g. `http://flaresolverr:8191`
 Proxy configuration is passed-through and only a single session is used to save resources. Byparr is not supported.
 
+#### `FLARESOLVERR_TIMEOUT`
+
+Optional. Milliseconds FlareSolverr may take to solve a challenge. Default: `15000`. Raise it on slow hardware, e.g. `30000` on a Raspberry Pi.
+
 #### `MANIFEST_ID`
 
 Optional. Add-on manifest ID. Default: `webstreamr`
