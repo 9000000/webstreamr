@@ -1,5 +1,6 @@
 import bytes from 'bytes';
 import * as cheerio from 'cheerio';
+import { NotFoundError } from '../error';
 import { Context, Format, InternalUrlResult, Meta } from '../types';
 import { findCountryCodes, findHeight } from '../utils';
 import { Extractor } from './Extractor';
@@ -30,7 +31,46 @@ export class HubCloud extends Extractor {
     const countryCodes = [...new Set([...meta.countryCodes ?? [], ...findCountryCodes(title)])];
     const height = meta.height ?? findHeight(title);
 
-    return Promise.all([
+    const pixelServerUrlResults = await Promise.all(
+      $('a')
+        .filter((_i, el) => $(el).text().includes('PixelServer'))
+        .map((_i, el) => $(el).attr('href') as string)
+        .toArray()
+        .map(async (href): Promise<InternalUrlResult | undefined> => {
+          const userUrl = new URL(href.replace('/api/file/', '/u/'));
+          const url = new URL(userUrl.href.replace('/u/', '/api/file/'));
+
+          // HubCloud keeps listing pixeldrain files after they were deleted, which then 404 on playback
+          try {
+            await this.fetcher.json(ctx, new URL(`${url.origin}${url.pathname}/info`), { headers: { Referer: userUrl.href } });
+          } catch (error) {
+            if (error instanceof NotFoundError) {
+              return undefined;
+            }
+
+            throw error;
+          }
+
+          url.searchParams.set('download', '');
+
+          return {
+            url,
+            format: Format.unknown,
+            label: `${this.label} (PixelServer)`,
+            meta: {
+              ...meta,
+              bytes: bytes.parse($('#size').text()) as number,
+              extractorId: `${this.id}_pixelserver`,
+              countryCodes,
+              height,
+              title,
+            },
+            requestHeaders: { Referer: userUrl.href },
+          };
+        }),
+    );
+
+    return [
       ...$('a')
         .filter((_i, el) => {
           const text = $(el).text();
@@ -75,28 +115,7 @@ export class HubCloud extends Extractor {
             },
           };
         }).toArray(),
-      ...$('a')
-        .filter((_i, el) => $(el).text().includes('PixelServer'))
-        .map((_i, el) => {
-          const userUrl = new URL(($(el).attr('href') as string).replace('/api/file/', '/u/'));
-          const url = new URL(userUrl.href.replace('/u/', '/api/file/'));
-          url.searchParams.set('download', '');
-
-          return {
-            url,
-            format: Format.unknown,
-            label: `${this.label} (PixelServer)`,
-            meta: {
-              ...meta,
-              bytes: bytes.parse($('#size').text()) as number,
-              extractorId: `${this.id}_pixelserver`,
-              countryCodes,
-              height,
-              title,
-            },
-            requestHeaders: { Referer: userUrl.href },
-          };
-        }).toArray(),
-    ]);
+      ...pixelServerUrlResults.filter(urlResult => urlResult !== undefined),
+    ];
   };
 }

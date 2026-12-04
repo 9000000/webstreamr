@@ -70,6 +70,7 @@ export class ExtractorRegistry {
 
         extractUrl.searchParams.set('index', `${index}`);
         extractUrl.searchParams.set('url', url.href);
+        extractUrl.searchParams.set('label', urlResult.label);
 
         return { ...urlResult, url: extractUrl };
       });

@@ -9,6 +9,7 @@ export * from './env';
 export * from './height';
 export * from './id';
 export * from './language';
+export * from './lazy-extract';
 export * from './manifest';
 export * from './media-flow-proxy';
 export * from './resolution';
