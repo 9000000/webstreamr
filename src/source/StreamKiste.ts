@@ -13,7 +13,7 @@ export class StreamKiste extends Source {
 
   public readonly countryCodes: CountryCode[] = [CountryCode.de];
 
-  public readonly baseUrl = 'https://streamkiste.taxi';
+  public readonly baseUrl = 'https://streamkiste.onl';
 
   private readonly fetcher: Fetcher;
 

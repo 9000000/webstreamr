@@ -19,7 +19,7 @@ export class Kokoshka extends Source {
 
   public readonly countryCodes: CountryCode[] = [CountryCode.al];
 
-  public readonly baseUrl = 'https://kokoshka.digital';
+  public readonly baseUrl = 'https://kokoshka.surf';
 
   private readonly fetcher: Fetcher;
 

@@ -17,7 +17,7 @@ export class Movix extends Source {
 
   public readonly countryCodes: CountryCode[] = [CountryCode.fr];
 
-  public readonly baseUrl = 'https://api.movix.site';
+  public readonly baseUrl = 'https://api.movix.paris';
 
   private readonly fetcher: Fetcher;
 

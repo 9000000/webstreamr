@@ -13,7 +13,7 @@ export class Cuevana extends Source {
 
   public readonly countryCodes: CountryCode[] = [CountryCode.es, CountryCode.mx];
 
-  public readonly baseUrl = 'https://ww1.cuevana3.is';
+  public readonly baseUrl = 'https://www3.cuevana3.is';
 
   private readonly fetcher: Fetcher;
 
