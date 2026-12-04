@@ -1,125 +1,263 @@
+<div align="center">
+
+<img src="https://emojiapi.dev/api/v1/spider_web/256.png" width="96" alt="WebStreamr logo">
+
 # WebStreamr
 
+**Stremio & Nuvio add-on that provides HTTP streams from streaming websites.**
+
+[![Version](https://img.shields.io/github/package-json/v/hjelev/webstreamr?color=8b5cf6&label=version)](https://github.com/hjelev/webstreamr/blob/main/package.json)
 [![Tests](https://github.com/webstreamr/webstreamr/actions/workflows/tests.yml/badge.svg)](https://github.com/webstreamr/webstreamr/actions/workflows/tests.yml)
-[![GitHub release](https://img.shields.io/github/v/release/webstreamr/webstreamr)](https://github.com/webstreamr/webstreamr/releases)
-![GitHub License](https://img.shields.io/github/license/webstreamr/webstreamr)
+[![License](https://img.shields.io/github/license/hjelev/webstreamr?color=ec4899)](LICENSE.txt)
+[![Upstream](https://img.shields.io/badge/fork%20of-webstreamr%2Fwebstreamr-555)](https://github.com/webstreamr/webstreamr)
 
-[Stremio](https://www.stremio.com/) add-on which provides HTTP URLs from streaming websites.
+</div>
 
-HTTP streams have limitations.
-For a better experience, I'd advise using a Debrid service and WebStreamr as fallback.
-[TorBox](https://torbox.app/subscription?referral=f22eb00d-27ce-4e20-85fc-68da3d018b99) is working very well.
+---
 
-## Public instance
+> [!TIP]
+> HTTP streams have limitations. For the best experience, use a Debrid service with WebStreamr as fallback.
+> [TorBox](https://torbox.app/subscription?referral=f22eb00d-27ce-4e20-85fc-68da3d018b99) is working very well.
 
-A public instance is available at https://webstreamr.hayd.uk. Hosting infrastructure for this instance is donated by [ElfHosted](https://elfhosted.com), and independently maintained by [Hayduk](https://hayd.uk).
+## Contents
+
+- [Features](#features)
+- [Install page](#install-page)
+- [Supported languages & sources](#supported-languages--sources)
+- [What's new in this fork](#whats-new-in-this-fork)
+- [Self-hosting](#self-hosting)
+- [Environment variables](#environment-variables)
+- [MediaFlow Proxy](#mediaflow-proxy)
+- [Known issues / limitations](#known-issues--limitations)
+- [Hosted options](#hosted-options)
+
+## Features
+
+- 🎬 Movies and series, looked up by IMDb or TMDB id
+- 🌍 13 languages from 20 sources, plus a multi-language group
+- 🧩 22 file hoster extractors, each one can be switched off per user
+- 📺 Works in **Stremio** and **Nuvio**
+- 🎚️ Per-user options: languages, excluded resolutions, disabled extractors, error display, external URLs
+- 🛡️ Optional [MediaFlow Proxy](#mediaflow-proxy) for IP-locked hosters and [FlareSolverr](#flaresolverr_endpoint) for Cloudflare-protected sites
+- ⚡ Optional response deadline: answer quickly with what is ready, let slow sources finish in the background
+- 💾 Persistent SQLite caches
+
+## Install page
+
+Open `/configure` on your instance, pick your languages and options, then:
+
+- **Stremio:** click **Install in Stremio**.
+- **Nuvio:** click **Copy manifest URL** and paste it into the app's add-ons settings.
+
+The page works on desktop and mobile.
+
+<p align="center">
+  <img src="docs/install-page-desktop.png" width="72%" alt="Install page on desktop">
+  &nbsp;
+  <img src="docs/install-page-mobile.png" width="24%" alt="Install page on mobile">
+</p>
+
+## Supported languages & sources
+
+| Language | Sources |
+| --- | --- |
+| 🌐 Multi | 4KHDHub, HDHub4u, RgShows, VidSrc, VixSrc |
+| 🇦🇱 Albanian | Kokoshka |
+| 🇫🇷 French | Frembed, FrenchCloud, Movix |
+| 🇩🇪 German | Einschalten, KinoGer, MegaKino, MeineCloud, StreamKiste |
+| 🇮🇳 Gujarati | HDHub4u |
+| 🇮🇳 Hindi | 4KHDHub, HDHub4u |
+| 🇮🇹 Italian | Eurostreaming, MostraGuarda, VixSrc |
+| 🇮🇳 Malayalam | HDHub4u |
+| 🇮🇳 Punjabi | HDHub4u |
+| 🇪🇸 Spanish (Castilian) | CineHDPlus, Cuevana, HomeCine, VerHdLink |
+| 🇲🇽 Spanish (Latin American) | CineHDPlus, Cuevana, HomeCine, VerHdLink |
+| 🇮🇳 Tamil | 4KHDHub, HDHub4u |
+| 🇮🇳 Telugu | 4KHDHub, HDHub4u |
+
+<details>
+<summary><strong>Extractors (file hosters)</strong></summary>
+
+DoodStream, Dropload, Fastream, FileLions, FileMoon, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, RgShows, SaveFiles, StreamEmbed, Streamtape, SuperVideo, Uqload, Vidora, VidSrc, VixSrc, VOE, YouTube
+
+</details>
+
+Sources that are offline or behind a hard Cloudflare block can be turned off with [`DISABLED_SOURCES`](#disabled_sources).
+
+## What's new in this fork
+
+This fork tracks [webstreamr/webstreamr](https://github.com/webstreamr/webstreamr) and adds:
+
+| Change | Details |
+| --- | --- |
+| **Modern install page** | Responsive two-column layout on desktop, single column with a sticky install bar on mobile. Language cards, toggle switches, resolution and extractor chips, and a copy-manifest-URL button. |
+| **Nuvio support** | The install page explains how to add the add-on to Nuvio. |
+| **`STREAM_RESOLVE_TIMEOUT`** | Answer stream requests after a deadline. Slow sources keep running in the background and their results appear on the next request. |
+| **`FLARESOLVERR_TIMEOUT`** | Configurable FlareSolverr timeout for slow hardware such as a Raspberry Pi. |
+| **Fewer dead links** | HubCloud links pointing to deleted pixeldrain files are filtered out. |
+| **Reliable lazy extraction** | `/extract` links carry a label, so a stream is still found when re-extraction returns fewer results. Returns 404 instead of redirecting to `undefined`. |
+| **Updated domains** | Moved domains for Cuevana, 4KHDHub, Frembed, HDHub4u, StreamKiste, Kokoshka and Movix. |
+
+## Self-hosting
+
+### Docker Compose (this fork)
+
+Builds the image straight from this repository and runs FlareSolverr next to it:
+
+```yaml
+name: webstreamr
+services:
+  webstreamr:
+    build: https://github.com/hjelev/webstreamr.git#main
+    image: webstreamr:latest
+    pull_policy: build
+    container_name: webstreamr
+    restart: unless-stopped
+    ports:
+      - 51546:51546
+    environment:
+      - TMDB_ACCESS_TOKEN=YOUR_TOKEN
+      - FLARESOLVERR_ENDPOINT=http://flaresolverr:8191
+      - FLARESOLVERR_TIMEOUT=45000
+      - STREAM_RESOLVE_TIMEOUT=6000
+    volumes:
+      - /tmp:/tmp
+    depends_on:
+      - flaresolverr
+
+  flaresolverr:
+    image: ghcr.io/flaresolverr/flaresolverr:latest
+    container_name: flaresolverr
+    restart: unless-stopped
+```
+
+Update to the latest version with:
+
+```shell
+docker compose up -d --build
+```
+
+Then open `http://<your-host>:51546/configure`.
+
+### Docker (upstream image)
+
+```shell
+docker run \
+  --detach=true \
+  --name webstreamr \
+  --rm \
+  --pull always \
+  --publish 51546:51546 \
+  --env TMDB_ACCESS_TOKEN="YOUR_TOKEN" \
+  --volume /tmp:/tmp \
+  webstreamr/webstreamr
+```
+
+> [!NOTE]
+> The `webstreamr/webstreamr` image is built from upstream and does not include the changes of this fork.
+
+## Environment variables
+
+| Variable | Default | Description |
+| --- | --- | --- |
+| [`TMDB_ACCESS_TOKEN`](#tmdb_access_token) | — | **Required.** TMDB API Read Access Token. |
+| [`CACHE_DIR`](#cache_dir) | OS tmp dir | Directory for persistent SQLite caches. |
+| [`CONFIGURATION_DESCRIPTION`](#configuration_description) | — | Custom HTML shown on the install page. |
+| [`DISABLED_EXTRACTORS`](#disabled_extractors) | — | Comma-separated extractors to disable. |
+| [`DISABLED_SOURCES`](#disabled_sources) | — | Comma-separated sources to disable. |
+| [`FLARESOLVERR_ENDPOINT`](#flaresolverr_endpoint) | — | FlareSolverr URL for Cloudflare-protected sites. |
+| [`FLARESOLVERR_TIMEOUT`](#flaresolverr_timeout) | `15000` | Milliseconds FlareSolverr may take per challenge. |
+| [`STREAM_RESOLVE_TIMEOUT`](#stream_resolve_timeout) | disabled | Milliseconds after which stream requests are answered. |
+| [`MANIFEST_ID`](#manifest_id) | `webstreamr` | Add-on manifest ID. |
+| [`MANIFEST_NAME`](#manifest_name) | `WebStreamr` | Add-on manifest name. |
+| [`PORT`](#port) | `51546` | Port of the web server. |
+| [`PROXY_CONFIG`](#proxy_config) | — | Per-domain HTTP / SOCKS proxies. |
+
+#### `TMDB_ACCESS_TOKEN`
+
+**Required.** TMDB access token used to get information like title and year. Use the [API Read Access Token](https://www.themoviedb.org/settings/api).
+
+#### `CACHE_DIR`
+
+Directory for persistent caches using SQLite files. Default: OS tmp dir.
+
+#### `CONFIGURATION_DESCRIPTION`
+
+Customizes the description shown on the install page. HTML is allowed.
+
+#### `DISABLED_EXTRACTORS`
+
+Comma-separated list of extractors to disable. E.g. `doodstream,vidsrc`
+
+#### `DISABLED_SOURCES`
+
+Comma-separated list of sources to disable. E.g. `frembed,vidsrc`
+
+#### `FLARESOLVERR_ENDPOINT`
+
+If domains show Cloudflare challenges, FlareSolverr can be used to work around them. E.g. `http://flaresolverr:8191`.
+Proxy configuration is passed through and only a single session is used to save resources. Byparr is not supported.
+
+#### `FLARESOLVERR_TIMEOUT`
+
+Milliseconds FlareSolverr may take to solve a challenge. Default: `15000`. Raise it on slow hardware, e.g. `30000`–`45000` on a Raspberry Pi.
+
+#### `STREAM_RESOLVE_TIMEOUT`
+
+Milliseconds after which stream requests are answered with the results that are ready. Slower sources keep running in the background and fill the cache, so their results show up on the next request. Disabled by default. E.g. `6000`.
+
+#### `MANIFEST_ID`
+
+Add-on manifest ID. Default: `webstreamr`
+
+#### `MANIFEST_NAME`
+
+Add-on manifest name. Default: `WebStreamr`
+
+#### `PORT`
+
+Port of the node web server. Default: `51546`
+
+#### `PROXY_CONFIG`
+
+Proxies to use per domain. Supports minimatch. E.g. `dood.to:http://USERNAME:PASSWORD@IP:PORT,*:socks5://172.17.0.1:1080` uses an HTTP proxy for dood.to and a SOCKS5 proxy for all other domains.
+
+Some hosters are picky about IPs. A residential IP works best.
+Otherwise use a VPN / proxy like Cloudflare WARP. DoodStream does not work with WARP; free Webshare proxies seem to work with it.
+
+## MediaFlow Proxy
+
+[MediaFlow Proxy](https://github.com/mhdzumair/mediaflow-proxy/) can be added on the install page to unlock more file hosters. Whether it finds more streams depends on the language and source.
+
+It is needed because some hosters IP-lock streams, and the add-on does not run on the device that plays the video.
+
+These hosters only work with MediaFlow Proxy:
+
+`Fastream` · `FileLions` · `FileMoon` · `LuluStream` · `Mixdrop` · `Streamtape` · `VOE`
+
+MediaFlow Proxy can be self-hosted or bought as a bundle from [ElfHosted](https://docs.elfhosted.com/app/mediaflow-proxy/).
 
 ## Known issues / limitations
 
 - PixelServer / pixeldrain has a daily limit of 6 GB per IP: https://pixeldrain.dev
-- Dropload and SuperVideo on Android do not work because Stremio does not use the `Referer` header properly via HLS playlists: https://github.com/Stremio/stremio-bugs/issues/2389, maybe https://github.com/Stremio/stremio-bugs/issues/1579
-- MediaFlow proxy has to be used in an inefficient way because Stremio on Android or its players cannot deal with HLS playlist with redirects: https://github.com/Stremio/stremio-bugs/issues/1574
-- FlareSolverr cookies cannot be used because Cloudflare does techniques like TLS fingerprinting most likely. But FlareSolverr uses a session per host and should be quick.
-- VidSrc works but rate limits heavily and is therefore only queried as fallback if nothing else is found.
-- RgShows detects shared usage and blocks IPs. It therefore only works on private instances.
+- Dropload and SuperVideo do not work on Android, because Stremio does not send the `Referer` header correctly for HLS playlists: [stremio-bugs#2389](https://github.com/Stremio/stremio-bugs/issues/2389), maybe [#1579](https://github.com/Stremio/stremio-bugs/issues/1579)
+- MediaFlow Proxy has to be used inefficiently, because Stremio on Android and its players cannot handle HLS playlists with redirects: [stremio-bugs#1574](https://github.com/Stremio/stremio-bugs/issues/1574)
+- FlareSolverr cookies cannot be reused, most likely because Cloudflare uses TLS fingerprinting. FlareSolverr keeps one session per host, so it stays fast.
+- VidSrc works but rate limits heavily, so it is only queried as fallback when nothing else is found.
+- RgShows detects shared usage and blocks IPs, so it only works on private instances.
 
-## MediaFlow Proxy
+## Hosted options
 
-[MediaFlow Proxy](https://github.com/mhdzumair/mediaflow-proxy/) can be added when configuration the add-on to gain access to a couple of more file hosters.
-It depends highly on the language / source used if that unlocks more streams or not.
+### Public instance
 
-MediaFlow proxy is needed because some hosters ip-lock streams and the add-on does not run on the same device that will stream the video.
+A public instance of the **upstream** version is available at https://webstreamr.hayd.uk. Hosting is donated by [ElfHosted](https://elfhosted.com) and maintained by [Hayduk](https://hayd.uk).
 
-The following hosters can be used only with MediaFlow Proxy:
+### ElfHosted
 
-- Fastream
-- FileLions
-- FileMoon
-- LuluStream
-- Mixdrop
-- Streamtape
-- VOE
+ElfHosted offers [ready-to-go WebStreamr instances](https://store.elfhosted.com/product/webstreamr/) with $1, 7-day trials; 33% of the subscription supports the upstream developer. ❤️
 
-MediaFlow proxy can either be self-hosted or acquired via bundle from [ElfHosted](https://docs.elfhosted.com/app/mediaflow-proxy/).
+They also host other [top Stremio add-ons](https://store.elfhosted.com/product-category/stremio-addons/elf/webstreamr/) and [streaming bundles with Plex, Emby or Jellyfin](https://store.elfhosted.com/product-category/streaming-bundles/elf/webstreamr/).
 
-## Hosting
+## Credits
 
-Don't want to use the public instance, or concerned about reliability during periods of high use? It's open-source, you can host it yourself!
-
-### ElfHosted (easy mode)
-
-Self-hosting to stressful? ElfHosted offer [ready-to-go, turn-key WebStreamr instances](https://store.elfhosted.com/product/webstreamr/) with $1, 7-day trials. Additionally, 33% of your subscription directly supports your developer! ❤️
-
-(*ElfHosted also offer advanced private hosting of the [top Stremio Addons](https://store.elfhosted.com/product-category/stremio-addons/elf/webstreamr/), as well as [turn-key bundles providing streaming from RealDebrid with Plex, Emby, or Jellyfin](https://store.elfhosted.com/product-category/streaming-bundles/elf/webstreamr/)*)
-
-### Self-Hosting
-
-You can run the latest WebStreamr via Docker. E.g.
-
-```shell
- docker run \
-    --detach=true \
-    --name webstreamr \
-    --rm \
-    --pull always \
-    --publish 51546:51546 \
-    --env TMDB_ACCESS_TOKEN="YOUR_TOKEN" \
-    --volume /tmp:/tmp \
-    webstreamr/webstreamr
-```
-
-### Environment variables
-
-#### `CACHE_DIR`
-
-Optional. Directory for persistent caches using SQLite files. Default: OS tmp dir.
-
-#### `CONFIGURATION_DESCRIPTION`
-
-Optional. To customize the description shown on the configuration page.
-
-#### `DISABLED_EXTRACTORS`
-
-Optional. Comma separated list of extractors which should be disabled. E.g. `doodstream,vidsrc`
-
-#### `DISABLED_SOURCES`
-
-Optional. Comma separated list of sources which should be disabled. E.g. `frembed,vidsrc`
-
-#### `FLARESOLVERR_ENDPOINT`
-
-Optional. If domains show Cloudflare challenges, FlareSolverr can be used to work around them. E.g. `http://flaresolverr:8191`
-Proxy configuration is passed-through and only a single session is used to save resources. Byparr is not supported.
-
-#### `FLARESOLVERR_TIMEOUT`
-
-Optional. Milliseconds FlareSolverr may take to solve a challenge. Default: `15000`. Raise it on slow hardware, e.g. `30000` on a Raspberry Pi.
-
-#### `STREAM_RESOLVE_TIMEOUT`
-
-Optional. Milliseconds after which stream requests are answered with the results that are ready. Slower sources keep running in the background and fill the cache, so their results show up on the next request. Disabled by default. E.g. `6000`
-
-#### `MANIFEST_ID`
-
-Optional. Add-on manifest ID. Default: `webstreamr`
-
-#### `MANIFEST_NAME`
-
-Optional. Add-on manifest name. Default: `WebStreamr`
-
-#### `PORT`
-
-Optional. Port of the node web server. Default: `51546`
-
-#### `PROXY_CONFIG`
-
-Optional. Proxies which should be used based on domain. Supports minimatch. E.g. `dood.to:http://USERNAME:PASSWORD@IP:PORT,*:socks5://172.17.0.1:1080` would use an http proxy for dood.to and a socks5 proxy for all other domains.
-
-Some hosters are a bit picky when it comes to IPs. Best case is if you use a residential IP.
-If you can't do that, then I suggest to use a VPN / proxy like Cloudflare WARP.
-DoodStream is not working with WARP.
-Free Webshare proxies seem to work with it.
-
-#### `TMDB_ACCESS_TOKEN`
-
-**Required**. TMDB access token to get information like title and year for content. Use the [API Read Access Token](https://www.themoviedb.org/settings/api).
+WebStreamr is created and maintained upstream at [webstreamr/webstreamr](https://github.com/webstreamr/webstreamr). This fork builds on that work. Licensed under the [MIT License](LICENSE.txt).

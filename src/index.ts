@@ -169,6 +169,7 @@ addon.get('/stats', async (_req: Request, res: Response) => {
     extractorRegistry: extractorRegistry.stats(),
     fetcher: fetcher.stats(),
     sources: Source.stats(),
+    streamResolver: streamResolver.stats(),
   });
 });
 

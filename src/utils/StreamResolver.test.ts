@@ -369,4 +369,100 @@ describe('resolve', () => {
       expect(result.ttl).toBeDefined();
     });
   });
+  describe('response cache', () => {
+    class StaticSource extends Source {
+      public readonly label = 'static';
+
+      public readonly contentTypes: ContentType[] = ['movie'];
+
+      public readonly countryCodes: CountryCode[] = [CountryCode.de];
+
+      public readonly baseUrl = 'https://example.com';
+
+      public constructor(public readonly id: string, private readonly fail = false) {
+        super();
+      }
+
+      public readonly handleInternal = async (): Promise<SourceResult[]> => {
+        if (this.fail) {
+          throw new Error('source failed');
+        }
+
+        return [{ url: new URL(`https://${this.id}.example.com`), meta: { countryCodes: [CountryCode.de] } }];
+      };
+    }
+
+    class PassThroughExtractor extends Extractor {
+      public readonly id = 'passthrough';
+
+      public readonly label = 'PassThrough';
+
+      public override readonly ttl = 7200000; // 2h
+
+      public readonly supports = (): boolean => true;
+
+      protected readonly extractInternal = async (_ctx: unknown, url: URL): Promise<UrlResult[]> =>
+        [{ url, format: Format.mp4, label: url.host, ttl: this.ttl, meta: { countryCodes: [CountryCode.de] } }];
+    }
+
+    afterEach(() => {
+      delete process.env['STREAM_CACHE_TTL'];
+      jest.restoreAllMocks();
+    });
+
+    test('answers repeated requests from cache without checking sources', async () => {
+      const extractorRegistry = new ExtractorRegistry(logger, [new PassThroughExtractor(fetcher)]);
+      const handleSpy = jest.spyOn(extractorRegistry, 'handle');
+      const streamResolver = new StreamResolver(logger, extractorRegistry);
+      const source = new StaticSource('cachedsource');
+      const handleSourceSpy = jest.spyOn(source, 'handle');
+      const id = new ImdbId('tt11110001', undefined, undefined);
+
+      const first = await streamResolver.resolve(ctx, [source], 'movie', id);
+      const second = await streamResolver.resolve(ctx, [source], 'movie', id);
+
+      expect(second.streams).toStrictEqual(first.streams);
+      expect(second.ttl).toBeLessThanOrEqual(3600000);
+      expect(second.ttl).toBeGreaterThan(0);
+      expect(handleSourceSpy).toHaveBeenCalledTimes(1);
+      expect(handleSpy).toHaveBeenCalledTimes(1);
+    });
+
+    test('uses separate cache entries per config', async () => {
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new PassThroughExtractor(fetcher)]));
+      const source = new StaticSource('configsource');
+      const handleSourceSpy = jest.spyOn(source, 'handle');
+      const id = new ImdbId('tt11110002', undefined, undefined);
+
+      await streamResolver.resolve(ctx, [source], 'movie', id);
+      await streamResolver.resolve(createTestContext({ de: 'on' }), [source], 'movie', id);
+
+      expect(handleSourceSpy).toHaveBeenCalledTimes(2);
+    });
+
+    test('does not cache partial responses', async () => {
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new PassThroughExtractor(fetcher)]));
+      const failingSource = new StaticSource('failingsource', true);
+      const handleSourceSpy = jest.spyOn(failingSource, 'handle');
+      const id = new ImdbId('tt11110003', undefined, undefined);
+
+      await streamResolver.resolve(ctx, [new StaticSource('oksource'), failingSource], 'movie', id);
+      await streamResolver.resolve(ctx, [new StaticSource('oksource'), failingSource], 'movie', id);
+
+      expect(handleSourceSpy).toHaveBeenCalledTimes(2);
+    });
+
+    test('can be disabled with STREAM_CACHE_TTL=0', async () => {
+      process.env['STREAM_CACHE_TTL'] = '0';
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new PassThroughExtractor(fetcher)]));
+      const source = new StaticSource('uncachedsource');
+      const handleSourceSpy = jest.spyOn(source, 'handle');
+      const id = new ImdbId('tt11110004', undefined, undefined);
+
+      await streamResolver.resolve(ctx, [source], 'movie', id);
+      await streamResolver.resolve(ctx, [source], 'movie', id);
+
+      expect(handleSourceSpy).toHaveBeenCalledTimes(2);
+    });
+  });
 });

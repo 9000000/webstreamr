@@ -1,11 +1,14 @@
+import { createHash } from 'node:crypto';
 import { Mutex } from 'async-mutex';
 import bytes from 'bytes';
+import { Cacheable, CacheableMemory, Keyv } from 'cacheable';
 import { ContentType, Stream } from 'stremio-addon-sdk';
 import winston from 'winston';
 import { logErrorAndReturnNiceString } from '../error';
 import { ExtractorRegistry } from '../extractor';
 import { Source } from '../source';
 import { Context, CountryCode, Format, UrlResult } from '../types';
+import { createKeyvSqlite } from './cache';
 import { isResolutionExcluded, showErrors, showExternalUrls } from './config';
 import { envGet, envGetAppName } from './env';
 import { Id } from './id';
@@ -17,16 +20,80 @@ interface ResolveResponse {
   ttl?: number;
 }
 
+const DEFAULT_STREAM_CACHE_TTL = 3600000; // 1h
+
 export class StreamResolver {
   private readonly logger: winston.Logger;
   private readonly extractorRegistry: ExtractorRegistry;
 
+  private readonly responseCache: Cacheable;
+
   public constructor(logger: winston.Logger, extractorRegistry: ExtractorRegistry) {
     this.logger = logger;
     this.extractorRegistry = extractorRegistry;
+
+    this.responseCache = new Cacheable({
+      nonBlocking: true,
+      primary: new Keyv({ store: new CacheableMemory({ lruSize: 1024 }) }),
+      secondary: createKeyvSqlite('stream-cache'),
+      stats: true,
+    });
   }
 
+  /* istanbul ignore next */
+  public stats() {
+    return {
+      responseCache: this.responseCache.stats,
+    };
+  };
+
+  /**
+   * Resolves streams, answering from a response cache when the same title was fully resolved
+   * with the same config recently. The cache lifetime is STREAM_CACHE_TTL (ms, default 1h, 0 disables),
+   * capped by the TTL of the returned URLs so cached responses never contain expired links.
+   */
   public async resolve(ctx: Context, sources: Source[], type: ContentType, id: Id): Promise<ResolveResponse> {
+    const maxCacheTtl = this.determineMaxCacheTtl();
+    if (maxCacheTtl === 0 || sources.length === 0) {
+      return this.resolveUncached(ctx, sources, type, id);
+    }
+
+    const cacheKey = this.determineCacheKey(ctx, type, id);
+
+    const cached = await this.responseCache.getRaw<Stream[]>(cacheKey);
+    if (cached?.value && cached.expires) {
+      const ttl = cached.expires - Date.now();
+      if (ttl > 0) {
+        this.logger.info(`Got ${cached.value.length} streams from response cache`, ctx);
+
+        return { streams: cached.value, ttl };
+      }
+    }
+
+    const response = await this.resolveUncached(ctx, sources, type, id);
+
+    // only complete responses have a ttl, partial ones (errors, deadline reached) are never cached
+    if (response.ttl) {
+      await this.responseCache.set<Stream[]>(cacheKey, response.streams, Math.min(maxCacheTtl, response.ttl));
+    }
+
+    return response;
+  };
+
+  private determineMaxCacheTtl(): number {
+    const ttl = parseInt(envGet('STREAM_CACHE_TTL') ?? '');
+
+    return ttl >= 0 ? ttl : DEFAULT_STREAM_CACHE_TTL;
+  }
+
+  private determineCacheKey(ctx: Context, type: ContentType, id: Id): string {
+    const config = Object.keys(ctx.config).sort().map(key => [key, ctx.config[key as keyof typeof ctx.config]]);
+    const configHash = createHash('sha1').update(JSON.stringify(config)).digest('hex');
+
+    return `${type}_${id.toString()}_${configHash}`;
+  }
+
+  private async resolveUncached(ctx: Context, sources: Source[], type: ContentType, id: Id): Promise<ResolveResponse> {
     if (sources.length === 0) {
       return {
         streams: [
