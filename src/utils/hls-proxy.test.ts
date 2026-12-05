@@ -21,6 +21,15 @@ describe('createHlsProxyUrl / parseHlsProxyToken', () => {
     expect(target?.headers).toStrictEqual(headers);
   });
 
+  test('uses the relay address from HLS_PROXY_URL if configured', () => {
+    process.env['HLS_PROXY_URL'] = 'https://relay.example';
+    try {
+      expect(createHlsProxyUrl(hostUrl, 'playlist', new URL('https://cdn.example/master.m3u8'), headers).origin).toBe('https://relay.example');
+    } finally {
+      delete process.env['HLS_PROXY_URL'];
+    }
+  });
+
   test('uses segment path for segments', () => {
     expect(createHlsProxyUrl(hostUrl, 'segment', new URL('https://cdn.example/seg1'), {}).pathname).toMatch(/\/segment\.ts$/);
   });

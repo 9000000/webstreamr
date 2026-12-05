@@ -44,11 +44,13 @@ const sign = (token: string): string => {
 /**
  * Builds a URL pointing to the add-on's own HLS relay. Only URLs signed by this instance are relayed,
  * so the relay cannot be abused as an open proxy.
+ *
+ * HLS_PROXY_URL serves the relay from a separate address, e.g. to keep video traffic away from a CDN in front of the add-on.
  */
 export const createHlsProxyUrl = (hostUrl: URL, kind: HlsProxyKind, url: URL, headers: Record<string, string>): URL => {
   const token = Buffer.from(JSON.stringify({ u: url.href, h: headers })).toString('base64url');
 
-  return new URL(`/hls/${token}/${sign(token)}/${kind === 'playlist' ? 'playlist.m3u8' : 'segment.ts'}`, hostUrl);
+  return new URL(`/hls/${token}/${sign(token)}/${kind === 'playlist' ? 'playlist.m3u8' : 'segment.ts'}`, envGet('HLS_PROXY_URL') ?? hostUrl);
 };
 
 export const parseHlsProxyToken = (token: string, signature: string): HlsProxyTarget | undefined => {

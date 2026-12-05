@@ -202,6 +202,8 @@ All layers are stored in memory and in SQLite files under [`CACHE_DIR`](#cache_d
 | [`DISABLED_SOURCES`](#disabled_sources) | — | Comma-separated sources to disable. |
 | [`FLARESOLVERR_ENDPOINT`](#flaresolverr_endpoint) | — | FlareSolverr URL for Cloudflare-protected sites. |
 | [`FLARESOLVERR_TIMEOUT`](#flaresolverr_timeout) | `15000` | Milliseconds FlareSolverr may take per challenge. |
+| [`HLS_PROXY_URL`](#hls_proxy_url) | add-on address | Separate public address for the HLS relay. |
+| [`HLS_PROXY_SECRET`](#hls_proxy_secret) | generated | Key signing relay links. |
 | [`STREAM_CACHE_TTL`](#stream_cache_ttl) | `3600000` (1 h) | Maximum lifetime of cached stream responses. `0` disables. |
 | [`STREAM_RESOLVE_TIMEOUT`](#stream_resolve_timeout) | disabled | Milliseconds after which stream requests are answered. |
 | [`MANIFEST_ID`](#manifest_id) | `webstreamr` | Add-on manifest ID. |
@@ -241,6 +243,14 @@ Proxy configuration is passed through and only a single session is used to save 
 #### `FLARESOLVERR_TIMEOUT`
 
 Milliseconds FlareSolverr may take to solve a challenge. Default: `15000`. Raise it on slow hardware, e.g. `30000`–`45000` on a Raspberry Pi.
+
+#### `HLS_PROXY_URL`
+
+Some hosters (e.g. Vidrock) are relayed through the add-on, because players on Android/TV cannot play them directly. By default relay links use the address the add-on was reached at. Set this to serve them from another address, e.g. `https://relay.example.com` when the add-on itself sits behind a CDN which should not carry video traffic. The address must forward `/hls/` to this add-on.
+
+#### `HLS_PROXY_SECRET`
+
+Key signing relay links, so the relay cannot be used as an open proxy. Default: random, persisted in `CACHE_DIR`.
 
 #### `STREAM_CACHE_TTL`
 
