@@ -171,9 +171,9 @@ export class StreamResolver {
       });
       await Promise.all(sourcePromises);
 
-      // Resolve fallback sources if we didn't get enough results already
+      // Resolve fallback sources if we didn't get enough reliable results already
       const skippedFallbackSourcePromises = skippedFallbackSources.map(async (skippedFallbackSource) => {
-        const resultCount = urlResults.reduce((accumulator, urlResult) => accumulator + Number(this.arraysIntersect(skippedFallbackSource.countryCodes, /* istanbul ignore next */ urlResult.meta?.countryCodes ?? [])), 0);
+        const resultCount = urlResults.reduce((accumulator, urlResult) => accumulator + Number(!urlResult.meta?.unreliable && this.arraysIntersect(skippedFallbackSource.countryCodes, /* istanbul ignore next */ urlResult.meta?.countryCodes ?? [])), 0);
         if (resultCount > (skippedFallbackSource.useOnlyWithMaxUrlsFound as number)) {
           return;
         }
@@ -197,6 +197,10 @@ export class StreamResolver {
 
       if (a.isExternal || b.isExternal) {
         return a.isExternal ? 1 : -1;
+      }
+
+      if (!a.meta?.unreliable !== !b.meta?.unreliable) {
+        return a.meta?.unreliable ? 1 : -1;
       }
 
       const heightComparison = (b.meta?.height ?? 0) - (a.meta?.height ?? 0);
@@ -335,6 +339,10 @@ export class StreamResolver {
       titleDetailsLine.push(`🔗 ${urlResult.label}`);
     }
     titleLines.push(titleDetailsLine.join(' '));
+
+    if (urlResult.meta?.unreliable) {
+      titleLines.push('⚠️ May fail when the hoster download quota is exceeded');
+    }
 
     if (urlResult.error) {
       titleLines.push(logErrorAndReturnNiceString(ctx, this.logger, urlResult.meta?.sourceId ?? '', urlResult.error));

@@ -111,6 +111,7 @@ exports[`HubCloud keeps direct download link if it serves the file 1`] = `
       "extractorId": "hubcloud_download",
       "height": 480,
       "title": "[[ moviesdrives.com ]] Inception.2010.480p.BluRay.Hindi-English.ESub.x264- moviesdrives.com.mkv",
+      "unreliable": true,
     },
     "ttl": 3600000,
     "url": "https://alive.example.workers.dev/file/Inception.2010.480p.mkv",

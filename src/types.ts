@@ -85,6 +85,8 @@ export interface Meta {
   sourceId?: string | undefined;
   sourceLabel?: string | undefined;
   title?: string | undefined;
+  // the hoster often refuses playback (e.g. Google Drive download quota), ranked after reliable results
+  unreliable?: boolean | undefined;
 }
 
 export enum Format {

@@ -14,7 +14,7 @@ import { RgShows } from '../source/RgShows';
 import { VidSrc } from '../source/VidSrc';
 import { VixSrc } from '../source/VixSrc';
 import { createTestContext } from '../test';
-import { BlockedReason, CountryCode, Format, UrlResult } from '../types';
+import { BlockedReason, CountryCode, Format, Meta, UrlResult } from '../types';
 import { FetcherMock } from './FetcherMock';
 import { ImdbId, TmdbId } from './id';
 import { StreamResolver } from './StreamResolver';
@@ -369,6 +369,77 @@ describe('resolve', () => {
       expect(result.ttl).toBeDefined();
     });
   });
+  describe('unreliable results', () => {
+    class MetaSource extends Source {
+      public readonly label: string;
+
+      public readonly contentTypes: ContentType[] = ['movie'];
+
+      public readonly countryCodes: CountryCode[] = [CountryCode.de];
+
+      public readonly baseUrl = 'https://example.com';
+
+      public override readonly useOnlyWithMaxUrlsFound: number | undefined;
+
+      public constructor(public readonly id: string, private readonly results: { host: string; height: number; unreliable?: boolean }[], useOnlyWithMaxUrlsFound?: number) {
+        super();
+        this.label = id;
+        this.useOnlyWithMaxUrlsFound = useOnlyWithMaxUrlsFound;
+      }
+
+      public readonly handleInternal = async (): Promise<SourceResult[]> => this.results.map(({ host, height, unreliable }) => ({
+        url: new URL(`https://${host}.example.com`),
+        meta: { countryCodes: [CountryCode.de], height, ...(unreliable && { unreliable }) },
+      }));
+    }
+
+    class MetaPassThroughExtractor extends Extractor {
+      public readonly id = 'metapassthrough';
+
+      public readonly label = 'MetaPassThrough';
+
+      public readonly supports = (): boolean => true;
+
+      protected readonly extractInternal = async (_ctx: unknown, url: URL, meta: Meta): Promise<UrlResult[]> =>
+        [{ url, format: Format.unknown, label: url.host, ttl: this.ttl, meta }];
+    }
+
+    test('ranks unreliable results after reliable ones regardless of height and adds a warning', async () => {
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new MetaPassThroughExtractor(fetcher)]));
+
+      const result = await streamResolver.resolve(ctx, [
+        new MetaSource('unreliablesource', [{ host: 'quota4k', height: 2160, unreliable: true }, { host: 'quota1080', height: 1080, unreliable: true }]),
+        new MetaSource('reliablesource', [{ host: 'stable720', height: 720 }]),
+      ], 'movie', new ImdbId('tt22220001', undefined, undefined));
+
+      expect(result.streams.map(stream => stream.url)).toStrictEqual(['https://stable720.example.com/', 'https://quota4k.example.com/', 'https://quota1080.example.com/']);
+      expect(result.streams[0]?.title).not.toContain('⚠️');
+      expect(result.streams[1]?.title).toContain('⚠️ May fail when the hoster download quota is exceeded');
+    });
+
+    test('uses fallback sources if only unreliable results were found', async () => {
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new MetaPassThroughExtractor(fetcher)]));
+
+      const result = await streamResolver.resolve(ctx, [
+        new MetaSource('onlyunreliablesource', [{ host: 'quotaonly', height: 2160, unreliable: true }]),
+        new MetaSource('fallbacksource', [{ host: 'fallbackhls', height: 1080 }], 0),
+      ], 'movie', new ImdbId('tt22220002', undefined, undefined));
+
+      expect(result.streams.map(stream => stream.url)).toStrictEqual(['https://fallbackhls.example.com/', 'https://quotaonly.example.com/']);
+    });
+
+    test('skips fallback sources if reliable results were found', async () => {
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new MetaPassThroughExtractor(fetcher)]));
+
+      const result = await streamResolver.resolve(ctx, [
+        new MetaSource('mixedsource', [{ host: 'quotamixed', height: 2160, unreliable: true }, { host: 'stablemixed', height: 1080 }]),
+        new MetaSource('skippedfallbacksource', [{ host: 'skippedhls', height: 1080 }], 0),
+      ], 'movie', new ImdbId('tt22220003', undefined, undefined));
+
+      expect(result.streams.map(stream => stream.url)).toStrictEqual(['https://stablemixed.example.com/', 'https://quotamixed.example.com/']);
+    });
+  });
+
   describe('response cache', () => {
     class StaticSource extends Source {
       public readonly label = 'static';
