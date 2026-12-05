@@ -4,6 +4,7 @@ export * from './StreamResolver';
 export * from './cache';
 export * from './config';
 export * from './context';
+export * from './dns';
 export * from './embed';
 export * from './env';
 export * from './height';

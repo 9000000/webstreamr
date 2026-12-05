@@ -1,4 +1,5 @@
 /* istanbul ignore file */
+import { Agent as HttpAgent } from 'node:http';
 import { Agent as HttpsAgent } from 'node:https';
 import { Mutex, Semaphore, SemaphoreInterface, withTimeout } from 'async-mutex';
 import { AxiosError, AxiosInstance, AxiosRequestConfig, AxiosResponse } from 'axios';
@@ -11,6 +12,7 @@ import { Cookie, CookieJar } from 'tough-cookie';
 import winston from 'winston';
 import { BlockedError, HttpError, NotFoundError, QueueIsFullError, TimeoutError, TooManyRequestsError, TooManyTimeoutsError } from '../error';
 import { BlockedReason, Context } from '../types';
+import { cachedLookup } from './dns';
 import { envGet, envGetAppId } from './env';
 
 interface FlareSolverrSolution {
@@ -197,7 +199,7 @@ export class Fetcher {
           ...requestConfig?.headers,
         },
         ...(proxyUrl && this.getProxyConfig(proxyUrl)),
-        ...(!proxyUrl && { httpsAgent: new HttpsAgent({ rejectUnauthorized: false }) }),
+        ...(!proxyUrl && { httpAgent: new HttpAgent({ lookup: cachedLookup }), httpsAgent: new HttpsAgent({ lookup: cachedLookup, rejectUnauthorized: false }) }),
         url: finalUrl.href,
         timeout: requestConfig?.timeout ?? this.DEFAULT_TIMEOUT,
         transformResponse: [data => data],
