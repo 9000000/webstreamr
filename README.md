@@ -22,10 +22,12 @@
 ## Contents
 
 - [Features](#features)
+- [Quick start](#quick-start)
 - [Install page](#install-page)
 - [Supported languages & sources](#supported-languages--sources)
 - [What's new in this fork](#whats-new-in-this-fork)
 - [Self-hosting](#self-hosting)
+- [How caching works](#how-caching-works)
 - [Environment variables](#environment-variables)
 - [MediaFlow Proxy](#mediaflow-proxy)
 - [Known issues / limitations](#known-issues--limitations)
@@ -39,8 +41,20 @@
 - 📺 Works in **Stremio** and **Nuvio**
 - 🎚️ Per-user options: languages, excluded resolutions, disabled extractors, error display, external URLs
 - 🛡️ Optional [MediaFlow Proxy](#mediaflow-proxy) for IP-locked hosters and [FlareSolverr](#flaresolverr_endpoint) for Cloudflare-protected sites
-- ⚡ Optional response deadline: answer quickly with what is ready, let slow sources finish in the background
-- 💾 Persistent SQLite caches
+- ⚡ Response cache: a title watched in the last hour is answered instantly, without checking the sources again
+- ⏱️ Optional response deadline: answer quickly with what is ready, let slow sources finish in the background
+- 💾 Persistent SQLite caches that survive restarts
+
+## Quick start
+
+```shell
+docker run -d --name webstreamr -p 51546:51546 \
+  -e TMDB_ACCESS_TOKEN="YOUR_TOKEN" \
+  -v /tmp:/tmp \
+  webstreamr/webstreamr
+```
+
+Open `http://<your-host>:51546/configure`, pick your languages and install. To run this fork with its extra features, use the [Docker Compose setup](#docker-compose-this-fork).
 
 ## Install page
 
@@ -91,6 +105,7 @@ This fork tracks [webstreamr/webstreamr](https://github.com/webstreamr/webstream
 | Change | Details |
 | --- | --- |
 | **Modern install page** | Responsive two-column layout on desktop, single column with a sticky install bar on mobile. Language cards, toggle switches, resolution and extractor chips, and a copy-manifest-URL button. |
+| **Response cache** | Complete stream responses are cached for 1 hour per title and config, so repeated requests skip the sources entirely. See [How caching works](#how-caching-works). |
 | **Nuvio support** | The install page explains how to add the add-on to Nuvio. |
 | **`STREAM_RESOLVE_TIMEOUT`** | Answer stream requests after a deadline. Slow sources keep running in the background and their results appear on the next request. |
 | **`FLARESOLVERR_TIMEOUT`** | Configurable FlareSolverr timeout for slow hardware such as a Raspberry Pi. |
@@ -120,6 +135,7 @@ services:
       - FLARESOLVERR_ENDPOINT=http://flaresolverr:8191
       - FLARESOLVERR_TIMEOUT=45000
       - STREAM_RESOLVE_TIMEOUT=6000
+      - STREAM_CACHE_TTL=3600000
     volumes:
       - /tmp:/tmp
     depends_on:
@@ -156,17 +172,38 @@ docker run \
 > [!NOTE]
 > The `webstreamr/webstreamr` image is built from upstream and does not include the changes of this fork.
 
+## How caching works
+
+Every stream request passes through several cache layers. The first one that has a fresh answer wins:
+
+| Layer | Lifetime | What it stores |
+| --- | --- | --- |
+| **Response** | 1 h ([`STREAM_CACHE_TTL`](#stream_cache_ttl)) | The complete stream list for a title and user config. A hit returns immediately, no sources or hosters are contacted. |
+| **Source** | 12 h | The hoster links each source found for a title. |
+| **Extractor** | 15 min – 3 days, per hoster | The playable URLs extracted from a hoster link. |
+| **Lazy extract** | 1 month | Hoster metadata used to build `/extract` links that resolve the real URL only when you press play. |
+
+How the response cache stays safe:
+
+- **No expired links.** An entry never lives longer than the shortest-lived URL it contains, so it can expire before the hour is up.
+- **Only complete answers.** Responses with a failed source, or cut short by [`STREAM_RESOLVE_TIMEOUT`](#stream_resolve_timeout), are not cached. The slow sources still fill the lower layers in the background, so the next request is complete and gets cached.
+- **Per config.** Users with different languages or options get separate entries.
+
+All layers are stored in memory and in SQLite files under [`CACHE_DIR`](#cache_dir). Hit and miss counters are available at `/stats`.
+
 ## Environment variables
 
 | Variable | Default | Description |
 | --- | --- | --- |
 | [`TMDB_ACCESS_TOKEN`](#tmdb_access_token) | — | **Required.** TMDB API Read Access Token. |
 | [`CACHE_DIR`](#cache_dir) | OS tmp dir | Directory for persistent SQLite caches. |
+| [`CACHE_FILES_DELETE_ON_START`](#cache_files_delete_on_start) | — | Delete all cache files when the server starts. |
 | [`CONFIGURATION_DESCRIPTION`](#configuration_description) | — | Custom HTML shown on the install page. |
 | [`DISABLED_EXTRACTORS`](#disabled_extractors) | — | Comma-separated extractors to disable. |
 | [`DISABLED_SOURCES`](#disabled_sources) | — | Comma-separated sources to disable. |
 | [`FLARESOLVERR_ENDPOINT`](#flaresolverr_endpoint) | — | FlareSolverr URL for Cloudflare-protected sites. |
 | [`FLARESOLVERR_TIMEOUT`](#flaresolverr_timeout) | `15000` | Milliseconds FlareSolverr may take per challenge. |
+| [`STREAM_CACHE_TTL`](#stream_cache_ttl) | `3600000` (1 h) | Maximum lifetime of cached stream responses. `0` disables. |
 | [`STREAM_RESOLVE_TIMEOUT`](#stream_resolve_timeout) | disabled | Milliseconds after which stream requests are answered. |
 | [`MANIFEST_ID`](#manifest_id) | `webstreamr` | Add-on manifest ID. |
 | [`MANIFEST_NAME`](#manifest_name) | `WebStreamr` | Add-on manifest name. |
@@ -180,6 +217,10 @@ docker run \
 #### `CACHE_DIR`
 
 Directory for persistent caches using SQLite files. Default: OS tmp dir.
+
+#### `CACHE_FILES_DELETE_ON_START`
+
+If set, all `webstreamr*` cache files in `CACHE_DIR` are deleted when the server starts. Useful after changing domains or proxies.
 
 #### `CONFIGURATION_DESCRIPTION`
 
@@ -201,6 +242,10 @@ Proxy configuration is passed through and only a single session is used to save 
 #### `FLARESOLVERR_TIMEOUT`
 
 Milliseconds FlareSolverr may take to solve a challenge. Default: `15000`. Raise it on slow hardware, e.g. `30000`–`45000` on a Raspberry Pi.
+
+#### `STREAM_CACHE_TTL`
+
+Maximum milliseconds a complete stream response is cached per title and user config. Within that time, requests for the same title are answered from the cache without contacting any source. The lifetime is shortened automatically to the shortest-lived URL in the response. Default: `3600000` (1 hour). `0` disables the response cache.
 
 #### `STREAM_RESOLVE_TIMEOUT`
 

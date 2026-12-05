@@ -63,6 +63,8 @@ export class StreamResolver {
     const cached = await this.responseCache.getRaw<Stream[]>(cacheKey);
     if (cached?.value && cached.expires) {
       const ttl = cached.expires - Date.now();
+
+      /* istanbul ignore else */
       if (ttl > 0) {
         this.logger.info(`Got ${cached.value.length} streams from response cache`, ctx);
 
