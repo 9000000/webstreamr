@@ -12,13 +12,8 @@ exports[`Vidrock handle breaking bad s01e01 1`] = `
       "extractorId": "vidrock",
       "height": 1080,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://planetaryodyssey.xyz/tv/KJPh1PNiwC1aP0g1aUToJrosdSkf-q1WwPfHcsjj1p0.cOA8w9d0/bigtits.m3u8",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9wbGFuZXRhcnlvZHlzc2V5Lnh5ei90di9LSlBoMVBOaXdDMWFQMGcxYVVUb0pyb3NkU2tmLXExV3dQZkhjc2pqMXAwLmNPQTh3OWQwL2JpZ3RpdHMubTN1OCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcm9jay5uZXQvIiwiT3JpZ2luIjoiaHR0cHM6Ly92aWRyb2NrLm5ldCIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTMxLjAuMC4wIFNhZmFyaS81MzcuMzYifX0/h_9XUPGzkNpjorzfTOfG0XGlFSApGoy8/playlist.m3u8",
   },
   {
     "format": "hls",
@@ -29,13 +24,8 @@ exports[`Vidrock handle breaking bad s01e01 1`] = `
       ],
       "extractorId": "vidrock",
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://cdn.ngcloud.app/tv/l0zZ2Ss-mnxPq293rE7BujKyvYjo766uH1FHmeo-Fmc.uZ4FssGo/bigtits.m3u8",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9jZG4ubmdjbG91ZC5hcHAvdHYvbDB6WjJTcy1tbnhQcTI5M3JFN0J1akt5dllqbzc2NnVIMUZIbWVvLUZtYy51WjRGc3NHby9iaWd0aXRzLm0zdTgiLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJvY2submV0LyIsIk9yaWdpbiI6Imh0dHBzOi8vdmlkcm9jay5uZXQiLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzMS4wLjAuMCBTYWZhcmkvNTM3LjM2In19/9XvhOO1qhC7aMd5cA3OGZrhjRCIIRO_g/playlist.m3u8",
   },
   {
     "format": "hls",
@@ -47,13 +37,8 @@ exports[`Vidrock handle breaking bad s01e01 1`] = `
       "extractorId": "vidrock",
       "height": 720,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://img1.hscow.com/hls_mps/57ba6bd962339881cd96be7ca2b42efec15f8b8e/720/index_287.m3u8?Expires=1796440138&KeyName=Signature&Signature=pjEoT6XtMLxibbJDcjtugWPDUpEunoNIPkNgchdL774lm-jWlrDnaT9--u6zNcdN-b2Jo0xwvV1kITKzOeR3AQ==",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pbWcxLmhzY293LmNvbS9obHNfbXBzLzU3YmE2YmQ5NjIzMzk4ODFjZDk2YmU3Y2EyYjQyZWZlYzE1ZjhiOGUvNzIwL2luZGV4XzI4Ny5tM3U4P0V4cGlyZXM9MTc5NjQ0MDEzOCZLZXlOYW1lPVNpZ25hdHVyZSZTaWduYXR1cmU9cGpFb1Q2WHRNTHhpYmJKRGNqdHVnV1BEVXBFdW5vTklQa05nY2hkTDc3NGxtLWpXbHJEbmFUOS0tdTZ6TmNkTi1iMkpvMHh3dlYxa0lUS3pPZVIzQVE9PSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcm9jay5uZXQvIiwiT3JpZ2luIjoiaHR0cHM6Ly92aWRyb2NrLm5ldCIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTMxLjAuMC4wIFNhZmFyaS81MzcuMzYifX0/gbzH6F1vy6REB3_S5rQZqiyxn3uBxu04/playlist.m3u8",
   },
   {
     "format": "hls",
@@ -65,13 +50,8 @@ exports[`Vidrock handle breaking bad s01e01 1`] = `
       "extractorId": "vidrock",
       "height": 480,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://img1.hscow.com/hls_mps/57ba6bd962339881cd96be7ca2b42efec15f8b8e/480/index_287.m3u8?Expires=1796440138&KeyName=Signature&Signature=U3ICyRNGN0iYo2AKsbCCH3Y9XjJx_01hQXOh_1KAuHSFIak3hmEk4ddW8EUeseJTbCoQGKZO28EAy-QcOa_BDw==",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pbWcxLmhzY293LmNvbS9obHNfbXBzLzU3YmE2YmQ5NjIzMzk4ODFjZDk2YmU3Y2EyYjQyZWZlYzE1ZjhiOGUvNDgwL2luZGV4XzI4Ny5tM3U4P0V4cGlyZXM9MTc5NjQ0MDEzOCZLZXlOYW1lPVNpZ25hdHVyZSZTaWduYXR1cmU9VTNJQ3lSTkdOMGlZbzJBS3NiQ0NIM1k5WGpKeF8wMWhRWE9oXzFLQXVIU0ZJYWszaG1FazRkZFc4RVVlc2VKVGJDb1FHS1pPMjhFQXktUWNPYV9CRHc9PSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcm9jay5uZXQvIiwiT3JpZ2luIjoiaHR0cHM6Ly92aWRyb2NrLm5ldCIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTMxLjAuMC4wIFNhZmFyaS81MzcuMzYifX0/h12ZgzSX8NhRYn-ZEsJYwr8t9VmEDtpf/playlist.m3u8",
   },
 ]
 `;
@@ -88,13 +68,8 @@ exports[`Vidrock handle inception 1`] = `
       "extractorId": "vidrock",
       "height": 1080,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://planetaryodyssey.xyz/movie/bTwndMfHcTPIrd1MKnTeML-80V7ndfC6yoEtqtvIc6I.sihMa9ag/bigtits.m3u8",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9wbGFuZXRhcnlvZHlzc2V5Lnh5ei9tb3ZpZS9iVHduZE1mSGNUUElyZDFNS25UZU1MLTgwVjduZGZDNnlvRXRxdHZJYzZJLnNpaE1hOWFnL2JpZ3RpdHMubTN1OCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcm9jay5uZXQvIiwiT3JpZ2luIjoiaHR0cHM6Ly92aWRyb2NrLm5ldCIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTMxLjAuMC4wIFNhZmFyaS81MzcuMzYifX0/URas9Qr-lXFIP37joeCSPZZx7lL1NwP7/playlist.m3u8",
   },
   {
     "format": "hls",
@@ -106,13 +81,8 @@ exports[`Vidrock handle inception 1`] = `
       "extractorId": "vidrock",
       "height": 720,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://img1.hscow.com/hls_mps/210544560/720/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=Lc0gKCr3lxklFpOVL-1evCFa7BOfklG76KHfJ2adKMiWF49Z7w6dUU4GwCGTEtDpqWXVE7wGVhLiqE1_pnIVCg==",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pbWcxLmhzY293LmNvbS9obHNfbXBzLzIxMDU0NDU2MC83MjAvaW5kZXhfMjg3Lm0zdTg_RXhwaXJlcz0xNzk2NDQwODA4JktleU5hbWU9U2lnbmF0dXJlJlNpZ25hdHVyZT1MYzBnS0NyM2x4a2xGcE9WTC0xZXZDRmE3Qk9ma2xHNzZLSGZKMmFkS01pV0Y0OVo3dzZkVVU0R3dDR1RFdERwcVdYVkU3d0dWaExpcUUxX3BuSVZDZz09IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyb2NrLm5ldC8iLCJPcmlnaW4iOiJodHRwczovL3ZpZHJvY2submV0IiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMzEuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9fQ/Lp4yz3ceeIwTlJ2wN2YI-Gfe-v8UQ8bN/playlist.m3u8",
   },
   {
     "format": "hls",
@@ -124,13 +94,8 @@ exports[`Vidrock handle inception 1`] = `
       "extractorId": "vidrock",
       "height": 720,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://img1.hscow.com/hls_mps/a67403cd9ac643c54c90244dba9ccede/720/index_287.m3u8?Expires=1796440809&KeyName=Signature&Signature=yOL4GZdNYzAu2Pq_MafUPx_igmnCH62lT8tnz7JrekNfTAm3XBItCJC1xvmuwRx9Dh6tD04qKSyIYZ7vssHUCQ==",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pbWcxLmhzY293LmNvbS9obHNfbXBzL2E2NzQwM2NkOWFjNjQzYzU0YzkwMjQ0ZGJhOWNjZWRlLzcyMC9pbmRleF8yODcubTN1OD9FeHBpcmVzPTE3OTY0NDA4MDkmS2V5TmFtZT1TaWduYXR1cmUmU2lnbmF0dXJlPXlPTDRHWmROWXpBdTJQcV9NYWZVUHhfaWdtbkNINjJsVDh0bno3SnJla05mVEFtM1hCSXRDSkMxeHZtdXdSeDlEaDZ0RDA0cUtTeUlZWjd2c3NIVUNRPT0iLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJvY2submV0LyIsIk9yaWdpbiI6Imh0dHBzOi8vdmlkcm9jay5uZXQiLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzMS4wLjAuMCBTYWZhcmkvNTM3LjM2In19/uFZOzEVwkLK6a8PFrIJypuOK1_HGY8yZ/playlist.m3u8",
   },
   {
     "format": "hls",
@@ -142,13 +107,8 @@ exports[`Vidrock handle inception 1`] = `
       "extractorId": "vidrock",
       "height": 480,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://img1.hscow.com/hls_mps/210544560/480/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=njH9OfsYPBJGm5RmPkYUPt1a7poyxBtHI46j7t6nG3Wnlqn_ZdfRZZVWsti3tXK1pwlEtmt6vAinJlnrLXmOAA==",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pbWcxLmhzY293LmNvbS9obHNfbXBzLzIxMDU0NDU2MC80ODAvaW5kZXhfMjg3Lm0zdTg_RXhwaXJlcz0xNzk2NDQwODA4JktleU5hbWU9U2lnbmF0dXJlJlNpZ25hdHVyZT1uakg5T2ZzWVBCSkdtNVJtUGtZVVB0MWE3cG95eEJ0SEk0Nmo3dDZuRzNXbmxxbl9aZGZSWlpWV3N0aTN0WEsxcHdsRXRtdDZ2QWluSmxuckxYbU9BQT09IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly92aWRyb2NrLm5ldC8iLCJPcmlnaW4iOiJodHRwczovL3ZpZHJvY2submV0IiwiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMzEuMC4wLjAgU2FmYXJpLzUzNy4zNiJ9fQ/ehPOpEukFLanpuR8DUAPn87HjLwZwQgx/playlist.m3u8",
   },
   {
     "format": "hls",
@@ -160,13 +120,8 @@ exports[`Vidrock handle inception 1`] = `
       "extractorId": "vidrock",
       "height": 480,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://img1.hscow.com/hls_mps/c451cc2a14a4d0e3edb35a1eaa363573/480/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=TLZebf2-7e49jOhhQ5VOukmUG1rqp5WHaY6ukapTMh3p4ZxB3_VeIlgiA2fH3FNDS3csLj7GCN2pPSMXUWvfBQ==",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pbWcxLmhzY293LmNvbS9obHNfbXBzL2M0NTFjYzJhMTRhNGQwZTNlZGIzNWExZWFhMzYzNTczLzQ4MC9pbmRleF8yODcubTN1OD9FeHBpcmVzPTE3OTY0NDA4MDgmS2V5TmFtZT1TaWduYXR1cmUmU2lnbmF0dXJlPVRMWmViZjItN2U0OWpPaGhRNVZPdWttVUcxcnFwNVdIYVk2dWthcFRNaDNwNFp4QjNfVmVJbGdpQTJmSDNGTkRTM2NzTGo3R0NOMnBQU01YVVd2ZkJRPT0iLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJvY2submV0LyIsIk9yaWdpbiI6Imh0dHBzOi8vdmlkcm9jay5uZXQiLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzMS4wLjAuMCBTYWZhcmkvNTM3LjM2In19/mRbas5Ti2XrkaZi9gQN6E_mraprn0vpo/playlist.m3u8",
   },
   {
     "format": "hls",
@@ -178,13 +133,8 @@ exports[`Vidrock handle inception 1`] = `
       "extractorId": "vidrock",
       "height": 720,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://img1.hscow.com/hls/2ab614e3fd237e215ca7a9eb4f645f78/720/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=Uccs0WBx8xxpFaTle7O8EkLH3yJWMP_vjWDCqA9pg0emn12owoMKDixIXFb-4fTNMf7AxT667NMKoI6BxG3rDQ==",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pbWcxLmhzY293LmNvbS9obHMvMmFiNjE0ZTNmZDIzN2UyMTVjYTdhOWViNGY2NDVmNzgvNzIwL2luZGV4XzI4Ny5tM3U4P0V4cGlyZXM9MTc5NjQ0MDgwOCZLZXlOYW1lPVNpZ25hdHVyZSZTaWduYXR1cmU9VWNjczBXQng4eHhwRmFUbGU3TzhFa0xIM3lKV01QX3ZqV0RDcUE5cGcwZW1uMTJvd29NS0RpeElYRmItNGZUTk1mN0F4VDY2N05NS29JNkJ4RzNyRFE9PSIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vdmlkcm9jay5uZXQvIiwiT3JpZ2luIjoiaHR0cHM6Ly92aWRyb2NrLm5ldCIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTMxLjAuMC4wIFNhZmFyaS81MzcuMzYifX0/PbSi9aHD_RhK1vAigSxrOm6t6cifgvP8/playlist.m3u8",
   },
   {
     "format": "hls",
@@ -196,13 +146,8 @@ exports[`Vidrock handle inception 1`] = `
       "extractorId": "vidrock",
       "height": 480,
     },
-    "requestHeaders": {
-      "Origin": "https://vidrock.net",
-      "Referer": "https://vidrock.net/",
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    },
     "ttl": 10800000,
-    "url": "https://img1.hscow.com/hls_mps/619903b14a833867d9cd1453e931cf21/480/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=7uZHbn2_DrvsfrXd4BwIRsgRztSKduKZswkQnpwmtRpSDQ2VgPWwWHKyJoGJ7APT6WufMHjrPc_kMIxlEyVCBQ==",
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pbWcxLmhzY293LmNvbS9obHNfbXBzLzYxOTkwM2IxNGE4MzM4NjdkOWNkMTQ1M2U5MzFjZjIxLzQ4MC9pbmRleF8yODcubTN1OD9FeHBpcmVzPTE3OTY0NDA4MDgmS2V5TmFtZT1TaWduYXR1cmUmU2lnbmF0dXJlPTd1WkhibjJfRHJ2c2ZyWGQ0QndJUnNnUnp0U0tkdUtac3drUW5wd210UnBTRFEyVmdQV3dXSEt5Sm9HSjdBUFQ2V3VmTUhqclBjX2tNSXhsRXlWQ0JRPT0iLCJoIjp7IlJlZmVyZXIiOiJodHRwczovL3ZpZHJvY2submV0LyIsIk9yaWdpbiI6Imh0dHBzOi8vdmlkcm9jay5uZXQiLCJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEzMS4wLjAuMCBTYWZhcmkvNTM3LjM2In19/AjGlBctQehmpUoqrcu5nsvCB5imLx58p/playlist.m3u8",
   },
 ]
 `;

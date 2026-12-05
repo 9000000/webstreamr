@@ -1,6 +1,7 @@
 process.env['CACHE_DIR'] = '/dev/null';
 process.env['HOST'] = 'example.test';
 process.env['PROTOCOL'] = 'https';
+process.env['HLS_PROXY_SECRET'] = 'test-secret';
 
 if (!process.env['TMDB_ACCESS_TOKEN']) {
   process.env['TMDB_ACCESS_TOKEN'] = 'some access token';

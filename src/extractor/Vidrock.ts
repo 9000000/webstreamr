@@ -1,6 +1,6 @@
 import crypto from 'crypto';
 import { Context, Format, InternalUrlResult, Meta } from '../types';
-import { findCountryCodes, guessHeightFromPlaylist } from '../utils';
+import { createHlsProxyUrl, findCountryCodes, guessHeightFromPlaylist } from '../utils';
 import { Extractor } from './Extractor';
 
 interface VidrockServer {
@@ -19,6 +19,12 @@ export class Vidrock extends Extractor {
   public readonly label = 'Vidrock';
 
   public override readonly ttl: number = 10800000; // 3h
+
+  // The CDN needs Referer/Origin on every request, randomly refuses requests and disguises segments as PNG images,
+  // which players on Android/TV cannot cope with. Streams are therefore relayed through the add-on.
+  public override readonly viaHlsProxy = true;
+
+  public override readonly cacheVersion = 2;
 
   public supports(_ctx: Context, url: URL): boolean {
     return null !== url.host.match(/vidrock/);
@@ -60,7 +66,7 @@ export class Vidrock extends Extractor {
           const countryCodes = findCountryCodes(server.language);
 
           return {
-            url: streamUrl,
+            url: createHlsProxyUrl(ctx.hostUrl, 'playlist', streamUrl, headers),
             format: Format.hls,
             label: `${this.label} ${serverName}`,
             meta: {
@@ -68,7 +74,6 @@ export class Vidrock extends Extractor {
               ...(countryCodes.length && { countryCodes }),
               ...((meta.height ?? height) && { height: meta.height ?? height }),
             },
-            requestHeaders: headers,
           };
         }),
     );

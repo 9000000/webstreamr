@@ -104,6 +104,9 @@ export class ExtractorRegistry {
     if (extractor.viaMediaFlowProxy) {
       suffix += `_${ctx.config.mediaFlowProxyUrl}`;
     }
+    if (extractor.viaHlsProxy) {
+      suffix += `_${ctx.hostUrl.host}`;
+    }
     if (extractor.cacheVersion) {
       suffix += `_${extractor.cacheVersion}`;
     }

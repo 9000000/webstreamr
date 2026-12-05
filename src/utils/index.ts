@@ -8,6 +8,7 @@ export * from './dns';
 export * from './embed';
 export * from './env';
 export * from './height';
+export * from './hls-proxy';
 export * from './id';
 export * from './language';
 export * from './lazy-extract';

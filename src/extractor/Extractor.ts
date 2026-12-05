@@ -13,6 +13,9 @@ export abstract class Extractor {
 
   public readonly viaMediaFlowProxy: boolean = false;
 
+  // results point to the add-on's own HLS relay, so they depend on the host the add-on is reached by
+  public readonly viaHlsProxy: boolean = false;
+
   protected readonly fetcher: Fetcher;
 
   public constructor(fetcher: Fetcher) {
