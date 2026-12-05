@@ -11,7 +11,7 @@ exports[`buildManifest default manifest 1`] = `
   "config": [
     {
       "key": "multi",
-      "title": "Multi 🌐 (4KHDHub, HDHub4u, RgShows, VidSrc, Vidrock, VixSrc)",
+      "title": "Multi 🌐 (4KHDHub, HDHub4u, MoviesDrive, RgShows, VidSrc, Vidrock, VixSrc)",
       "type": "checkbox",
     },
     {
@@ -41,7 +41,7 @@ exports[`buildManifest default manifest 1`] = `
     },
     {
       "key": "hi",
-      "title": "Hindi 🇮🇳 (4KHDHub, HDHub4u)",
+      "title": "Hindi 🇮🇳 (4KHDHub, HDHub4u, MoviesDrive)",
       "type": "checkbox",
     },
     {
@@ -66,12 +66,12 @@ exports[`buildManifest default manifest 1`] = `
     },
     {
       "key": "ta",
-      "title": "Tamil 🇮🇳 (4KHDHub, HDHub4u)",
+      "title": "Tamil 🇮🇳 (4KHDHub, HDHub4u, MoviesDrive)",
       "type": "checkbox",
     },
     {
       "key": "te",
-      "title": "Telugu 🇮🇳 (4KHDHub, HDHub4u)",
+      "title": "Telugu 🇮🇳 (4KHDHub, HDHub4u, MoviesDrive)",
       "type": "checkbox",
     },
     {
@@ -151,7 +151,7 @@ exports[`buildManifest default manifest 1`] = `
 
 Supported languages: Albanian, German, Castilian Spanish, French, Gujarati, Hindi, Italian, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu
 
-Supported sources: 4KHDHub, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, Kokoshka, MegaKino, MeineCloud, MostraGuarda, Movix, RgShows, StreamKiste, VerHdLink, Vidrock, VidSrc, VixSrc
+Supported sources: 4KHDHub, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, Kokoshka, MegaKino, MeineCloud, MostraGuarda, MoviesDrive, Movix, RgShows, StreamKiste, VerHdLink, Vidrock, VidSrc, VixSrc
 
 Supported extractors: ",
   "id": "webstreamr",

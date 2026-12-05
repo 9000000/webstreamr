@@ -1,0 +1,287 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`MoviesDrive handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/21123/",
+    },
+    "url": "https://hubcloud.mov/drive/mqoipvlqbm9rfrm",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/21124/",
+    },
+    "url": "https://hubcloud.mov/drive/9_elflklvyk9oyz",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/21125/",
+    },
+    "url": "https://hubcloud.mov/drive/rchclfrazflxma5",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/21126/",
+    },
+    "url": "https://hubcloud.mov/drive/zajclnszn2f6eaz",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/21127/",
+    },
+    "url": "https://hubcloud.mov/drive/lqfnupqndwajjlk",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/21128/",
+    },
+    "url": "https://hubcloud.mov/drive/eq0eg0eqo00ggxq",
+  },
+]
+`;
+
+exports[`MoviesDrive handle stranger things s05e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10487/",
+    },
+    "url": "https://hubcloud.mov/drive/ggcg1ul2ig1lcqh",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10487/",
+    },
+    "url": "https://gdflix.vip/file/1OJE0LIG23FZ2D7",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10490/",
+    },
+    "url": "https://hubcloud.mov/drive/loln7wl7wqlvdon",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10490/",
+    },
+    "url": "https://gdflix.vip/file/L1UKZ6PWyjQeonZ",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10492/",
+    },
+    "url": "https://hubcloud.mov/drive/hzxv19llv7xt7zx",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10492/",
+    },
+    "url": "https://gdflix.vip/file/qfkCULMCPeONIyR",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10494/",
+    },
+    "url": "https://hubcloud.mov/drive/m3fm3chvgmh4klc",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10494/",
+    },
+    "url": "https://gdflix.vip/file/NEE3Boss0liNMDK",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10504/",
+    },
+    "url": "https://hubcloud.mov/drive/alfzearocg1yr6o",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10504/",
+    },
+    "url": "https://gdflix.vip/file/Y30ETRIGjnZNJ0g",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10522/",
+    },
+    "url": "https://hubcloud.mov/drive/yv091vf6o5yqrq9",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "referer": "https://mdrive.lol/archive/10522/",
+    },
+    "url": "https://gdflix.vip/file/cXyXEprr5qBmzhF",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ta",
+        "te",
+      ],
+      "referer": "https://mdrive.lol/archive/10625/",
+    },
+    "url": "https://hubcloud.mov/drive/fghw8cwchsc1uco",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ta",
+        "te",
+      ],
+      "referer": "https://mdrive.lol/archive/10625/",
+    },
+    "url": "https://gdflix.vip/file/xqdXErjldsbZkH5",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ta",
+        "te",
+      ],
+      "referer": "https://mdrive.lol/archive/10631/",
+    },
+    "url": "https://hubcloud.mov/drive/mdplamxey9ssbxl",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ta",
+        "te",
+      ],
+      "referer": "https://mdrive.lol/archive/10631/",
+    },
+    "url": "https://gdflix.vip/file/VruemeVzj7tZrUh",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ta",
+        "te",
+      ],
+      "referer": "https://mdrive.lol/archive/10633/",
+    },
+    "url": "https://hubcloud.mov/drive/31qbwj1mv1ewm3v",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ta",
+        "te",
+      ],
+      "referer": "https://mdrive.lol/archive/10633/",
+    },
+    "url": "https://gdflix.vip/file/FYOFjMnsxipwDPK",
+  },
+]
+`;

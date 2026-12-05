@@ -14,6 +14,7 @@ import { Kokoshka } from './Kokoshka';
 import { MegaKino } from './MegaKino';
 import { MeineCloud } from './MeineCloud';
 import { MostraGuarda } from './MostraGuarda';
+import { MoviesDrive } from './MoviesDrive';
 import { Movix } from './Movix';
 import { RgShows } from './RgShows';
 import { Source } from './Source';
@@ -32,6 +33,7 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     // multi
     new FourKHDHub(fetcher),
     new HDHub4u(fetcher),
+    new MoviesDrive(fetcher),
     new VixSrc(fetcher),
     new VidSrc(),
     new RgShows(fetcher),
