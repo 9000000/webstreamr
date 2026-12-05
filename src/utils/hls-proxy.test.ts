@@ -1,4 +1,4 @@
-import { createHlsProxyUrl, parseHlsProxyToken, rewriteHlsPlaylist, stripHlsSegmentDisguise } from './hls-proxy';
+import { createHlsProxyUrl, listHlsMediaSegments, parseHlsProxyToken, rewriteHlsPlaylist, stripHlsSegmentDisguise } from './hls-proxy';
 
 const hostUrl = new URL('https://addon.example');
 const headers = { Referer: 'https://hoster.example/' };
@@ -87,6 +87,18 @@ describe('rewriteHlsPlaylist', () => {
     expect(lines[3]).toBe('#EXTINF:10.0,');
     expect(parseProxyUrl(lines[4] as string)).toMatchObject({ file: 'segment.ts', target: { url: new URL('https://cdn.example/hls/seg/abc') } });
     expect(lines[5]).toBe('#EXT-X-ENDLIST');
+  });
+});
+
+describe('listHlsMediaSegments', () => {
+  test('lists media segments in order', () => {
+    const media = ['#EXTM3U', '#EXT-X-KEY:METHOD=AES-128,URI="key.bin"', '#EXTINF:10.0,', 'seg/1.ts', '', '#EXTINF:10.0,', ' https://cdn2.example/2.ts ', '#EXT-X-ENDLIST'].join('\r\n');
+
+    expect(listHlsMediaSegments(media, new URL('https://cdn.example/hls/index.m3u8'))).toStrictEqual([new URL('https://cdn.example/hls/seg/1.ts'), new URL('https://cdn2.example/2.ts')]);
+  });
+
+  test('lists nothing for master playlists', () => {
+    expect(listHlsMediaSegments('#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1\n1080/index.m3u8', new URL('https://cdn.example/master.m3u8'))).toStrictEqual([]);
   });
 });
 

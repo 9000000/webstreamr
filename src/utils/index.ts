@@ -9,6 +9,7 @@ export * from './embed';
 export * from './env';
 export * from './height';
 export * from './hls-proxy';
+export * from './hls-segment-cache';
 export * from './id';
 export * from './language';
 export * from './lazy-extract';
