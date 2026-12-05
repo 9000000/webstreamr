@@ -247,7 +247,17 @@ export class Fetcher {
         throw new BlockedError(url, BlockedReason.cloudflare_challenge, response.headers);
       }
 
-      const cachedSolution = await this.flareSolverrCache.get<FlareSolverrSolution>(url.href);
+      // FlareSolverr can replay GETs (HEAD is answered with the GET response) and url-encoded POSTs.
+      // Anything else cannot be replayed faithfully, so don't return a response for a different request.
+      const method = (requestConfig?.method ?? 'GET').toUpperCase();
+      const isPost = method === 'POST';
+      if ((isPost && typeof requestConfig?.data !== 'string') || !['GET', 'HEAD', 'POST'].includes(method)) {
+        throw new BlockedError(url, BlockedReason.cloudflare_challenge, response.headers);
+      }
+      const postData = isPost ? requestConfig?.data as string : undefined;
+      const solutionCacheKey = isPost ? `POST ${url.href} ${postData}` : url.href;
+
+      const cachedSolution = await this.flareSolverrCache.get<FlareSolverrSolution>(solutionCacheKey);
       if (cachedSolution) {
         response.status = cachedSolution.status;
         response.data = cachedSolution.response;
@@ -269,8 +279,9 @@ export class Fetcher {
         const maxTimeout = parseInt(envGet('FLARESOLVERR_TIMEOUT') ?? '') || 15000;
 
         const data = {
-          cmd: 'request.get',
+          cmd: isPost ? 'request.post' : 'request.get',
           url: url.href,
+          ...(isPost && { postData }),
           session,
           session_ttl_minutes: 60,
           maxTimeout,
@@ -311,7 +322,7 @@ export class Fetcher {
 
       response.status = challengeResult.solution.status;
       response.data = challengeResult.solution.response;
-      await this.flareSolverrCache.set<FlareSolverrSolution>(url.href, challengeResult.solution, this.FLARESOLVERR_CACHE_TTL);
+      await this.flareSolverrCache.set<FlareSolverrSolution>(solutionCacheKey, challengeResult.solution, this.FLARESOLVERR_CACHE_TTL);
 
       return response;
     }
