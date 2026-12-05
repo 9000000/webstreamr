@@ -1,0 +1,208 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Vidrock handle breaking bad s01e01 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "Vidrock Nova",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "vidrock",
+      "height": 1080,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://planetaryodyssey.xyz/tv/KJPh1PNiwC1aP0g1aUToJrosdSkf-q1WwPfHcsjj1p0.cOA8w9d0/bigtits.m3u8",
+  },
+  {
+    "format": "hls",
+    "label": "Vidrock Astra",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "vidrock",
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://cdn.ngcloud.app/tv/l0zZ2Ss-mnxPq293rE7BujKyvYjo766uH1FHmeo-Fmc.uZ4FssGo/bigtits.m3u8",
+  },
+  {
+    "format": "hls",
+    "label": "Vidrock Lyra",
+    "meta": {
+      "countryCodes": [
+        "hi",
+      ],
+      "extractorId": "vidrock",
+      "height": 720,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://img1.hscow.com/hls_mps/57ba6bd962339881cd96be7ca2b42efec15f8b8e/720/index_287.m3u8?Expires=1796440138&KeyName=Signature&Signature=pjEoT6XtMLxibbJDcjtugWPDUpEunoNIPkNgchdL774lm-jWlrDnaT9--u6zNcdN-b2Jo0xwvV1kITKzOeR3AQ==",
+  },
+  {
+    "format": "hls",
+    "label": "Vidrock Elara",
+    "meta": {
+      "countryCodes": [
+        "hi",
+      ],
+      "extractorId": "vidrock",
+      "height": 480,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://img1.hscow.com/hls_mps/57ba6bd962339881cd96be7ca2b42efec15f8b8e/480/index_287.m3u8?Expires=1796440138&KeyName=Signature&Signature=U3ICyRNGN0iYo2AKsbCCH3Y9XjJx_01hQXOh_1KAuHSFIak3hmEk4ddW8EUeseJTbCoQGKZO28EAy-QcOa_BDw==",
+  },
+]
+`;
+
+exports[`Vidrock handle inception 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "Vidrock Nova",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "vidrock",
+      "height": 1080,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://planetaryodyssey.xyz/movie/bTwndMfHcTPIrd1MKnTeML-80V7ndfC6yoEtqtvIc6I.sihMa9ag/bigtits.m3u8",
+  },
+  {
+    "format": "hls",
+    "label": "Vidrock Lyra",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "vidrock",
+      "height": 720,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://img1.hscow.com/hls_mps/210544560/720/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=Lc0gKCr3lxklFpOVL-1evCFa7BOfklG76KHfJ2adKMiWF49Z7w6dUU4GwCGTEtDpqWXVE7wGVhLiqE1_pnIVCg==",
+  },
+  {
+    "format": "hls",
+    "label": "Vidrock Elara",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "vidrock",
+      "height": 720,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://img1.hscow.com/hls_mps/a67403cd9ac643c54c90244dba9ccede/720/index_287.m3u8?Expires=1796440809&KeyName=Signature&Signature=yOL4GZdNYzAu2Pq_MafUPx_igmnCH62lT8tnz7JrekNfTAm3XBItCJC1xvmuwRx9Dh6tD04qKSyIYZ7vssHUCQ==",
+  },
+  {
+    "format": "hls",
+    "label": "Vidrock Vega",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "vidrock",
+      "height": 480,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://img1.hscow.com/hls_mps/210544560/480/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=njH9OfsYPBJGm5RmPkYUPt1a7poyxBtHI46j7t6nG3Wnlqn_ZdfRZZVWsti3tXK1pwlEtmt6vAinJlnrLXmOAA==",
+  },
+  {
+    "format": "hls",
+    "label": "Vidrock Aether",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "vidrock",
+      "height": 480,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://img1.hscow.com/hls_mps/c451cc2a14a4d0e3edb35a1eaa363573/480/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=TLZebf2-7e49jOhhQ5VOukmUG1rqp5WHaY6ukapTMh3p4ZxB3_VeIlgiA2fH3FNDS3csLj7GCN2pPSMXUWvfBQ==",
+  },
+  {
+    "format": "hls",
+    "label": "Vidrock Solara",
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "extractorId": "vidrock",
+      "height": 720,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://img1.hscow.com/hls/2ab614e3fd237e215ca7a9eb4f645f78/720/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=Uccs0WBx8xxpFaTle7O8EkLH3yJWMP_vjWDCqA9pg0emn12owoMKDixIXFb-4fTNMf7AxT667NMKoI6BxG3rDQ==",
+  },
+  {
+    "format": "hls",
+    "label": "Vidrock Altair",
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "extractorId": "vidrock",
+      "height": 480,
+    },
+    "requestHeaders": {
+      "Origin": "https://vidrock.net",
+      "Referer": "https://vidrock.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://img1.hscow.com/hls_mps/619903b14a833867d9cd1453e931cf21/480/index_287.m3u8?Expires=1796440808&KeyName=Signature&Signature=7uZHbn2_DrvsfrXd4BwIRsgRztSKduKZswkQnpwmtRpSDQ2VgPWwWHKyJoGJ7APT6WufMHjrPc_kMIxlEyVCBQ==",
+  },
+]
+`;

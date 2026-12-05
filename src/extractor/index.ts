@@ -16,9 +16,11 @@ import { RgShows } from './RgShows';
 import { SaveFiles } from './SaveFiles';
 import { StreamEmbed } from './StreamEmbed';
 import { Streamtape } from './Streamtape';
+import { StreamWish } from './StreamWish';
 import { SuperVideo } from './SuperVideo';
 import { Uqload } from './Uqload';
 import { Vidora } from './Vidora';
+import { Vidrock } from './Vidrock';
 import { VidSrc } from './VidSrc';
 import { VixSrc } from './VixSrc';
 import { Voe } from './Voe';
@@ -47,10 +49,12 @@ export const createExtractors = (fetcher: Fetcher): Extractor[] => {
     new RgShows(fetcher),
     new SaveFiles(fetcher),
     new StreamEmbed(fetcher),
+    new StreamWish(fetcher),
     new Streamtape(fetcher),
     new SuperVideo(fetcher),
     new Uqload(fetcher),
     new Vidora(fetcher),
+    new Vidrock(fetcher),
     new VidSrc(fetcher, [ // https://vidsrc.domains/
       'vidsrcme.ru',
       'vidsrcme.su',

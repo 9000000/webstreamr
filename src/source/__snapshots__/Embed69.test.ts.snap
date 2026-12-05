@@ -1,0 +1,136 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Embed69 does not return mx content for es 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "es",
+      ],
+      "referer": "https://embed69.org/f/tt1375666",
+      "title": "Inception",
+    },
+    "url": "https://morencius.com/embed/eax3iflli61j",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "es",
+      ],
+      "referer": "https://embed69.org/f/tt1375666",
+      "title": "Inception",
+    },
+    "url": "https://voe.sx/e/hyr1jxoqtz9e",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "es",
+      ],
+      "referer": "https://embed69.org/f/tt1375666",
+      "title": "Inception",
+    },
+    "url": "https://hglink.to/e/je0nkrqno5qm",
+  },
+]
+`;
+
+exports[`Embed69 handle breaking bad s1e1 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "mx",
+      ],
+      "referer": "https://embed69.org/f/tt0903747-1x01",
+      "title": "Breaking Bad 1X01",
+    },
+    "url": "https://morencius.com/embed/uoujqybusqw9",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "mx",
+      ],
+      "referer": "https://embed69.org/f/tt0903747-1x01",
+      "title": "Breaking Bad 1X01",
+    },
+    "url": "https://voe.sx/e/njrlxus9z5w8",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "mx",
+      ],
+      "referer": "https://embed69.org/f/tt0903747-1x01",
+      "title": "Breaking Bad 1X01",
+    },
+    "url": "https://hglink.to/e/o0tzovv5f3t2",
+  },
+]
+`;
+
+exports[`Embed69 handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "mx",
+      ],
+      "referer": "https://embed69.org/f/tt1375666",
+      "title": "Inception",
+    },
+    "url": "https://morencius.com/embed/wghhcbbt2xdv",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "mx",
+      ],
+      "referer": "https://embed69.org/f/tt1375666",
+      "title": "Inception",
+    },
+    "url": "https://voe.sx/e/ia359b1sbgui",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "mx",
+      ],
+      "referer": "https://embed69.org/f/tt1375666",
+      "title": "Inception",
+    },
+    "url": "https://hglink.to/e/go97yqs852mn",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "es",
+      ],
+      "referer": "https://embed69.org/f/tt1375666",
+      "title": "Inception",
+    },
+    "url": "https://morencius.com/embed/eax3iflli61j",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "es",
+      ],
+      "referer": "https://embed69.org/f/tt1375666",
+      "title": "Inception",
+    },
+    "url": "https://voe.sx/e/hyr1jxoqtz9e",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "es",
+      ],
+      "referer": "https://embed69.org/f/tt1375666",
+      "title": "Inception",
+    },
+    "url": "https://hglink.to/e/je0nkrqno5qm",
+  },
+]
+`;

@@ -1,0 +1,60 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`StreamWish deleted file 1`] = `[]`;
+
+exports[`StreamWish embedwish.com /e/ 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "StreamWish",
+    "meta": {
+      "extractorId": "streamwish",
+      "height": 720,
+    },
+    "requestHeaders": {
+      "Origin": "https://embedwish.com",
+      "Referer": "https://embedwish.com/",
+    },
+    "ttl": 900000,
+    "url": "https://embedwish.com/stream/zdr7jJtmm82Bvbmxc-R59g/kjhhiuahiuhgihdf/1796473627/53142313/master.m3u8",
+  },
+]
+`;
+
+exports[`StreamWish hdstream4u.com /file/ 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "StreamWish",
+    "meta": {
+      "extractorId": "streamwish",
+      "height": 960,
+    },
+    "requestHeaders": {
+      "Origin": "https://hdstream4u.com",
+      "Referer": "https://hdstream4u.com/",
+    },
+    "ttl": 900000,
+    "url": "https://hdstream4u.com/stream/B6ZduAmHG3YGWSBY90olVw/hjkrhuihghfvu/1796473629/35966493/master.m3u8",
+  },
+]
+`;
+
+exports[`StreamWish streamwish.to JS loader falls back to mirror 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "StreamWish",
+    "meta": {
+      "extractorId": "streamwish",
+      "height": 480,
+    },
+    "requestHeaders": {
+      "Origin": "https://embedwish.com",
+      "Referer": "https://embedwish.com/",
+    },
+    "ttl": 900000,
+    "url": "https://embedwish.com/stream/YNsBSsc_m4FfECM12uA_xQ/kjhhiuahiuhgihdf/1796473628/15148414/master.m3u8",
+  },
+]
+`;

@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Vidrock handle one battle after another 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "One Battle After Another (2025)",
+    },
+    "url": "https://vidrock.net/api/movie/1054867",
+  },
+]
+`;
+
+exports[`Vidrock handle stranger things s05e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Stranger Things S05E01",
+    },
+    "url": "https://vidrock.net/api/tv/66732/5/1",
+  },
+]
+`;

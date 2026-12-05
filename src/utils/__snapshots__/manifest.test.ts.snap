@@ -11,7 +11,7 @@ exports[`buildManifest default manifest 1`] = `
   "config": [
     {
       "key": "multi",
-      "title": "Multi 🌐 (4KHDHub, HDHub4u, RgShows, VidSrc, VixSrc)",
+      "title": "Multi 🌐 (4KHDHub, HDHub4u, RgShows, VidSrc, Vidrock, VixSrc)",
       "type": "checkbox",
     },
     {
@@ -26,7 +26,7 @@ exports[`buildManifest default manifest 1`] = `
     },
     {
       "key": "es",
-      "title": "Castilian Spanish 🇪🇸 (CineHDPlus, Cuevana, HomeCine, VerHdLink)",
+      "title": "Castilian Spanish 🇪🇸 (CineHDPlus, Cuevana, Embed69, HomeCine, VerHdLink)",
       "type": "checkbox",
     },
     {
@@ -56,7 +56,7 @@ exports[`buildManifest default manifest 1`] = `
     },
     {
       "key": "mx",
-      "title": "Latin American Spanish 🇲🇽 (CineHDPlus, Cuevana, HomeCine, VerHdLink)",
+      "title": "Latin American Spanish 🇲🇽 (CineHDPlus, Cuevana, Embed69, HomeCine, VerHdLink)",
       "type": "checkbox",
     },
     {
@@ -151,7 +151,7 @@ exports[`buildManifest default manifest 1`] = `
 
 Supported languages: Albanian, German, Castilian Spanish, French, Gujarati, Hindi, Italian, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu
 
-Supported sources: 4KHDHub, CineHDPlus, Cuevana, Einschalten, Eurostreaming, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, Kokoshka, MegaKino, MeineCloud, MostraGuarda, Movix, RgShows, StreamKiste, VerHdLink, VidSrc, VixSrc
+Supported sources: 4KHDHub, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, Kokoshka, MegaKino, MeineCloud, MostraGuarda, Movix, RgShows, StreamKiste, VerHdLink, Vidrock, VidSrc, VixSrc
 
 Supported extractors: ",
   "id": "webstreamr",

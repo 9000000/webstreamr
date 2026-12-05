@@ -22,6 +22,7 @@ export class LuluStream extends Extractor {
         '732eg54de642sa.sbs',
         'cdn1.site',
         'd00ds.site',
+        'lplaygo.com',
         'streamhihi.com',
       ].includes(url.host);
 

@@ -2,6 +2,7 @@ import { envGet, Fetcher } from '../utils';
 import { CineHDPlus } from './CineHDPlus';
 import { Cuevana } from './Cuevana';
 import { Einschalten } from './Einschalten';
+import { Embed69 } from './Embed69';
 import { Eurostreaming } from './Eurostreaming';
 import { FourKHDHub } from './FourKHDHub';
 import { Frembed } from './Frembed';
@@ -18,6 +19,7 @@ import { RgShows } from './RgShows';
 import { Source } from './Source';
 import { StreamKiste } from './StreamKiste';
 import { VerHdLink } from './VerHdLink';
+import { Vidrock } from './Vidrock';
 import { VidSrc } from './VidSrc';
 import { VixSrc } from './VixSrc';
 
@@ -33,11 +35,13 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new VixSrc(fetcher),
     new VidSrc(),
     new RgShows(fetcher),
+    new Vidrock(fetcher),
     // AL
     new Kokoshka(fetcher),
     // ES / MX
     new CineHDPlus(fetcher),
     new Cuevana(fetcher),
+    new Embed69(fetcher),
     new HomeCine(fetcher),
     new VerHdLink(fetcher),
     // DE

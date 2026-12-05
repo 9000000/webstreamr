@@ -13,7 +13,7 @@ export class Mixdrop extends Extractor {
   public override viaMediaFlowProxy = true;
 
   public supports(ctx: Context, url: URL): boolean {
-    return null !== url.host.match(/mixdrop|mixdrp|mixdroop|m1xdrop/) && supportsMediaFlowProxy(ctx);
+    return null !== url.host.match(/mi*1*xdro*p|md(3b0j6hj|bekjwqa|fx9dc8n|y48tn97|zsmutpcvykb)/) && supportsMediaFlowProxy(ctx);
   }
 
   public override readonly normalize = (url: URL): URL => new URL(url.href.replace('/f/', '/e/'));
