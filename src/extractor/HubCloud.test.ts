@@ -22,8 +22,12 @@ describe('HubCloud', () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.one/drive/nknlofk8snfnknh'))).toMatchSnapshot();
   });
 
-  test('handle inception 2010 with direct download link instead of 10Gbps link', async () => {
-    expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.mov/drive/mqoipvlqbm9rfrm'))).toMatchSnapshot();
+  test('drops dead direct download links and never uses 10Gbps links', async () => {
+    expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.mov/drive/mqoipvlqbm9rfrm'))).toStrictEqual([]);
+  });
+
+  test('keeps direct download link if it serves the file', async () => {
+    expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.mov/drive/downloadalive1'))).toMatchSnapshot();
   });
 
   test('keeps PixelServer link if pixeldrain file still exists', async () => {

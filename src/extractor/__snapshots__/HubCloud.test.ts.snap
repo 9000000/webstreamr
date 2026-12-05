@@ -97,7 +97,7 @@ exports[`HubCloud handle goat 2026 1`] = `
 ]
 `;
 
-exports[`HubCloud handle inception 2010 with direct download link instead of 10Gbps link 1`] = `
+exports[`HubCloud keeps direct download link if it serves the file 1`] = `
 [
   {
     "format": "unknown",
@@ -113,7 +113,7 @@ exports[`HubCloud handle inception 2010 with direct download link instead of 10G
       "title": "[[ moviesdrives.com ]] Inception.2010.480p.BluRay.Hindi-English.ESub.x264- moviesdrives.com.mkv",
     },
     "ttl": 3600000,
-    "url": "https://myfiles.directfile2.workers.dev/58cab839e57f7888a4dbee3b770508f09a00d2aa60c44ca8edfc97f055bac33d52a5237a68f71a789ee4aa6a4670421d::ac7c64c512c65c49c531cb9c6ce7a44a/1398023145/[[%20moviesdrives.com%20]]%20Inception.2010.480p.BluRay.Hindi-English.ESub.x264-%20moviesdrives.com.mkv",
+    "url": "https://alive.example.workers.dev/file/Inception.2010.480p.mkv",
   },
 ]
 `;

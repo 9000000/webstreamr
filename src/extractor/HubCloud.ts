@@ -14,7 +14,7 @@ export class HubCloud extends Extractor {
   // "10Gbps" links are not used: they resolve to Google download URLs which ignore Range requests and do not play in Stremio.
   public override readonly ttl: number = 3600000; // 1h
 
-  public override readonly cacheVersion = 3;
+  public override readonly cacheVersion = 4;
 
   public supports(_ctx: Context, url: URL): boolean {
     return null !== url.host.match(/hubcloud/);
@@ -72,6 +72,37 @@ export class HubCloud extends Extractor {
         }),
     );
 
+    // "Download File" links point to Cloudflare workers serving the file from Google Drive.
+    // HubCloud keeps listing them after the Drive file was deleted, they then fail on playback.
+    const downloadUrlResults = await Promise.all(
+      $('a')
+        .filter((_i, el) => $(el).text().includes('Download File') && !/hubcloud/.test(new URL($(el).attr('href') as string, url).host))
+        .map((_i, el) => new URL($(el).attr('href') as string, url))
+        .toArray()
+        .map(async (downloadUrl): Promise<InternalUrlResult | undefined> => {
+          try {
+            // the size limit also drops servers ignoring Range requests, Stremio cannot play from those
+            await this.fetcher.fetch(ctx, downloadUrl, { headers: { Range: 'bytes=0-0' }, maxContentLength: 1024, timeout: 5000 });
+          } catch {
+            return undefined;
+          }
+
+          return {
+            url: downloadUrl,
+            format: Format.unknown,
+            label: `${this.label} (Download)`,
+            meta: {
+              ...meta,
+              bytes: bytes.parse($('#size').text()) as number,
+              extractorId: `${this.id}_download`,
+              countryCodes,
+              height,
+              title,
+            },
+          };
+        }),
+    );
+
     return [
       ...$('a')
         .filter((_i, el) => {
@@ -117,22 +148,7 @@ export class HubCloud extends Extractor {
             },
           };
         }).toArray(),
-      // "Download File" links point to a Cloudflare worker serving the file directly
-      ...$('a')
-        .filter((_i, el) => $(el).text().includes('Download File') && !/hubcloud/.test(new URL($(el).attr('href') as string, url).host))
-        .map((_i, el) => ({
-          url: new URL($(el).attr('href') as string, url),
-          format: Format.unknown,
-          label: `${this.label} (Download)`,
-          meta: {
-            ...meta,
-            bytes: bytes.parse($('#size').text()) as number,
-            extractorId: `${this.id}_download`,
-            countryCodes,
-            height,
-            title,
-          },
-        })).toArray(),
+      ...downloadUrlResults.filter(urlResult => urlResult !== undefined),
       ...pixelServerUrlResults.filter(urlResult => urlResult !== undefined),
     ];
   };
