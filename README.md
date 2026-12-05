@@ -31,7 +31,6 @@
 - [Environment variables](#environment-variables)
 - [MediaFlow Proxy](#mediaflow-proxy)
 - [Known issues / limitations](#known-issues--limitations)
-- [Hosted options](#hosted-options)
 
 ## Features
 
@@ -290,18 +289,6 @@ MediaFlow Proxy can be self-hosted or bought as a bundle from [ElfHosted](https:
 - FlareSolverr cookies cannot be reused, most likely because Cloudflare uses TLS fingerprinting. FlareSolverr keeps one session per host, so it stays fast.
 - VidSrc works but rate limits heavily, so it is only queried as fallback when nothing else is found.
 - RgShows detects shared usage and blocks IPs, so it only works on private instances.
-
-## Hosted options
-
-### Public instance
-
-A public instance of the **upstream** version is available at https://webstreamr.hayd.uk. Hosting is donated by [ElfHosted](https://elfhosted.com) and maintained by [Hayduk](https://hayd.uk).
-
-### ElfHosted
-
-ElfHosted offers [ready-to-go WebStreamr instances](https://store.elfhosted.com/product/webstreamr/) with $1, 7-day trials; 33% of the subscription supports the upstream developer. ❤️
-
-They also host other [top Stremio add-ons](https://store.elfhosted.com/product-category/stremio-addons/elf/webstreamr/) and [streaming bundles with Plex, Emby or Jellyfin](https://store.elfhosted.com/product-category/streaming-bundles/elf/webstreamr/).
 
 ## Credits
 
