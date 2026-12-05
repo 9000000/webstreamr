@@ -11,6 +11,8 @@ interface VidrockServer {
 
 type VidrockApiData = Record<string, VidrockServer>;
 
+const LIVENESS_CHECK_ATTEMPTS = 3;
+
 const KEY = Buffer.from('7f3e9c2a8b5d1f4e6a9c3b7d2e5f8a1c4b6d9e2f5a8c1b4d7e9f2a5c8b1d4e7f', 'hex');
 
 export class Vidrock extends Extractor {
@@ -39,6 +41,8 @@ export class Vidrock extends Extractor {
 
     const data = await this.fetcher.json(ctx, url, { headers }) as VidrockApiData;
 
+    const errors: unknown[] = [];
+
     const results = await Promise.all(
       Object.entries(data)
         .filter(([, server]) => server.url && server.type === 'hls')
@@ -57,8 +61,9 @@ export class Vidrock extends Extractor {
           } else {
             try {
               // Also acts as a liveness check, some servers regularly respond with 403/502
-              height = await guessHeightFromPlaylist(ctx, this.fetcher, streamUrl, { headers });
-            } catch {
+              height = await this.guessHeightWithRetry(ctx, streamUrl, headers);
+            } catch (error) {
+              errors.push(error);
               return undefined;
             }
           }
@@ -78,7 +83,26 @@ export class Vidrock extends Extractor {
         }),
     );
 
-    return results.filter(result => result !== undefined);
+    const urlResults = results.filter(result => result !== undefined);
+
+    // The CDN refuses requests at random. Report an error instead of "no streams", errors are not cached.
+    if (!urlResults.length && errors.length) {
+      throw errors[0];
+    }
+
+    return urlResults;
+  };
+
+  private async guessHeightWithRetry(ctx: Context, streamUrl: URL, headers: Record<string, string>): Promise<number | undefined> {
+    for (let attempt = 1; ; attempt++) {
+      try {
+        return await guessHeightFromPlaylist(ctx, this.fetcher, streamUrl, { headers });
+      } catch (error) {
+        if (attempt >= LIVENESS_CHECK_ATTEMPTS) {
+          throw error;
+        }
+      }
+    }
   };
 
   private decrypt(encrypted: string): URL | undefined {
