@@ -10,9 +10,10 @@ export class HubCloud extends Extractor {
 
   public readonly label = 'HubCloud';
 
-  public override readonly ttl: number = 43200000; // 12h
+  // FSL links expire after 8h and 10Gbps links resolve to short-lived download URLs, lazy extraction re-resolves on playback
+  public override readonly ttl: number = 3600000; // 1h
 
-  public override readonly cacheVersion = 1;
+  public override readonly cacheVersion = 2;
 
   public supports(_ctx: Context, url: URL): boolean {
     return null !== url.host.match(/hubcloud/);
@@ -70,6 +71,41 @@ export class HubCloud extends Extractor {
         }),
     );
 
+    const tenGbpsUrlResults = await Promise.all(
+      $('a')
+        .filter((_i, el) => $(el).text().includes('10Gbps'))
+        .map((_i, el) => $(el).attr('href') as string)
+        .toArray()
+        .map(async (href): Promise<InternalUrlResult | undefined> => {
+          // redirects via a worker to a download page wrapper which carries the actual file URL as `link` parameter.
+          // These redirectors come and go, a broken one must not take down the other links of the file.
+          let link: string | null;
+          try {
+            const redirectUrl = await this.fetcher.getFinalRedirectUrl(ctx, new URL(href), { headers: { Referer: url.href } }, 3);
+            link = redirectUrl.searchParams.get('link');
+          } catch {
+            return undefined;
+          }
+          if (!link) {
+            return undefined;
+          }
+
+          return {
+            url: new URL(link),
+            format: Format.unknown,
+            label: `${this.label} (10Gbps)`,
+            meta: {
+              ...meta,
+              bytes: bytes.parse($('#size').text()) as number,
+              extractorId: `${this.id}_10gbps`,
+              countryCodes,
+              height,
+              title,
+            },
+          };
+        }),
+    );
+
     return [
       ...$('a')
         .filter((_i, el) => {
@@ -116,6 +152,7 @@ export class HubCloud extends Extractor {
           };
         }).toArray(),
       ...pixelServerUrlResults.filter(urlResult => urlResult !== undefined),
+      ...tenGbpsUrlResults.filter(urlResult => urlResult !== undefined),
     ];
   };
 }
