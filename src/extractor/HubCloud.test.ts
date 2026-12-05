@@ -22,7 +22,7 @@ describe('HubCloud', () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.one/drive/nknlofk8snfnknh'))).toMatchSnapshot();
   });
 
-  test('handle inception 2010 with 10Gbps link', async () => {
+  test('handle inception 2010 with direct download link instead of 10Gbps link', async () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.mov/drive/mqoipvlqbm9rfrm'))).toMatchSnapshot();
   });
 

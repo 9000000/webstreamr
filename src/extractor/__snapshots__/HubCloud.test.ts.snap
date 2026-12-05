@@ -97,23 +97,23 @@ exports[`HubCloud handle goat 2026 1`] = `
 ]
 `;
 
-exports[`HubCloud handle inception 2010 with 10Gbps link 1`] = `
+exports[`HubCloud handle inception 2010 with direct download link instead of 10Gbps link 1`] = `
 [
   {
     "format": "unknown",
-    "label": "HubCloud (10Gbps)",
+    "label": "HubCloud (Download)",
     "meta": {
       "bytes": 570173685,
       "countryCodes": [
         "en",
         "hi",
       ],
-      "extractorId": "hubcloud_10gbps",
+      "extractorId": "hubcloud_download",
       "height": 480,
       "title": "[[ moviesdrives.com ]] Inception.2010.480p.BluRay.Hindi-English.ESub.x264- moviesdrives.com.mkv",
     },
     "ttl": 3600000,
-    "url": "https://video-downloads.googleusercontent.com/ADGPM2nGh_KLNKS670PIIehGOOXNzNWJ-iGO3E2DVFYwqIwB6hu3Y3oQQFqn8HDUBObbYV8yqAktbBwZe-J3qCZR1AoRpaPwrlbBqhA-oMmu5jVIELShJMm9Vk6xyAqIM4cfSgt9YIrWonzGldhO56hfpczxzsagtjcQVI7MUIGy1r3eQzNrgIzMBVe2VwkdpTNhWRJwKPynz-1m43FyL_KTbkoshrFPodDnziy75oPJkE8Lz-Os6DMCmH9yg-oRIXQmqjUCbdIer3lkgMcTiRmMjPDqdSmiQw",
+    "url": "https://myfiles.directfile2.workers.dev/58cab839e57f7888a4dbee3b770508f09a00d2aa60c44ca8edfc97f055bac33d52a5237a68f71a789ee4aa6a4670421d::ac7c64c512c65c49c531cb9c6ce7a44a/1398023145/[[%20moviesdrives.com%20]]%20Inception.2010.480p.BluRay.Hindi-English.ESub.x264-%20moviesdrives.com.mkv",
   },
 ]
 `;
