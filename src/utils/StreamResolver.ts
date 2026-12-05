@@ -92,7 +92,8 @@ export class StreamResolver {
     const config = Object.keys(ctx.config).sort().map(key => [key, ctx.config[key as keyof typeof ctx.config]]);
     const configHash = createHash('sha1').update(JSON.stringify(config)).digest('hex');
 
-    return `${type}_${id.toString()}_${configHash}`;
+    // responses contain URLs pointing to the add-on itself (lazy extraction, HLS relay), so they depend on the host it was reached by
+    return `${type}_${id.toString()}_${configHash}_${ctx.hostUrl.host}`;
   }
 
   private async resolveUncached(ctx: Context, sources: Source[], type: ContentType, id: Id): Promise<ResolveResponse> {

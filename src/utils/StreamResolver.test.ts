@@ -511,6 +511,19 @@ describe('resolve', () => {
       expect(handleSourceSpy).toHaveBeenCalledTimes(2);
     });
 
+    test('uses separate cache entries per add-on host', async () => {
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new PassThroughExtractor(fetcher)]));
+      const source = new StaticSource('hostsource');
+      const handleSourceSpy = jest.spyOn(source, 'handle');
+      const id = new ImdbId('tt11110005', undefined, undefined);
+
+      await streamResolver.resolve({ ...ctx, hostUrl: new URL('http://192.168.0.2:51546') }, [source], 'movie', id);
+      await streamResolver.resolve({ ...ctx, hostUrl: new URL('http://addon.example:51546') }, [source], 'movie', id);
+      await streamResolver.resolve({ ...ctx, hostUrl: new URL('http://addon.example:51546') }, [source], 'movie', id);
+
+      expect(handleSourceSpy).toHaveBeenCalledTimes(2);
+    });
+
     test('does not cache partial responses', async () => {
       const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new PassThroughExtractor(fetcher)]));
       const failingSource = new StaticSource('failingsource', true);
