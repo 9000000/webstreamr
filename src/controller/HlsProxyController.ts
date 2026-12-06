@@ -4,7 +4,7 @@ import axios, { AxiosInstance, AxiosResponse } from 'axios';
 import { Request, Response, Router } from 'express';
 import winston from 'winston';
 import { Context } from '../types';
-import { cachedLookup, contextFromRequestAndResponse, HlsSegment, HlsSegmentCache, listHlsMediaSegments, parseHlsProxyToken, rewriteHlsPlaylist, stripHlsSegmentDisguise } from '../utils';
+import { cachedLookup, contextFromRequestAndResponse, parseHlsProxyToken, rewriteHlsPlaylist, stripHlsSegmentDisguise } from '../utils';
 
 const MAX_ATTEMPTS = 5;
 const RETRY_DELAY = 250;
@@ -13,14 +13,12 @@ const TIMEOUT = 20000;
 /**
  * Relays HLS streams of hosters which players on some devices cannot play directly:
  * required request headers are added, randomly refused requests are retried and disguised segments are unwrapped.
- * Upcoming segments are fetched ahead, so retries happen before the player needs the segment.
  */
 export class HlsProxyController {
   public readonly router: Router;
 
   private readonly logger: winston.Logger;
   private readonly axios: AxiosInstance;
-  private readonly segmentCache: HlsSegmentCache;
 
   public constructor(logger: winston.Logger) {
     this.router = Router();
@@ -32,7 +30,6 @@ export class HlsProxyController {
       timeout: TIMEOUT,
       validateStatus: () => true,
     });
-    this.segmentCache = new HlsSegmentCache(this.fetchSegment.bind(this));
 
     this.router.get('/hls/:token/:signature/playlist.m3u8', this.playlist.bind(this));
     this.router.get('/hls/:token/:signature/segment.ts', this.segment.bind(this));
@@ -53,12 +50,9 @@ export class HlsProxyController {
       return;
     }
 
-    const playlistUrl = new URL(response.request?.res?.responseUrl ?? target.url.href);
-    this.segmentCache.rememberPlaylist(listHlsMediaSegments(response.data as string, playlistUrl), target.headers);
-
     res.setHeader('Content-Type', 'application/vnd.apple.mpegurl');
     res.setHeader('Cache-Control', 'no-cache');
-    res.send(rewriteHlsPlaylist(response.data as string, playlistUrl, ctx.hostUrl, target.headers));
+    res.send(rewriteHlsPlaylist(response.data as string, new URL(response.request?.res?.responseUrl ?? target.url.href), ctx.hostUrl, target.headers));
   };
 
   private async segment(req: Request, res: Response) {
@@ -68,39 +62,24 @@ export class HlsProxyController {
       return;
     }
 
-    const segment = await this.segmentCache.get(contextFromRequestAndResponse(req, res), target.url, target.headers);
-    // the player may have gone away meanwhile, e.g. after seeking
-    if (res.destroyed) {
-      return;
-    }
-
-    if (!segment) {
+    const response = await this.fetchWithRetry(contextFromRequestAndResponse(req, res), target.url, target.headers, 'arraybuffer', res);
+    if (!response) {
       res.status(502).send('Upstream unavailable');
       return;
-    }
-
-    res.setHeader('Content-Type', segment.contentType);
-    res.setHeader('Cache-Control', 'public, max-age=3600');
-    res.send(segment.data);
-  };
-
-  // shared by the requesting player and prefetching, so it is not aborted when the player goes away
-  private async fetchSegment(ctx: Context, url: URL, headers: Record<string, string>): Promise<HlsSegment | undefined> {
-    const response = await this.fetchWithRetry(ctx, url, headers, 'arraybuffer');
-    if (!response) {
-      return undefined;
     }
 
     const data = stripHlsSegmentDisguise(Buffer.from(response.data as ArrayBuffer));
     const isTransportStream = data[0] === 0x47;
 
-    return { data, contentType: isTransportStream ? 'video/mp2t' : `${response.headers['content-type'] ?? 'application/octet-stream'}` };
+    res.setHeader('Content-Type', isTransportStream ? 'video/mp2t' : `${response.headers['content-type'] ?? 'application/octet-stream'}`);
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.send(data);
   };
 
-  private async fetchWithRetry(ctx: Context, url: URL, headers: Record<string, string>, responseType: 'text' | 'arraybuffer', res?: Response): Promise<AxiosResponse | undefined> {
+  private async fetchWithRetry(ctx: Context, url: URL, headers: Record<string, string>, responseType: 'text' | 'arraybuffer', res: Response): Promise<AxiosResponse | undefined> {
     const abortController = new AbortController();
     // stop fetching (and retrying) when the player went away, e.g. after seeking
-    res?.on('close', () => {
+    res.on('close', () => {
       if (!res.writableFinished) {
         abortController.abort();
       }

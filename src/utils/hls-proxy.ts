@@ -127,18 +127,3 @@ export const stripHlsSegmentDisguise = (data: Buffer): Buffer => {
 
   return data;
 };
-
-/**
- * Lists the media segments of a media playlist in playback order. Master playlists have none.
- */
-export const listHlsMediaSegments = (content: string, playlistUrl: URL): URL[] => {
-  if (content.includes('#EXT-X-STREAM-INF')) {
-    return [];
-  }
-
-  return content
-    .split(/\r?\n/)
-    .map(line => line.trim())
-    .filter(line => line && !line.startsWith('#'))
-    .map(line => new URL(line, playlistUrl));
-};
