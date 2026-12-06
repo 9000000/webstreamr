@@ -7,6 +7,7 @@ import { Extractor } from './Extractor';
 import { Fastream } from './Fastream';
 import { FileLions } from './FileLions';
 import { FileMoon } from './FileMoon';
+import { FirePlayer } from './FirePlayer';
 import { Fsst } from './Fsst';
 import { HubCloud } from './HubCloud';
 import { HubDrive } from './HubDrive';
@@ -42,6 +43,7 @@ export const createExtractors = (fetcher: Fetcher): Extractor[] => {
     new Fastream(fetcher),
     new FileLions(fetcher),
     new FileMoon(fetcher),
+    new FirePlayer(fetcher),
     new Fsst(fetcher),
     hubCloud,
     new HubDrive(fetcher, hubCloud),

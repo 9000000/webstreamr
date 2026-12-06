@@ -1,4 +1,5 @@
 import { envGet, Fetcher } from '../utils';
+import { AnimeSalt } from './AnimeSalt';
 import { CineHDPlus } from './CineHDPlus';
 import { Cuevana } from './Cuevana';
 import { Einschalten } from './Einschalten';
@@ -48,6 +49,7 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new Filmi9(fetcher),
     new Filmifen(fetcher),
     new Filmizip(fetcher),
+    new AnimeSalt(fetcher),
     // AL
     new Kokoshka(fetcher),
     // ES / MX

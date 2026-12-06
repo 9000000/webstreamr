@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`AnimeSalt handle jujutsu kaisen 0 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+        "ta",
+        "te",
+      ],
+      "referer": "https://animesalt.cx/movies/jujutsu-kaisen-0/",
+      "title": "Jujutsu Kaisen 0 - Watch Now in Hindi, Tamil, Telugu, English & Japanese",
+    },
+    "url": "https://ravok.buzz/video/6613167eafbef4130c088f48920bfdea",
+  },
+]
+`;
+
+exports[`AnimeSalt handle jujutsu kaisen s02e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+        "ta",
+        "te",
+      ],
+      "referer": "https://animesalt.cx/episode/jujutsu-kaisen-2x1/",
+      "title": "Hidden Inventory - Anime Salt",
+    },
+    "url": "https://ravok.buzz/video/5878a7ab84fb43402106c575658472fa",
+  },
+]
+`;

@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`FirePlayer ravok jujutsu kaisen s01e01 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "FirePlayer",
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+        "ta",
+        "te",
+      ],
+      "extractorId": "fireplayer",
+      "height": 1080,
+    },
+    "requestHeaders": {
+      "Origin": "https://ravok.buzz",
+      "Referer": "https://ravok.buzz/video/0a09c8844ba8f0936c20bd791130d6b6",
+    },
+    "ttl": 3600000,
+    "url": "https://ravok.buzz/cdn/hls/332df7c320fcf52fede407544da996a9/master.m3u8?md5=hGayXJpgsFC7YZMokr4TRw&expires=1796604539",
+  },
+]
+`;
+
+exports[`FirePlayer ravok unknown video 1`] = `[]`;
