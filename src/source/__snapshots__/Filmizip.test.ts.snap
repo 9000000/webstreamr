@@ -1,0 +1,141 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Filmizip handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/filmi/909-inception.html",
+      "title": "Inception (2010)",
+    },
+    "url": "https://vidmoly.biz/embed-7a0vtp8038n3.html",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/filmi/909-inception.html",
+      "title": "Inception (2010)",
+    },
+    "url": "https://embedorigin.cc/e/5yb6n1uwgp69",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/filmi/909-inception.html",
+      "title": "Inception (2010)",
+    },
+    "url": "https://content.st/e/8frjm24y433",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/filmi/909-inception.html",
+      "title": "Inception (2010)",
+    },
+    "url": "https://bysefujedu.com/e/ek7mltx3s9i6",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/filmi/909-inception.html",
+      "title": "Inception (2010)",
+    },
+    "url": "https://abstream.to/embed-16dxmqwr4eox.html",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/filmi/909-inception.html",
+      "title": "Inception (2010)",
+    },
+    "url": "https://embedmaster.link/crsxakl8gktebe22/movie/27205?sub_url[]=https%3A%2F%2Ffilmizip.com%2Fsubtitles%2FVTBJMGppblVHNEVDMjlqQVRSTW1DQk9HWUlucFdDV2RyRkQzdHAvZExCN29DWmQwUkRlVzFkVjJReDdEVjVNREhnbThaYzVwMU9qajVlVGZxUFVzMWNQaFNRKzZHMHRZdGNiaWJsWUVSQk09.vtt&sub_label[]=Bulgarian",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/filmi/909-inception.html",
+      "title": "Inception (2010)",
+    },
+    "url": "https://vsembed.su/embed/movie?tmdb=27205&autoplay=0&sub_url=https://filmizip.com/subtitles/VTBJMGppblVHNEVDMjlqQVRSTW1DQk9HWUlucFdDV2RyRkQzdHAvZExCN29DWmQwUkRlVzFkVjJReDdEVjVNREhnbThaYzVwMU9qajVlVGZxUFVzMWNQaFNRKzZHMHRZdGNiaWJsWUVSQk09.vtt",
+  },
+]
+`;
+
+exports[`Filmizip handle stranger things s01e02 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/seriali/2426-stranger-things-season-1.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://vidmoly.biz/embed-5cmxlhdpriay.html",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/seriali/2426-stranger-things-season-1.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://content.st/e/cx2chnan2jj",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/seriali/2426-stranger-things-season-1.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://bysefujedu.com/e/rd1zt3492zqa",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/seriali/2426-stranger-things-season-1.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://abstream.to/embed-upukz9wze05m.html",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/seriali/2426-stranger-things-season-1.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://embedmaster.link/crsxakl8gktebe22/tv/66732/1/2?sub_url[]=https%3A%2F%2Ffilmizip.com%2Fsubtitles%2FWkVDR0VhWmhvYXMvV3JYOVo5UTZiYUxhU3FlK3FTeE15TVF0UHVtYUxBaEdJcmprN0JycTJZNjFvY0hFY3RPTDlTYVhxbXROa3gwYkhJUkNZYmhTYWFlYzE3L1F2eFVrZ0MxMUhvNllTUTg9.vtt&sub_label[]=Bulgarian",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmizip.com/seriali/2426-stranger-things-season-1.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://vsembed.su/embed/tv?tmdb=66732&season=1&episode=2&autoplay=0&sub_url=https://filmizip.com/subtitles/WkVDR0VhWmhvYXMvV3JYOVo5UTZiYUxhU3FlK3FTeE15TVF0UHVtYUxBaEdJcmprN0JycTJZNjFvY0hFY3RPTDlTYVhxbXROa3gwYkhJUkNZYmhTYWFlYzE3L1F2eFVrZ0MxMUhvNllTUTg9.vtt",
+  },
+]
+`;

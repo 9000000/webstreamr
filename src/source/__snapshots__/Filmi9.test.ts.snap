@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Filmi9 handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmi9.com/film/inception-genezis",
+      "title": "Inception (2010)",
+    },
+    "url": "https://vidsrc.xyz/embed/movie?imdb=tt1375666&ds_lang=bg",
+  },
+]
+`;
+
+exports[`Filmi9 handle stranger things s04e02 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmi9.com/serial/stranger-things-season-4-stranni-nesha-sezon-4-2022",
+      "title": "Stranger Things 4x2",
+    },
+    "url": "https://streamtape.com/e/laL49Rlx0Gs78K0/",
+  },
+]
+`;

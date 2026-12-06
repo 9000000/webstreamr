@@ -4,6 +4,8 @@ import { Cuevana } from './Cuevana';
 import { Einschalten } from './Einschalten';
 import { Embed69 } from './Embed69';
 import { Eurostreaming } from './Eurostreaming';
+import { Filmi9 } from './Filmi9';
+import { Filmizip } from './Filmizip';
 import { FourKHDHub } from './FourKHDHub';
 import { Frembed } from './Frembed';
 import { FrenchCloud } from './FrenchCloud';
@@ -40,6 +42,8 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new VidSrc(),
     new RgShows(fetcher),
     new Vidrock(fetcher),
+    new Filmi9(fetcher),
+    new Filmizip(fetcher),
     // AL
     new Kokoshka(fetcher),
     // ES / MX

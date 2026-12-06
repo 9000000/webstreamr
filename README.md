@@ -35,7 +35,7 @@
 ## Features
 
 - 🎬 Movies and series, looked up by IMDb or TMDB id
-- 🌍 13 languages from 20 sources, plus a multi-language group
+- 🌍 13 languages from 27 sources, plus a multi-language group
 - 🧩 22 file hoster extractors, each one can be switched off per user
 - 📺 Works in **Stremio** and **Nuvio**
 - 🎚️ Per-user options: languages, excluded resolutions, disabled extractors, error display, external URLs
@@ -74,7 +74,7 @@ The page works on desktop and mobile.
 
 | Language | Sources |
 | --- | --- |
-| 🌐 Multi | 4KHDHub, HDHub4u, RgShows, VidSrc, VixSrc |
+| 🌐 Multi | 4KHDHub, Filmi9, Filmizip, HDHub4u, RgShows, VidSrc, VixSrc |
 | 🇦🇱 Albanian | Kokoshka |
 | 🇫🇷 French | Frembed, FrenchCloud, Movix |
 | 🇩🇪 German | Einschalten, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste |
@@ -91,7 +91,7 @@ The page works on desktop and mobile.
 <details>
 <summary><strong>Extractors (file hosters)</strong></summary>
 
-DoodStream, Dropload, Fastream, FileLions, FileMoon, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, RgShows, SaveFiles, StreamEmbed, Streamtape, SuperVideo, Uqload, Vidora, VidSrc, VixSrc, VOE, YouTube
+AbStream, DoodStream, Dropload, Fastream, FileLions, FileMoon, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, RgShows, SaveFiles, StreamEmbed, Streamtape, SuperVideo, Uqload, Vidora, VidSrc, VixSrc, VOE, YouTube
 
 </details>
 

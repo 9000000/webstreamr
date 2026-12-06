@@ -1,0 +1,539 @@
+<HTML>
+<HEAD>
+<link rel="apple-touch-icon" href="/static/images/favicon/apple-touch-icon.png" sizes="180x180">
+<link rel="icon" href="/static/images/favicon/favicon-32x32.png" sizes="32x32">
+<link rel="icon" href="/static/images/favicon/favicon-16x16.png" sizes="16x16">
+<link rel="manifest" href="/static/images/favicon/manifest.json">
+<link rel="icon" href="/static/images/favicon/favicon.ico">
+<link rel="stylesheet" href="/css/main.css">
+<style>
+  /* Full-page overlay */
+  #overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+
+      width: 100vw;
+      height: 100vh;
+
+      background-color: rgba(0, 0, 0, 0.1);
+      z-index: 9999;
+      cursor: pointer;
+
+      opacity: 1;                  /* start fully visible */
+      transition: opacity 0.6s ease; /* fade-out animation */
+      pointer-events: auto;        /* can receive clicks */
+  }
+
+  #overlay.fade-out {
+      opacity: 0;                  /* where we fade to */
+      pointer-events: none;        /* avoid clicking after fade */
+  }
+
+</style>
+<script src="/js/jquery.min.js"></script>
+<script src="/js/xupload.js"></script>
+<script src="/js/jquery.cookie.js"></script>
+<script>
+$.cookie('file_id', '1955735', { expires: 10 });
+$.cookie('aff', '14', { expires: 10 });
+$.cookie('ref_url', 'filmizip.com', { expires: 10 });
+</script>
+
+</HEAD>
+<BODY topmargin=0 leftmargin=0 style="background:transparent;background-color: #424242;color: #f1f1f1;">
+
+<script>
+    window.adbon=1;
+    window.init_adb=1;
+</script>
+<!-- <script src="/scriptb4.js"></script> -->
+<!-- <script src="/ch_d.js"></script> -->
+<script>
+	function stoppp(){
+		location.href = 'https://google.com';
+		eval("debugger");
+		$('body').remove()
+		$('html').html("<h1>Disable console!</h1>");
+		setInterval(function (){ eval("debugger;") }, 10 );
+		//alert('Disable console!');
+	}
+	
+	document.onkeydown = function(e) {
+        // disable F12
+        if (e.keyCode == 123) {
+        	return false;
+        }
+        // disable Ctrl+u
+        if (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) {
+            return false;
+        }
+        // disable Ctrl+Shift+i
+        if(e.ctrlKey && e.shiftKey && e.keyCode == 'I'.charCodeAt(0))
+        {
+            return false;
+        }
+        // disable Ctrl+Shift+j
+        if(e.ctrlKey && e.shiftKey && e.keyCode == 'J'.charCodeAt(0))
+        {
+            return false;
+        }
+        // disable Ctrl+Shift+c
+        if(e.ctrlKey && e.shiftKey && e.keyCode == 'C'.charCodeAt(0))
+    	{
+      		return false;
+    	}
+	};
+	
+
+	
+	// Disable mouse right click
+	document.addEventListener('contextmenu', event => event.preventDefault());
+	
+</script>
+
+
+
+
+<!-- <script src="https://abstream.to/js/devtools-detectorO.js"></script>
+<script>
+	if(typeof devtoolsDetector === 'undefined'){ 
+		stoppp();
+	}
+	else
+	{
+		devtoolsDetector.addListener(function(isOpen) {
+			if(isOpen){ 
+				stoppp();
+			}
+		});
+		devtoolsDetector.launch();
+	}
+</script> -->
+<script disable-devtool-auto src="https://abstream.to/js/devtools-detectorN.js?v=0.0.1" url="https://abstream.to" disable-menu="false"></script>
+
+
+
+<script>
+(function() {
+    var checks = [
+        { id: 'c1', cls: 'adsbox' },
+        { id: 'c2', cls: 'adsbygoogle', tag: 'ins' },
+        { id: 'c3', cls: 'ad-banner' },
+        { id: 'c4', cls: 'ad-container' },
+        { id: 'c5', cls: 'ad-wrapper' },
+        { id: 'c6', cls: 'ad-placeholder' },
+        { id: 'c7', cls: 'ad-slot' },
+        { id: 'c8', cls: 'ad-unit' },
+        { id: 'c9', cls: 'ad-zone' },
+        { id: 'c10', cls: 'ad-leaderboard' },
+        { id: 'c11', cls: 'advert' },
+        { id: 'c12', cls: 'advertisement' },
+        { id: 'c13', cls: 'sponsored-ad' },
+        { id: 'c14', cls: 'text-ad' },
+        { id: 'c15', cls: 'banner-ad' },
+        { id: 'c16', cls: 'ad-300x250' },
+        { id: 'c17', cls: 'ad-728x90' },
+        { id: 'c18', elId: 'GoogleAd' },
+        { id: 'c19', elId: 'AdContainer' },
+        { id: 'c20', cls: 'ad-sidebar' }
+    ];
+
+    var data = {};
+    var count = 0;
+    var max = checks.length + 1;
+    var ended = false;
+
+    function complete() {
+        if (ended) return;
+        ended = true;
+
+        var found = 0;
+        for (var k in data) if (data[k]) found++;
+
+        // if (found >= 1) {
+        //     console.log('on');
+        //     window.adbon=1;
+		//     window.init_adb=0;
+        // } else {
+        //     console.log('off');
+        //     window.adbon=0;
+        // }
+
+        if (found < 1) {
+            window.ablk_on=0;
+        }
+    }
+
+    function save(id, val) {
+        if (data[id] !== undefined) return;
+        data[id] = val;
+        count++;
+        if (count >= max) complete();
+    }
+
+    function isHidden(el) {
+        if (!el) return true;
+        if (el.offsetHeight === 0 || el.offsetWidth === 0) return true;
+        var s = window.getComputedStyle(el);
+        return s.display === 'none' || s.visibility === 'hidden' || s.opacity === '0';
+    }
+
+    function runCheck(t) {
+        var hidden = false;
+        try {
+            var el = document.createElement(t.tag || 'div');
+            if (t.elId) el.id = t.elId;
+            if (t.cls) el.className = t.cls;
+            el.style.cssText = 'position:fixed;top:-1000px;left:-1000px;width:1px;height:1px;display:block;';
+            document.body.appendChild(el);
+            hidden = isHidden(el);
+            document.body.removeChild(el);
+        } catch(e) {}
+        save(t.id, hidden);
+    }
+
+    var netState = { done: false, ctrl: null, test: null };
+
+    function runNet() {
+        setTimeout(function() {
+            if (netState.done) return;
+            netState.done = true;
+            save('net', (netState.ctrl === true) && (netState.test !== true));
+        }, 1500);
+
+        var c = new Image();
+        c.onload = function() { netState.ctrl = true; checkNet(); };
+        c.onerror = function() { netState.ctrl = false; checkNet(); };
+        c.src = 'https://www.google.com/favicon.ico?_=' + Math.random();
+
+        var a = new Image();
+        a.onload = function() { netState.test = true; checkNet(); };
+        a.onerror = function() { netState.test = false; checkNet(); };
+        a.src = 'https://ad.doubleclick.net/favicon.ico?_=' + Math.random();
+    }
+
+    function checkNet() {
+        if (netState.done) return;
+        if (netState.ctrl !== null && netState.test !== null) {
+            netState.done = true;
+            save('net', (netState.ctrl === true) && (netState.test === false));
+        }
+    }
+
+    for (var i = 0; i < checks.length; i++) {
+        (function(idx) {
+            setTimeout(function() { runCheck(checks[idx]); }, 50 + idx * 30);
+        })(i);
+    }
+
+    setTimeout(runNet, checks.length * 30 + 100);
+
+    setTimeout(function() {
+        if (!ended) {
+            for (var i = 0; i < checks.length; i++) {
+                if (data[checks[i].id] === undefined) data[checks[i].id] = false;
+            }
+            if (data['net'] === undefined) data['net'] = true;
+            count = max;
+            complete();
+        }
+    }, 3000);
+})();
+</script>
+
+
+
+    <div style="position:relative;">
+    
+        <!-- Over player banner ADs code start here -->
+
+        <!-- Over player banner ADs code end here -->
+    
+
+		<!-- <div id="adbd" class="overdiv">
+			<div>Disable ADBlock plugin and allow pop-ups in your browser to watch video</div>
+		</div> -->
+
+		<div id="play_limit_box">
+		<a href="https://abstream.to/premium.html" target="_blank">Upgrade you account</a> to watch videos with no limits!
+		</div>
+
+    <script type='text/javascript' src='/player/jw8/jwplayer.js?v='></script>
+				<script type="text/javascript">jwplayer.key="";</script>
+				<style>
+					.jw-nextup-container{display:none !important; }
+					.jw-share-item, .jw-info-overlay-item, .jw-stats-item, .jw-settings-sharing {display:none !important;}
+					.jw-display-icon-container .jw-icon-inline { display: none !important; } /*hide rewind+forward big buttons*/
+					.jw-button-container .jw-icon-rewind {display:none !important;}
+					.jw-display-icon-rewind { xdisplay: block !important; }
+					.jw-featured, .jw-rightclick { display:none !important; }
+				</style>
+				<style>
+		.jw-text-track-cue {
+			line-height: 1.1em;
+		}
+		</style><script src="/js/localstorage-slim.js"></script>
+				<div id='vplayer' style="width:100%;height:100%;text-align:center;"><img src="https://img.abstream.to/upukz9wze05m_xt.jpg" style="width:100%;height:100%;"></div>
+
+    </div>
+
+
+
+
+<script type='text/javascript'>
+  jwplayer("vplayer").setup({
+    sources: [{file:"https://happyams1.streambucket.xyz/hls2/01/00391/,upukz9wze05m_x,.urlset/master.m3u8?t=Cl3XkM63RxELgtQDM7C3-o0l62w5CKp-4KlPH-GkUJs&s=1796546916&e=7200&v=64533784&srv=mystor1&i=0.3&sp=1000"}],
+    image: "https://img.abstream.to/upukz9wze05m_xt.jpg",
+    width: "100%", 
+    height: "100%",
+    stretching: "uniform",
+    duration: "3262.03",
+    fullscreenOrientationLock: "none",
+    //aspectratio: "16:9",
+    preload: 'none',
+    //displayPlaybackLabel: true,
+    //horizontalVolumeSlider: true,
+    //allowFullscreen: false,
+    //"autoPause": { "viewability": true, "pauseAds": true },
+    //skin: {controlbar: {text:"#6F6", icons:"#6F6"}, timeslider:{progress:"#6F6"}, menus:{text:"#6F6"} },
+    //pipIcon: 'disabled',
+    androidhls: "true"
+    ,tracks: [{file: "https://img.abstream.to/upukz9wze05m_sli.vtt", kind: "thumbnails"},
+{file: "/srt/empty.srt", label: "Upload captions", kind: "captions"}]
+    ,captions: { 
+	    			userFontScale: 1.1, 
+	    			color: '#FFFFFF', 
+	    			backgroundColor: 'transparent',
+    				edgeStyle: 'raised',
+	    			fontFamily:"Tahoma", 
+	    			backgroundOpacity: 0, 
+	    			fontOpacity: '100',
+					windowOpacity: 0,
+    			},'qualityLabels':{"2053":"UHD"},abouttext:"", aboutlink:"https://abstream.to",cast: {},playbackRateControls: true, playbackRates: [0.25, 0.5, 1, 1.25, 1.5, 2]
+  });
+var vvplay,vvad;
+var vastdone1=0,vastdone2=0;
+var player = jwplayer();
+var prevt=0, tott=0, v2done=0, lastt=0;
+$.ajaxSetup({ headers: { 'Content-Cache': 'no-cache' } });
+player.on('time', function(x) { 
+    if(5>0 && x.position>=5 && vvad!=1){vvad=1;$('div.video_ad_fadein').fadeIn('slow');}
+    
+    if(x.position>=lastt+5 || x.position<lastt){ lastt=x.position; ls.set('ttupukz9wze05m', Math.round(lastt), { ttl: 60*60*24*7 }); }
+});
+player.on('seek', function(x) { prevt=x.position; });
+player.on('play', function(x) { doPlay(x); });
+player.on('complete', function() { $('div.video_ad').show(); ls.remove('ttupukz9wze05m'); });
+player.on('pause', function(x) {  });
+//player.on('all', function(x) { console.log(x); });
+
+function doPlay(x)
+{
+  $('div.video_ad').hide();
+  $('#over_player_msg').hide();
+  if(vvplay)return;
+  if('1'=='')return;
+  vvplay=1;
+  adb=0;
+  //if( window.cRAds === undefined ){ adb=1; }
+  if( window.adbon == 1 ){ adb=1; }
+  $.get('/dl?op=view&view_id=64533784&hash=1796546916-73f2ade5061e4206695d0cb67852206c&adb='+adb, function(data) {console.log('view:'+data);} );
+  var lastt = ls.get('ttupukz9wze05m'); if(lastt>0){ jwplayer().seek( lastt ); }
+}
+
+function set_audio_track()
+{
+  var tracks=player.getAudioTracks(track_name);
+  console.log(tracks);
+  if(tracks.length>1){
+  	for(i=0;i<tracks.length;i++){ if(tracks[i].name==track_name){ console.log('!!='+i); player.setCurrentAudioTrack(i); } }
+  }
+}
+
+    player.on('ready', function(){
+    		player.on('captionsChanged',function(tr){
+	if( RegExp('empty').test(tr.tracks[tr.track].id) )
+	{
+		jwplayer().pause(true);
+		jwplayer().setCurrentCaptions(0);
+		openIframeOverlay('/?op=upload_srt&file_code=upukz9wze05m');
+	}
+} );
+
+function openIframeOverlay(url)
+{
+var $dd=	$("<div />").css({
+   position: "absolute",
+    width: "100%",
+    height: "100%",
+    left: 0,
+    top: 0,
+    zIndex: 1000000,
+    background: "rgba(10%, 10%, 10%, 0.4)",
+    "text-align": "center"
+});
+$("<iframe />").css({
+    width: "60%",
+    height: "60%",
+    zIndex: 1000001,
+    "margin-top": "50px"
+}).prop({'src':url, 'frameborder':'0', 'scrolling':'no'}).appendTo($dd);
+
+ $dd.click(function (){ $(this).remove(); jwplayer().play(); });
+ $dd.appendTo( $('#vplayer') );
+}
+jwplayer().addButton(
+    '<svg xmlns="http://www.w3.org/2000/svg" class="jw-svg-icon jw-svg-icon-rewind2" viewBox="0 0 240 240" focusable="false"><path d="m 25.993957,57.778 v 125.3 c 0.03604,2.63589 2.164107,4.76396 4.8,4.8 h 62.7 v -19.3 h -48.2 v -96.4 H 160.99396 v 19.3 c 0,5.3 3.6,7.2 8,4.3 l 41.8,-27.9 c 2.93574,-1.480087 4.13843,-5.04363 2.7,-8 -0.57502,-1.174985 -1.52502,-2.124979 -2.7,-2.7 l -41.8,-27.9 c -4.4,-2.9 -8,-1 -8,4.3 v 19.3 H 30.893957 c -2.689569,0.03972 -4.860275,2.210431 -4.9,4.9 z m 163.422413,73.04577 c -3.72072,-6.30626 -10.38421,-10.29683 -17.7,-10.6 -7.31579,0.30317 -13.97928,4.29374 -17.7,10.6 -8.60009,14.23525 -8.60009,32.06475 0,46.3 3.72072,6.30626 10.38421,10.29683 17.7,10.6 7.31579,-0.30317 13.97928,-4.29374 17.7,-10.6 8.60009,-14.23525 8.60009,-32.06475 0,-46.3 z m -17.7,47.2 c -7.8,0 -14.4,-11 -14.4,-24.1 0,-13.1 6.6,-24.1 14.4,-24.1 7.8,0 14.4,11 14.4,24.1 0,13.1 -6.5,24.1 -14.4,24.1 z m -47.77056,9.72863 v -51 l -4.8,4.8 -6.8,-6.8 13,-12.99999 c 3.02543,-3.03598 8.21053,-0.88605 8.2,3.4 v 62.69999 z"></path></svg>',
+    "Forward 10 sec", 
+    function() {
+        jwplayer().seek( jwplayer().getPosition()+10 );
+    },
+    "ff11"
+);
+$("div[button=ff11]");
+
+//.detach().insertAfter('.jw-icon-rewind');
+
+jwplayer().addButton(
+    '<svg xmlns="http://www.w3.org/2000/svg" class="jw-svg-icon jw-svg-icon-rewind" viewBox="0 0 240 240" focusable="false"><path d="M113.2,131.078a21.589,21.589,0,0,0-17.7-10.6,21.589,21.589,0,0,0-17.7,10.6,44.769,44.769,0,0,0,0,46.3,21.589,21.589,0,0,0,17.7,10.6,21.589,21.589,0,0,0,17.7-10.6,44.769,44.769,0,0,0,0-46.3Zm-17.7,47.2c-7.8,0-14.4-11-14.4-24.1s6.6-24.1,14.4-24.1,14.4,11,14.4,24.1S103.4,178.278,95.5,178.278Zm-43.4,9.7v-51l-4.8,4.8-6.8-6.8,13-13a4.8,4.8,0,0,1,8.2,3.4v62.7l-9.6-.1Zm162-130.2v125.3a4.867,4.867,0,0,1-4.8,4.8H146.6v-19.3h48.2v-96.4H79.1v19.3c0,5.3-3.6,7.2-8,4.3l-41.8-27.9a6.013,6.013,0,0,1-2.7-8,5.887,5.887,0,0,1,2.7-2.7l41.8-27.9c4.4-2.9,8-1,8,4.3v19.3H209.2A4.974,4.974,0,0,1,214.1,57.778Z"></path></svg>',
+    "Rewind 10 sec", 
+    function() {
+    	var tt = jwplayer().getPosition()-10;
+    	if(tt<0)tt=0;
+        jwplayer().seek( tt );
+    },
+    "ff00"
+);
+$("div[button=ff00]");
+
+//.detach().insertBefore('.jw-icon-playback');
+
+$("div.jw-icon-rewind").hide();
+
+    });
+
+		player.on("audioTracks",function(event){
+			var tracks=player.getAudioTracks();
+			if(tracks.length<2)return;
+			$('.jw-settings-topbar-buttons').mousedown(function() { 
+			$('#jw-settings-submenu-audioTracks').removeClass('jw-settings-submenu-active');
+			$('.jw-submenu-audioTracks').attr('aria-expanded','false');
+		});
+		player.addButton("/images/dualy.svg","Audio Track",function(){
+			$('.jw-controls').toggleClass('jw-settings-open');
+			$('.jw-settings-captions, .jw-settings-playbackRates').attr('aria-checked','false');
+			if( $('.jw-controls').hasClass('jw-settings-open') ){ 
+				$('.jw-submenu-audioTracks').attr('aria-checked','true');
+				$('.jw-submenu-audioTracks').attr('aria-expanded','true');
+				$('.jw-settings-submenu-quality').removeClass('jw-settings-submenu-active');
+				$('.jw-settings-submenu-audioTracks').addClass('jw-settings-submenu-active');
+			}
+			else {
+				$('.jw-submenu-audioTracks').attr('aria-checked','false');
+				$('.jw-submenu-audioTracks').attr('aria-expanded','false');
+				$('.jw-settings-submenu-audioTracks').removeClass('jw-settings-submenu-active');
+			}
+		},"dualSound");
+		player.on("audioTrackChanged", function(event){ localStorage.setItem('default_audio',event.tracks[event.currentTrack].name);  });
+		if( localStorage.getItem('default_audio') ){ setTimeout("audio_set(localStorage.getItem('default_audio'));", 300 ); }
+		
+	});
+	var current_audio;
+	function audio_set(audio_name)
+	{
+		var tracks=player.getAudioTracks();
+		if(tracks.length>1){
+			for(i=0;i<tracks.length;i++){ if(tracks[i].name==audio_name){ if(i==current_audio){return;} current_audio=i; player.setCurrentAudioTrack(i); } }
+		}
+	}
+
+
+
+</script>
+
+
+
+<!-- 
+<Script>
+$(function() {
+ 
+});
+</Script> -->
+
+
+
+
+
+<div id="overlay"></div>
+<!-- Javascript Alt Ads code start -->
+  
+    <!-- safe -->
+    
+      <script type="text/javascript" data-cfasync="false">
+/*<![CDATA[/* */
+(function(){var t=window,y="d96f21870dc2df1357aa99e94aa2de64",c=[["siteId",467+608-663+5164786],["minBid",0],["popundersPerIP","0"],["delayBetween",0],["default",false],["defaultPerDay",0],["topmostLayer","auto"]],f=["d3d3LmRpc3BsYXl2ZXJ0aXNpbmcuY29tL1RGL2liaXRzZXQubWluLmpz","ZDNtem9rdHk5NTFjNXcuY2xvdWRmcm9udC5uZXQvRWIvcC9ubGlicGhvbmVudW1iZXItanMubWluLmNzcw==","d3d3Lml2aXF3bXRnamEuY29tL2F0ell1YS9jYml0c2V0Lm1pbi5qcw==","d3d3LmNhZmxxZ3dzZXFxLmNvbS9KVkQvQ1Fpei9tbGlicGhvbmVudW1iZXItanMubWluLmNzcw=="],u=-1,j,k,h=function(){clearTimeout(k);u++;if(f[u]&&!(1817264813000<(new Date).getTime()&&1<u)){j=t.document.createElement("script");j.type="text/javascript";j.async=!0;var s=t.document.getElementsByTagName("script")[0];j.src="https://"+atob(f[u]);j.crossOrigin="anonymous";j.onerror=h;j.onload=function(){clearTimeout(k);t[y.slice(0,16)+y.slice(0,16)]||h()};k=setTimeout(h,5E3);s.parentNode.insertBefore(j,s)}};if(!t[y]){try{Object.freeze(t[y]=c)}catch(e){}h()}})();
+/*]]>/* */
+</script>
+
+
+<!-- <script>
+  window.b47a21fff8 = "Tyson";
+</script>
+<script src="/mike.js?ver=1"></script>
+<script>
+    // function runfight() {
+        Tyson.add('https://bmmads.com/get/?spot_id=2020057&cat=1&subid=1933971889', {id: "n1", type: "TAB_UP", cookieExpiry: 10});
+        // Tyson.add('https://aviatorreproducesauciness.com/2089406/', {id: "n2", type: "NEW_TAB", cookieExpiry: 10});
+        Tyson.config({interval:1, perPage: 1});
+    // }
+
+    // $(document).ready(function() {
+    //     $('body').one('click', function() {
+    //         setTimeout(runfight, 1000);
+    //     })
+    // });
+</script> -->
+
+
+<script>
+  window.b47a21fff8 = "Jack";
+</script>
+<script src="/th.js"></script>
+<script>
+    // function runfight() {
+        // Jack.add('https://bmmads.com/get/?spot_id=2020057&cat=1&subid=1933971889', {id: "x1", type: "TAB_UP", cookieExpiry: 10});
+        Jack.add('https://aviatorreproducesauciness.com/2089406/', {id: "n2", type: "NEW_TAB", cookieExpiry: 10});
+        Jack.config({interval:1, perPage: 1,mobileEnabled: true});
+    // }
+
+    // $(document).ready(function() {
+    //     $('body').one('click', function() {
+    //         setTimeout(runfight, 1000);
+    //     })
+    // });
+</script>
+    
+    
+    
+    
+  
+<!-- Javascript Alt Ads code end -->
+
+
+
+<script>
+  const overlay = document.getElementById("overlay");
+
+  overlay.addEventListener("click", function () {
+
+    overlay.classList.add("fade-out");
+
+    // Remove it from the layout after the animation completes
+    setTimeout(() => {
+      overlay.style.display = "none";
+    }, 600); // match the CSS transition duration
+  });
+</script>
+<script src="/bc_o.js?ver=1.31"></script>
+</BODY></HTML>
