@@ -99,6 +99,55 @@ describe('resolve', () => {
     expect(streams.streams).toMatchSnapshot();
   });
 
+  test('uses extractor priority before source priority for sorting', async () => {
+    class MockSource extends Source {
+      public readonly id = 'mocksource';
+
+      public readonly label = 'MockSource';
+
+      public readonly contentTypes: ContentType[] = ['movie'];
+
+      public readonly countryCodes: CountryCode[] = [CountryCode.de];
+
+      public readonly baseUrl = 'https://example.com';
+
+      public readonly handleInternal = async (): Promise<SourceResult[]> => {
+        return [{ url: new URL('https://example.com'), meta: { countryCodes: [CountryCode.de] } }];
+      };
+    }
+
+    class MockExtractor extends Extractor {
+      public readonly id = 'mockextractor';
+
+      public readonly label = 'MockExtractor';
+
+      public readonly supports = (): boolean => true;
+
+      protected readonly extractInternal = async (): Promise<UrlResult[]> =>
+        [
+          {
+            url: new URL('https://slow.example.com'),
+            format: Format.unknown,
+            label: 'slow',
+            ttl: 1,
+            meta: { countryCodes: [CountryCode.de], height: 1080, bytes: 100, priority: 5, extractorPriority: -1 },
+          },
+          {
+            url: new URL('https://fast.example.com'),
+            format: Format.unknown,
+            label: 'fast',
+            ttl: 1,
+            meta: { countryCodes: [CountryCode.de], height: 1080, bytes: 100, priority: 0, extractorPriority: 0 },
+          },
+        ];
+    }
+
+    const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new MockExtractor(fetcher)]));
+
+    const streams = await streamResolver.resolve(ctx, [new MockSource()], 'movie', new ImdbId('tt123456789', undefined, undefined));
+    expect(streams.streams.map(stream => stream.url)).toStrictEqual(['https://fast.example.com/', 'https://slow.example.com/']);
+  });
+
   test('adds error info', async () => {
     class MockSource extends Source {
       public readonly id = 'mocksource';

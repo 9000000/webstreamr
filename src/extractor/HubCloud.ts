@@ -14,7 +14,7 @@ export class HubCloud extends Extractor {
   // "10Gbps" links are not used: they resolve to Google download URLs which ignore Range requests and do not play in Stremio.
   public override readonly ttl: number = 3600000; // 1h
 
-  public override readonly cacheVersion = 5;
+  public override readonly cacheVersion = 6;
 
   public supports(_ctx: Context, url: URL): boolean {
     return null !== url.host.match(/hubcloud/);
@@ -63,6 +63,7 @@ export class HubCloud extends Extractor {
               ...meta,
               bytes: bytes.parse($('#size').text()) as number,
               extractorId: `${this.id}_pixelserver`,
+              extractorPriority: 0,
               countryCodes,
               height,
               title,
@@ -95,6 +96,7 @@ export class HubCloud extends Extractor {
               ...meta,
               bytes: bytes.parse($('#size').text()) as number,
               extractorId: `${this.id}_download`,
+              extractorPriority: 0,
               countryCodes,
               height,
               title,
@@ -127,7 +129,7 @@ export class HubCloud extends Extractor {
               height,
               title,
               // FSL buckets are often throttled to a few hundred KB/s, prefer FSLv2 of the same file
-              priority: (meta.priority ?? 0) - 0.5,
+              extractorPriority: -1,
             },
           };
         }),
@@ -149,6 +151,7 @@ export class HubCloud extends Extractor {
               ...meta,
               bytes: bytes.parse($('#size').text()) as number,
               extractorId: `${this.id}_fslv2`,
+              extractorPriority: 0,
               countryCodes,
               height,
               title,

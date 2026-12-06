@@ -79,6 +79,9 @@ export interface Meta {
   bytes?: number | undefined;
   countryCodes?: CountryCode[];
   extractorId?: string | undefined;
+  // ranks links of the same file by hoster quality, set by the extractor on every result
+  // (unlike priority, which comes from the source and gets merged back in from the lazy cache)
+  extractorPriority?: number | undefined;
   height?: number | undefined;
   priority?: number | undefined;
   referer?: string | undefined;

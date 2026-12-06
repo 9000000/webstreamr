@@ -214,6 +214,11 @@ export class StreamResolver {
         return bytesComparison;
       }
 
+      const extractorPriorityComparison = (b.meta?.extractorPriority ?? 0) - (a.meta?.extractorPriority ?? 0);
+      if (extractorPriorityComparison !== 0) {
+        return extractorPriorityComparison;
+      }
+
       const priorityComparison = (b.meta?.priority ?? 0) - (a.meta?.priority ?? 0);
       if (priorityComparison !== 0) {
         return priorityComparison;
