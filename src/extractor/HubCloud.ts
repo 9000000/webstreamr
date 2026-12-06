@@ -14,7 +14,7 @@ export class HubCloud extends Extractor {
   // "10Gbps" links are not used: they resolve to Google download URLs which ignore Range requests and do not play in Stremio.
   public override readonly ttl: number = 3600000; // 1h
 
-  public override readonly cacheVersion = 4;
+  public override readonly cacheVersion = 5;
 
   public supports(_ctx: Context, url: URL): boolean {
     return null !== url.host.match(/hubcloud/);
@@ -111,8 +111,10 @@ export class HubCloud extends Extractor {
 
           return text.includes('FSL') && !text.includes('FSLv2');
         })
-        .map((_i, el) => {
-          const url = new URL($(el).attr('href') as string);
+        .map((_i, el) => new URL($(el).attr('href') as string))
+        .toArray()
+        .filter(url => !this.isExpiredPresignedUrl(url))
+        .map((url) => {
           return {
             url,
             format: Format.unknown,
@@ -124,17 +126,21 @@ export class HubCloud extends Extractor {
               countryCodes,
               height,
               title,
+              // FSL buckets are often throttled to a few hundred KB/s, prefer FSLv2 of the same file
+              priority: (meta.priority ?? 0) - 0.5,
             },
           };
-        }).toArray(),
+        }),
       ...$('a')
         .filter((_i, el) => {
           const text = $(el).text();
 
           return text.includes('FSLv2');
         })
-        .map((_i, el) => {
-          const url = new URL($(el).attr('href') as string);
+        .map((_i, el) => new URL($(el).attr('href') as string))
+        .toArray()
+        .filter(url => !this.isExpiredPresignedUrl(url))
+        .map((url) => {
           return {
             url,
             format: Format.unknown,
@@ -148,9 +154,25 @@ export class HubCloud extends Extractor {
               title,
             },
           };
-        }).toArray(),
+        }),
       ...downloadUrlResults.filter(urlResult => urlResult !== undefined),
       ...pixelServerUrlResults.filter(urlResult => urlResult !== undefined),
     ];
   };
+
+  /** HubCloud keeps serving presigned R2 links after they expired, those fail with 403 on playback. */
+  private isExpiredPresignedUrl(url: URL): boolean {
+    const date = url.searchParams.get('X-Amz-Date');
+    const expires = Number(url.searchParams.get('X-Amz-Expires'));
+    const match = date?.match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/);
+    if (!match || !expires) {
+      return false;
+    }
+
+    const [, year, month, day, hour, minute, second] = match.map(Number) as number[];
+    const expiresAt = Date.UTC(year as number, (month as number) - 1, day, hour, minute, second) + expires * 1000;
+
+    // keep a margin so links do not expire right after being handed out
+    return expiresAt - 1800000 < Date.now();
+  }
 }
