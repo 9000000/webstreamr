@@ -10,10 +10,12 @@ import { FrenchCloud } from './FrenchCloud';
 import { HDHub4u } from './HDHub4u';
 import { HomeCine } from './HomeCine';
 import { KinoGer } from './KinoGer';
+import { KinoKing } from './KinoKing';
 import { Kokoshka } from './Kokoshka';
 import { MegaKino } from './MegaKino';
 import { MeineCloud } from './MeineCloud';
 import { MostraGuarda } from './MostraGuarda';
+import { Movie2k } from './Movie2k';
 import { MoviesDrive } from './MoviesDrive';
 import { Movix } from './Movix';
 import { RgShows } from './RgShows';
@@ -49,8 +51,10 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     // DE
     new Einschalten(fetcher),
     new KinoGer(fetcher),
+    new KinoKing(fetcher),
     new MegaKino(fetcher),
     new MeineCloud(fetcher),
+    new Movie2k(fetcher),
     new StreamKiste(fetcher),
     // FR
     new Frembed(fetcher),

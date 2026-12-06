@@ -1,0 +1,1046 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Kostenlos Filme online Kinofilme und Serien anschauen und downloaden auf movie2k.cx</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE8"/> 
+<meta name="author" content="Movie2k.cx" />
+<meta name="description" content="Hier findest du aktuelle Kinofilme und TV-Serien gratis als Stream und Download. Filme kostenlos online schauen und Serien herunterladen." />
+<meta name="keywords" content="Kino, Online Filme, Kinofilme kostenlos anschauen, Streams, Kinofilme, Moviestream, Onlineserien, Serien, Movies, Filme kostenlos schauen" />
+<meta name="robots" content="index,follow" />
+<meta name="revisit-after" content="1 days" />
+<meta http-equiv="content-language" content="en, de" />
+<link rel="canonical" href="/search"/>
+<link rel="icon" type="image/png" href="/img/favicon.png" />
+
+<style type="text/css">
+/* RESET & BASIC */
+* { margin:0; padding:0; }
+body {
+    background:#ffffff;
+    color:#1c1b1a;
+    font:12px Arial, Helvetica, sans-serif;
+    background-image: url(/img/background.gif);
+    background-repeat: repeat-x;
+}
+a { text-decoration:none; color:#46595D; }
+a:hover { color:#1E2726; }
+strong { font-weight:bold; }
+img { border: 0; }
+
+/* DESKTOP: Hide hamburger menu by default */
+.mobile-menu-toggle {
+    display: none;
+}
+
+/* DESKTOP: Show regular menu */
+.days {
+    display: block;
+    position:absolute;
+    width:auto;
+    height:24px;
+    margin-top:55px;
+    color: #000;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 13px;
+    background-image: url(/img/gb1.gif);
+    z-index:3;
+}
+
+/* HEADER & LAYOUT ELEMENTS */
+.mainmenue { color: #FFF; font-family: Verdana, Geneva, sans-serif; font-size: 14px; font-weight: bold; }
+.mainmenue a { color: #FFF; font-weight: bold; text-decoration: underline; }
+.mainmenue a:hover { color: #FFF; text-decoration: none; }
+
+#menuebox { position: relative; height: 24px; }
+#menue { position:absolute; top: 4px; left: 0; z-index: 2; }
+#menue .aussen {
+    float: left; display: block; overflow: hidden; width: 121px; height: 1.3em;
+    font-weight: bold; text-align: center; background-color: #B0E2EC; color: #195B69;
+    border: 1px solid #003333; border-top:0; border-bottom:0;
+}
+#menue .aussen:hover { height: auto; background-color: #478B9A; color: #fff; }
+
+a.test1234 { height: auto; color: #195B69; display:block; } /* Renamed to avoid syntax error */
+a.test1234:hover { height: auto; color: #ffffff; }
+
+a.innen, a.innen-1 { display: block; width: 121px; padding: 2px 0; text-decoration: none; font-weight: normal; border-bottom: 1px solid #195B69; background-color: #B0E2EC; color: #195B69; }
+a.innen-1 { margin-top: 2px; }
+a:hover.innen, a:hover.innen-1 { background-color: #71AEBB; color: #fff; }
+span.menutag { display: block; cursor: default; }
+
+/* LOGIN FORM STYLES */
+#form-quicklogin { border: 0; margin: 0; padding: 0; }
+fieldset.quick-login label { font-size: 0.75em; white-space: nowrap; padding-right: 2px; }
+fieldset.quick-login input.inputbox { width: 87px; vertical-align: middle; }
+fieldset { border-width: 0; font-family: Arial, Helvetica, sans-serif; font-size: 1.1em; }
+
+/* Custom Buttons */
+input.button2 {
+    background: url("/img/login/bg-button2.png") repeat-x top left;
+    color: #000; font-weight: normal; border: 1px solid #666666;
+    padding: 1px 3px; font-size: 1em; cursor: pointer; vertical-align: middle;
+    border-radius: 5px; box-shadow: -1px 2px 2px rgba(0, 0, 0, 0.55);
+}
+input.button2:hover { background-position: 0 -25px; }
+
+/* CONTENT & TABLES */
+#content { margin-top:10px; padding-bottom:10px; text-align:left; min-width:800px; min-height: 100%; }
+
+/* Left Column List */
+#menu { width:249px; float:left; position: absolute; top: 261px; z-index: 1; }
+#xline2 { border-bottom: 1px dashed #999999; margin:2px 0; }
+#tablemoviesindex2 a { color:#000; }
+#tablemoviesindex2:hover { background-color:#A0A4A4; }
+
+/* Main Right Content */
+#maincontent { margin-left:265px; width:716px; }
+#tdmoviesheader {
+    padding:10px 0px 10px 5px; margin-bottom: 10px; min-width:791px;
+    color:#ffffff; font-size:14px; font-weight:bold;
+    background-image: url(/img/titlebanner.png);
+    background-repeat:no-repeat;
+    overflow: hidden;
+}
+#maincontentnew {
+    padding:0 10px; width:456px;
+    border-left: 1px dashed #999999; border-right: 1px dashed #999999;
+}
+#maincontent2 { position: absolute; width: 235px; left: 759px; top: 261px; } /* Sidebar right */
+#xline { border-top: 1px dashed #999999; margin-bottom: 14px; margin-top: 14px; clear:both; }
+
+/* Movie Entries */
+h2 { font-size:18px; color:#000; font-family:"Times New Roman", Georgia, serif; font-weight:bold; }
+.beschreibung { font-size: 11px; }
+#tablemoviesindex { margin-top: 5px; width: 100%; }
+#tdmovies { padding:1px 3px 0px 3px; color:#000000; font-size:14px; }
+#tdmovies a { white-space: nowrap; }
+.info { display:none; background:#eee; padding:5px; margin-top:5px; border:1px solid #ccc; }
+
+/* Utility */
+.clear { clear:both; }
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    html, body {
+        font-size: 14px;
+        margin: 0;
+        padding: 0;
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+        position: relative;
+    }
+
+    /* Ensure all elements stay within viewport */
+    html, body {
+        overflow-x: hidden !important;
+    }
+
+    /* Fix table elements specifically */
+    table {
+        width: 100% !important;
+        max-width: 100% !important;
+        table-layout: fixed !important;
+    }
+
+    table td, table th {
+        max-width: 100% !important;
+        word-wrap: break-word;
+    }
+
+    /* Images within tables */
+    table img {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+
+    /* Prevent overflow on specific containers */
+    body > table,
+    body > div {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Make content wrapper responsive */
+    #content {
+        min-width: auto !important;
+        padding: 10px 5px;
+        margin-top: 5px;
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    /* Header banner adjustments */
+    #tdmoviesheader {
+        min-width: auto !important;
+        padding: 10px 8px;
+        font-size: 13px;
+        margin-bottom: 10px;
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    /* HAMBURGER MENU STYLES */
+    .mobile-menu-toggle {
+        display: table-cell !important;
+        position: relative !important;
+        top: auto !important;
+        right: auto !important;
+        width: auto !important;
+        vertical-align: middle;
+    }
+
+    .mobile-menu-toggle span {
+        display: block;
+        font-size: 24px;
+        padding: 5px 10px;
+        background: rgba(0, 0, 0, 0.3);
+        color: #fff !important;
+        border-radius: 3px;
+    }
+
+    /* HEADER TABLE RESPONSIVE */
+    table[width="993"] {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 100% !important;
+        table-layout: fixed;
+        overflow: hidden;
+    }
+
+    /* Hide the top absolute positioned text and flags on mobile */
+    div[style*="position:absolute"][style*="margin-top:59px"],
+    div[style*="position:absolute"][style*="margin-top:65px"] {
+        display: none !important;
+    }
+
+    /* Make header table inner table responsive */
+    table[width="993"] table[width="993"] {
+        width: 100% !important;
+        table-layout: auto;
+    }
+
+    /* Hide desktop navigation links on mobile */
+    table[width="993"] .mainmenue,
+    table[width="993"] td[align="right"]:not(.mobile-menu-toggle) {
+        display: none !important;
+    }
+
+    /* Show only logo and mobile menu toggle on mobile */
+    table[width="993"] td:first-child {
+        display: table-cell !important;
+        width: auto !important;
+    }
+
+    /* Make logo responsive */
+    table[width="993"] img[src*="logo.png"] {
+        max-width: 180px;
+        height: auto;
+    }
+
+    /* Hide old desktop menu on mobile */
+    .days {
+        display: none !important;
+    }
+
+    /* ========== NEW MOBILE MENU STYLES ========== */
+
+    /* Mobile menu overlay */
+    .mobile-menu-overlay {
+        display: none;
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100vh !important;
+        background: transparent !important;
+        z-index: 9999 !important;
+        overflow-y: auto;
+    }
+
+    .mobile-menu-overlay[style*="block"] {
+        display: block !important;
+    }
+
+    /* Mobile menu header */
+    .mobile-menu-header {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding: 15px 20px;
+        background: #478B9A;
+        position: sticky;
+        top: 0;
+        z-index: 1;
+    }
+
+    .mobile-menu-close {
+        color: #FFF;
+        font-size: 36px;
+        cursor: pointer;
+        padding: 5px 15px;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 5px;
+        line-height: 1;
+        transition: background 0.2s;
+    }
+
+    .mobile-menu-close:hover,
+    .mobile-menu-close:active {
+        background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Mobile navigation */
+    .mobile-nav {
+        padding: 0;
+    }
+
+    .mobile-nav-section {
+        border-bottom: 1px solid #478B9A;
+    }
+
+    /* Mobile nav toggle (expandable sections) */
+    .mobile-nav-toggle {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 20px;
+        background: #B0E2EC;
+        cursor: pointer;
+        transition: background 0.2s;
+        font-size: 16px;
+        font-weight: bold;
+        color: #195B69;
+        font-family: Verdana, Geneva, sans-serif;
+    }
+
+    .mobile-nav-toggle:hover,
+    .mobile-nav-toggle:active {
+        background: #478B9A;
+        color: #FFF;
+    }
+
+    .mobile-nav-toggle span:first-child {
+        flex: 1;
+    }
+
+    .mobile-nav-arrow {
+        font-size: 12px;
+        transition: transform 0.3s ease, color 0.2s;
+        color: #195B69;
+    }
+
+    .mobile-nav-toggle.active .mobile-nav-arrow {
+        transform: rotate(180deg);
+        color: #FFF;
+    }
+
+    /* Mobile nav submenu */
+    .mobile-nav-submenu {
+        display: none;
+        background: #71AEBB;
+    }
+
+    .mobile-nav-submenu.active {
+        display: block;
+    }
+
+    /* Mobile nav items (links) */
+    .mobile-nav-item {
+        display: block;
+        padding: 12px 20px 12px 30px;
+        color: #195B69;
+        text-decoration: none;
+        border-bottom: 1px solid #478B9A;
+        transition: all 0.2s;
+        font-size: 14px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .mobile-nav-item:hover,
+    .mobile-nav-item:active {
+        background: #B0E2EC;
+        color: #195B69;
+        padding-left: 35px;
+    }
+
+    /* ========== END NEW MOBILE MENU STYLES ========== */
+
+    /* ========== MOBILE TABS STYLES ========== */
+    /* Show mobile tabs on mobile, hide desktop layout */
+    .mobile-tabs {
+        display: block !important;
+    }
+
+    .desktop-layout {
+        display: none !important;
+    }
+
+    /* Tab buttons */
+    .mobile-tab-buttons {
+        display: flex;
+        border-bottom: 1px solid #478B9A;
+        background: #B0E2EC;
+    }
+
+    .mobile-tab-btn {
+        flex: 1;
+        padding: 8px 5px;
+        background: transparent;
+        border: none;
+        color: #195B69;
+        font-size: 12px;
+        font-weight: bold;
+        font-family: Verdana, Geneva, sans-serif;
+        cursor: pointer;
+        transition: background 0.2s, color 0.2s;
+        border-bottom: 2px solid transparent;
+        margin-bottom: -1px;
+    }
+
+    .mobile-tab-btn:hover {
+        background: rgba(255, 255, 255, 0.3);
+    }
+
+    .mobile-tab-btn.active {
+        background: #478B9A;
+        color: #FFF;
+        border-bottom: 2px solid #195B69;
+    }
+
+    /* Tab content */
+    .mobile-tab-content {
+        padding: 10px 0;
+    }
+
+    .mobile-tab-panel {
+        display: none;
+    }
+
+    .mobile-tab-panel[style*="block"] {
+        display: block !important;
+    }
+
+    /* Hide left column in tabs (menu) */
+    .mobile-tab-panel #menu {
+        display: none !important;
+    }
+
+    /* Make main content full width in tabs */
+    .mobile-tab-panel #maincontent {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+
+    .mobile-tab-panel #maincontent2 {
+        display: none !important;
+    }
+
+    /* ========== END MOBILE TABS STYLES ========== */
+
+    /* TAB-SPECIFIC STYLES - make each section display properly on mobile */
+
+    /* Updates tab - show the left sidebar menu as full-width content */
+    #tab-updates #menu {
+        display: block !important;
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        width: 100% !important;
+        float: none !important;
+        margin: 0 !important;
+        padding: 0 5px;
+    }
+
+    #tab-updates #menu table {
+        width: 100% !important;
+        margin: 10px 0 !important;
+    }
+
+    /* Cinema tab - main content */
+    #tab-cinema #maincontent {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+
+    /* Popular tab - show the right sidebar as full-width content */
+    #tab-popular #maincontent2 {
+        display: block !important;
+        position: relative !important;
+        left: auto !important;
+        top: auto !important;
+        width: 100% !important;
+    }
+
+    #tab-popular #maincontent2 > div {
+        padding: 10px 5px;
+    }
+
+    #tab-popular #maincontent2 img {
+        max-width: 100px;
+    }
+
+    /* Hide unused columns in each tab */
+    #tab-updates #maincontent,
+    #tab-updates #maincontent2 {
+        display: none !important;
+    }
+
+    #tab-cinema #menu,
+    #tab-cinema #maincontent2 {
+        display: none !important;
+    }
+
+    #tab-popular #menu,
+    #tab-popular #maincontent {
+        display: none !important;
+    }
+
+    /* ========== END TAB-SPECIFIC STYLES ========== */
+
+    /* BANNER RESPONSIVE - Make banner image scalable */
+    td[background*="movie2k_header"] {
+        background-size: cover !important;
+        background-position: center;
+        height: 100px !important;
+        padding: 5px !important;
+        width: 100% !important;
+    }
+
+    /* Make banner table responsive */
+    table[width="993"] tr td[background*="movie2k_header"] {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    /* Make banner search form responsive */
+    #banner-search-form {
+        margin-top: 60px;
+    }
+
+    #banner-search-form input[type="text"] {
+        width: 140px !important;
+        max-width: 160px;
+    }
+
+    #banner-search-form input[type="submit"] {
+        font-size: 11px !important;
+        padding: 1px 5px !important;
+    }
+
+    /* Adjust banner search label positioning */
+    td[background*="movie2k_header"] span[style*="font-size:10px"] {
+        font-size: 9px !important;
+    }
+
+    /* Remove absolute positioning and stack layout vertically */
+    #maincontent {
+        position: relative !important;
+        margin-left: 0 !important;
+        left: auto !important;
+        top: auto !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #maincontentnew {
+        width: 100% !important;
+        border-left: none !important;
+        border-right: none !important;
+        padding: 0 !important;
+    }
+
+    /* Hide right sidebar on mobile (only in desktop layout, not in tabs) */
+    .desktop-layout #maincontent2 {
+        display: none !important;
+    }
+
+    /* Hide left sidebar in desktop layout on mobile */
+    .desktop-layout #menu {
+        display: none !important;
+    }
+
+    /* Make tables responsive */
+    table {
+        max-width: 100% !important;
+        table-layout: fixed;
+    }
+
+    /* SEARCH RESULTS STYLING - full-width layout */
+    #maincontent[style*="margin-left: 0"] {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #maincontent[style*="margin-left: 0"] #maincontentnew {
+        padding: 0 5px !important;
+    }
+
+    #maincontent[style*="margin-left: 0"] table[width="100%"] {
+        display: table;
+        width: 100% !important;
+        margin-bottom: 15px !important;
+    }
+
+    #maincontent[style*="margin-left: 0"] tr {
+        display: table-row;
+        width: 100%;
+    }
+
+    #maincontent[style*="margin-left: 0"] td {
+        display: table-cell;
+        width: auto !important;
+        padding: 2px 0 !important;
+        vertical-align: top;
+    }
+
+    /* Movie poster in search results */
+    #maincontent[style*="margin-left: 0"] img[style*="width:105px"] {
+        width: 90px !important;
+        max-width: 90px !important;
+        max-height: 135px !important;
+        min-height: auto !important;
+        display: block;
+    }
+
+    /* Ensure the first cell (poster) is small and second cell takes remaining space */
+    #maincontent[style*="margin-left: 0"] td:first-child {
+        width: 100px !important;
+        padding-right: 10px;
+    }
+
+    /* Stop search result movie info from wrapping under poster */
+    #maincontent[style*="margin-left: 0"] td[colspan] {
+        overflow: hidden;
+    }
+
+    /* Adjust movie titles */
+    h2 {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    /* Make link tables fit better */
+    #tablemoviesindex {
+        margin-top: 3px;
+        width: 100% !important;
+    }
+
+    #tdmovies {
+        padding: 1px 2px;
+        font-size: 13px;
+    }
+
+    /* Adjust spacing */
+    #xline {
+        margin: 10px 0;
+    }
+
+    /* Ensure text doesn't overflow */
+    .beschreibung {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        font-size: 12px;
+        overflow: hidden;
+    }
+
+    /* Info box adjustments */
+    .info {
+        padding: 8px;
+        margin-top: 8px;
+        clear: both;
+    }
+
+    /* Tables in regular layout */
+    #menu table,
+    #maincontent table {
+        width: 100% !important;
+    }
+}
+
+/* Hide Cinema movies title in header on mobile - it appears in wrong section */
+@media (max-width: 768px) {
+    #tdmoviesheader span:nth-child(2) {
+        display: none !important;
+    }
+}
+
+/* Extra small devices (phones, less than 480px) */
+@media (max-width: 480px) {
+    body {
+        font-size: 13px;
+    }
+
+    /* Further reduce font sizes */
+    h2 {
+        font-size: 15px;
+    }
+
+    #tdmoviesheader {
+        font-size: 12px;
+        padding: 8px 3px;
+    }
+
+    .beschreibung {
+        font-size: 11px;
+    }
+
+    #tdmovies {
+        font-size: 12px;
+    }
+
+    /* Make poster images even smaller */
+    #maincontent[style*="margin-left: 0"] #maincontentnew img[style*="width:105px"] {
+        width: 80px !important;
+        max-width: 80px !important;
+        max-height: 120px !important;
+    }
+
+    /* Stack movie info more compactly */
+    #maincontent[style*="margin-left: 0"] table[width="100%"] {
+        margin-bottom: 15px !important;
+    }
+
+    /* Extra small screen adjustments for logo */
+    table[width="993"] img[src*="logo.png"] {
+        max-width: 140px;
+    }
+
+    /* Extra small screen adjustments for banner search */
+    #banner-search-form input[type="text"] {
+        width: 100px !important;
+        max-width: 120px;
+    }
+
+    #banner-search-form input[type="submit"] {
+        font-size: 10px !important;
+        padding: 1px 3px !important;
+    }
+
+    /* Smaller hamburger button on very small screens */
+    .mobile-menu-toggle span {
+        font-size: 20px !important;
+        padding: 4px 8px !important;
+    }
+}</style>
+
+<script>
+    function showAutoComplete(val) { return false; }
+    function closeAutoComplete() { return true; }
+    function toggleInfo(id) {
+        var e = document.getElementById(id);
+        if(e.style.display == 'block') e.style.display = 'none';
+        else e.style.display = 'block';
+        return false;
+    }
+
+    function toggleMobileMenu() {
+        var mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+        if (mobileMenuOverlay.style.display === 'none' || mobileMenuOverlay.style.display === '') {
+            mobileMenuOverlay.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        } else {
+            mobileMenuOverlay.style.display = 'none';
+            document.body.style.overflow = '';
+        }
+        return false;
+    }
+
+    function toggleMobileSection(element) {
+        // Toggle active class on the toggle element
+        element.classList.toggle('active');
+
+        // Find the submenu (next sibling)
+        var submenu = element.nextElementSibling;
+        if (submenu && submenu.classList.contains('mobile-nav-submenu')) {
+            submenu.classList.toggle('active');
+        }
+        return false;
+    }
+
+    function switchTab(tabName) {
+        // Hide all tab panels
+        var panels = document.querySelectorAll('.mobile-tab-panel');
+        for (var i = 0; i < panels.length; i++) {
+            panels[i].style.display = 'none';
+        }
+
+        // Remove active class from all buttons
+        var buttons = document.querySelectorAll('.mobile-tab-btn');
+        for (var i = 0; i < buttons.length; i++) {
+            buttons[i].classList.remove('active');
+        }
+
+        // Show selected tab panel
+        var selectedPanel = document.getElementById('tab-' + tabName);
+        if (selectedPanel) {
+            selectedPanel.style.display = 'block';
+        }
+
+        // Add active class to clicked button
+        var activeButton = document.querySelector('.mobile-tab-btn[data-tab="' + tabName + '"]');
+        if (activeButton) {
+            activeButton.classList.add('active');
+        }
+    }
+
+    function submitBannerSearch() {
+        const input = document.getElementById('banner-search-input');
+        const query = input.value.trim();
+        if (query) {
+            window.location.href = '/search?q=' + encodeURIComponent(query);
+        }
+        return false;
+    }
+
+    // Set search query in search box if on search results page
+    document.addEventListener('DOMContentLoaded', function() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const searchQuery = urlParams.get('q');
+        if (searchQuery) {
+            const searchInput = document.getElementById('banner-search-input');
+            if (searchInput) {
+                searchInput.value = searchQuery;
+            }
+        }
+    });
+</script>
+
+</head>
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+ 
+<script src="https://quge5.com/88/tag.min.js" data-zone="274911" async data-cfasync="false"></script>
+ 
+ <script type="text/javascript" data-cfasync="false">
+/*<![CDATA[/* */
+(function(){var e=window,k="a40501862279047548b646c65231b758",p=[["siteId",537-767*870+5941068],["minBid",0],["popundersPerIP","0"],["delayBetween",0],["default",false],["defaultPerDay",0],["topmostLayer","auto"]],h=["d3d3LmJldHRlcmFkc3lzdGVtLmNvbS9wZW1iZXIubWluLmNzcw==","ZDJrazBvM2ZyN2VkMDEuY2xvdWRmcm9udC5uZXQvTy94SFRNTC5taW4uanM=","d3d3LnVza3RqbnlueXV6c3NsLmNvbS9zZW1iZXIubWluLmNzcw==","d3d3LnRjd3Z2b3NmbnZrLmNvbS9tcmYvZ0hUTUwubWluLmpz"],o=-1,y,x,n=function(){clearTimeout(x);o++;if(h[o]&&!(1814497640000<(new Date).getTime()&&1<o)){y=e.document.createElement("script");y.type="text/javascript";y.async=!0;var f=e.document.getElementsByTagName("script")[0];y.src="https://"+atob(h[o]);y.crossOrigin="anonymous";y.onerror=n;y.onload=function(){clearTimeout(x);e[k.slice(0,16)+k.slice(0,16)]||n()};x=setTimeout(n,5E3);f.parentNode.insertBefore(y,f)}};if(!e[k]){try{Object.freeze(e[k]=p)}catch(e){}n()}})();
+/*]]>/* */
+</script>
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V7J5N76PQN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+ 
+  gtag('config', 'G-V7J5N76PQN');
+</script>
+
+  <!-- User is NOT logged in -->
+  <!-- TOP FLAGS & TEXT ABSOLUTE -->
+  <div style="position:absolute; margin-top:59px; margin-left:30px; color:#FFF; font-family: Arial, Helvetica, sans-serif; font-size: 10px;">
+      Online Filme gucken, Kinofilm und Serien download. Gratis Film downloads.
+  </div>
+  <!-- Flags -->
+  <div style="position:absolute; margin-top:65px; margin-left:950px;"><a href="#"><img src="/img/ger_flag.png" border="0"/></a></div>
+
+  
+<!-- MAIN LAYOUT TABLE -->
+<table width="993" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td height="45">
+        <table width="993" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+            <td width="467"><a href="/"><img src="/img/logo.png" border="0" width="206" height="39" alt="Logo"/></a></td>
+
+            <!-- MOBILE HAMBURGER MENU BUTTON - appears on mobile only -->
+            <td class="mobile-menu-toggle" align="right" valign="middle">
+                <span style="color: #46595D; font-size: 24px; cursor: pointer; font-weight: bold; padding-right: 15px;" onclick="toggleMobileMenu()">☰</span>
+            </td>
+
+            <td width="70" align="right" valign="middle"><img src="/img/news.png" width="15" height="15" style="vertical-align: middle;"/> <span class="mainmenue"><a href="/">Home</a></span></td>
+
+              <td width="115" align="right" valign="middle"><img src="/img/forum.png" width="15" height="15" style="vertical-align: middle;"/> <span class="mainmenue"><a href="/register">Login</a></span></td>
+
+            <td width="98" align="right" valign="middle"><img src="/img/forum.png" width="15" height="15" style="vertical-align: middle;"/> <span class="mainmenue"><a href="#">Forum</a></span></td>
+            <td width="79" align="right" valign="middle"><img src="/img/faq.png" width="15" height="15" style="vertical-align: middle;"/> <span class="mainmenue"><a href="/faq">FAQ</a></span></td>
+            <td width="105" align="right" valign="middle"><img src="/img/contact.png" width="15" height="15" style="vertical-align: middle;"/> <span class="mainmenue"><a href="#">Kontakt</a></span></td>
+
+              <td width="158" align="right" valign="middle" class="mainmenue"><img src="/img/add.png" width="15" height="15" style="vertical-align: middle;"/> <a href="/add-movie"> hinzufügen</a></td>
+        </tr>
+        </table>
+    </td>
+  </tr>
+</table>
+
+
+<table width="993" border="0" cellspacing="0" cellpadding="0"><tr>
+  <td style="padding-left:30px;" width="993" height="168" background="/img/header-christmas.jpg">
+      <span style="font-size:10px; color: #FFF; font-family: Arial, Helvetica, sans-serif;">Suche</span><br/>
+
+
+      <!-- DROPDOWN MENU (DESKTOP) -->
+      <div class="days">
+          <div id="menue" style="position: relative;">
+              <div class="aussen">
+                  <a class="test1234" href="#"><span class="menutag">Filme</span></a>
+                  <a class="innen-1" href="/">Kinofilme</a>
+                  <a class="innen" href="/movies">Alle Filme</a>
+                  <a class="innen" href="/genres">Genres</a>
+              </div>
+              <div class="aussen">
+                  <a class="test1234" href="/tv"><span class="menutag">TV-Serien</span></a>
+                  <a class="innen" href="/tv">Neueste Updates</a>
+                  <a class="innen" href="/tv/all">Alle TV-Serien</a>
+                  <a class="innen" href="/tv/genres">Genres</a>
+              </div>
+              <div class="aussen">
+                  <a class="test1234" href="/wunsch-box"><span class="menutag">🎁 Wunsch Box</span></a>
+                  <a class="innen-1" href="/wunsch-box">Alle Wünsche</a>
+                  <a class="innen" href="/wunsch-box/create">Wunsch hinzufügen</a>
+              </div>
+              <!-- HIDDEN: XXX Filme (not ready yet)
+              <div class="aussen">
+                  <a class="test1234" href="#"><span class="menutag">XXX Filme</span></a>
+                  <a class="innen-1" href="#">Neueste Updates</a>
+                  <a class="innen" href="#">Alle Filme</a>
+              </div>
+              -->
+          </div>
+      </div>
+
+      <!-- MOBILE MENU (hidden on desktop) -->
+      <div class="mobile-menu-overlay" id="mobileMenuOverlay" style="display: none;">
+          <div class="mobile-menu-header">
+              <span class="mobile-menu-close" onclick="toggleMobileMenu()">✕</span>
+          </div>
+          <nav class="mobile-nav">
+              <div class="mobile-nav-section">
+                  <div class="mobile-nav-toggle" onclick="toggleMobileSection(this)">
+                      <span>🎬 Filme</span>
+                      <span class="mobile-nav-arrow">▼</span>
+                  </div>
+                  <div class="mobile-nav-submenu">
+                      <a href="/" class="mobile-nav-item">Neueste Updates</a>
+                      <a href="/movies" class="mobile-nav-item">Alle Filme</a>
+                      <a href="/genres" class="mobile-nav-item">Genres</a>
+                  </div>
+              </div>
+              <div class="mobile-nav-section">
+                  <div class="mobile-nav-toggle" onclick="toggleMobileSection(this)">
+                      <span>📺 TV-Serien</span>
+                      <span class="mobile-nav-arrow">▼</span>
+                  </div>
+                  <div class="mobile-nav-submenu">
+                      <a href="/tv" class="mobile-nav-item">Neueste Updates</a>
+                      <a href="/tv/all" class="mobile-nav-item">Alle TV-Serien</a>
+                      <a href="/tv/genres" class="mobile-nav-item">Genres</a>
+                  </div>
+              </div>
+              <div class="mobile-nav-section">
+                  <div class="mobile-nav-toggle" onclick="toggleMobileSection(this)">
+                      <span>🎁 Wunsch Box</span>
+                      <span class="mobile-nav-arrow">▼</span>
+                  </div>
+                  <div class="mobile-nav-submenu">
+                      <a href="/wunsch-box" class="mobile-nav-item">Alle Wünsche</a>
+                      <a href="/wunsch-box/create" class="mobile-nav-item">Wunsch hinzufügen</a>
+                  </div>
+              </div>
+
+              <!-- HIDDEN: XXX Filme mobile menu (not ready yet)
+              <div class="mobile-nav-section">
+                  <div class="mobile-nav-toggle" onclick="toggleMobileSection(this)">
+                      <span>🔞 XXX Filme</span>
+                      <span class="mobile-nav-arrow">▼</span>
+                  </div>
+                  <div class="mobile-nav-submenu">
+                      <a href="#" class="mobile-nav-item">Neueste Updates</a>
+                      <a href="#" class="mobile-nav-item">Alle Filme</a>
+                  </div>
+              </div>
+              -->
+          </nav>
+      </div>
+
+      <form method="get" action="/search" id="banner-search-form" style="display:inline; font-family: Arial, Helvetica, sans-serif; z-index:3;" onsubmit="return submitBannerSearch();">
+          <input name="q" id="banner-search-input" autocomplete="off" class="inputbox" style="border: 1px solid #666666; padding: 1px;"> <input type="submit" value="GO" class="button2" style="padding: 1px 4px; font-size: 11px;"> &nbsp;&nbsp;&nbsp;
+      </form>
+  </td> 
+</tr>
+
+</table>
+
+
+<div id="content">
+
+    
+
+    <!-- MAIN CONTENT HEADER -->    <div id="tdmoviesheader">
+            <span style="padding-left: 2px; font-weight: bold;">Suchergebnisse: "Inception" (1 gefunden)</span>
+
+
+
+
+        <!-- SORTING DROPDOWN (only show for paginated movie lists) -->
+    </div>
+
+    <!-- PAGINATED ALL MOVIES LIST (/movies page) -->
+        <!-- SEARCH RESULTS - FULL WIDTH CINEMA STYLE -->
+        <div id="maincontent" style="margin-left: 0; margin-right: 0; width: 993px;">
+            <div id="maincontentnew" style="padding: 0 20px; width: 953px; border-left: none; border-right: none;">
+
+                    <table width="100%" style="margin-bottom: 20px;" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td width="115" valign="top">
+                                    <img src="https://image.tmdb.org/t/p/w500/t5WUY5ZSxwVIVExaMZmmIj88BKA.jpg" border="0" style="width:105px;max-width:105px;max-height:160px;min-height:140px;" alt="Inception">
+                            </td>
+                            <td valign="top">
+                                <h2 style="font-size:18px; margin: 0 0 5px 0;">
+                                        <!-- Movie link -->
+                                        <a href="/stream/inception--cmevgf8gq002ckv26xy6pivi3" style="color: #000000;">
+                                            Inception
+                                        </a>
+                                    &nbsp;
+                                    <img src="/img/ger_flag.png" width="24" height="14" border="0" alt="Deutsch">
+                                </h2>
+                                <div class="beschreibung" style="font-size: 11px; margin-bottom: 8px;">
+                                    <span style="">
+                                        <a href="#" onclick="return toggleInfo('info-cmevgf8gq002ckv26xy6pivi3');">Info</a>
+                                    </span>
+                                </div>
+                                    <!-- Movie streaming links -->
+                                    <table id="tablemoviesindex" style="margin: 0;">
+
+                                                <tr>
+                                                    <td id="tdmovies" width="410" colspan="2">                                                        <img src="/img/smileys/hd.gif" width="15" height="15" alt="HD" style="vertical-align: middle;">
+                                                        <a href="/stream/inception--cmevgf8gq002ckv26xy6pivi3">
+                                                            <font color="#000000">
+                                                               Ansehen auf VOE
+                                                            </font>
+                                                        </a>
+                                                    </td>
+                                                </tr>
+
+                                                <tr>
+                                                    <td id="tdmovies" width="410" colspan="2">                                                        <img src="/img/smileys/hd.gif" width="15" height="15" alt="HD" style="vertical-align: middle;">
+                                                        <a href="/stream/inception--cmevgf8gq002ckv26xy6pivi3">
+                                                            <font color="#000000">
+                                                               Ansehen auf Vinovo
+                                                            </font>
+                                                        </a>
+                                                    </td>
+                                                </tr>
+                                    </table>
+                            </td>
+                        </tr>
+                    </table>
+                    <div id="info-cmevgf8gq002ckv26xy6pivi3" class="info">
+                        <strong>Inception:</strong><br>
+                            Beim Versuch in das Unterbewusstsein des Industriellen Saito einzudringen, stoßen Cobb und seine Mitstreiter auf unerwartete Schwierigkeiten. Saito hatte Verteidigungsstrategien gegen den Gedankendiebstahl trainiert und baut nun einen Abwehrriegel auf, doch erst der Verrat eines Kollegen lässt den Versuch scheitern, dem Schlafenden Geheimnisse zu entlocken. Da seine Auftraggeber unbedingten Erfolg gefordert hatten, muss Cobb, der auf Grund einer drohenden Verurteilung nicht mehr in die USA zurück kann, fliehen, doch Saito kommt ihm zuvor. Allerdings nicht um ihn zu bestrafen, sondern um ihm einen Deal vorzuschlagen.
+                        <br><br>
+                    </div>
+                    <div id="xline"></div>
+            </div>
+        </div>
+
+</div>
+
+<br><br><br>
+
+</body>
+</html>

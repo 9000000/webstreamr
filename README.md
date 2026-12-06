@@ -77,7 +77,7 @@ The page works on desktop and mobile.
 | 🌐 Multi | 4KHDHub, HDHub4u, RgShows, VidSrc, VixSrc |
 | 🇦🇱 Albanian | Kokoshka |
 | 🇫🇷 French | Frembed, FrenchCloud, Movix |
-| 🇩🇪 German | Einschalten, KinoGer, MegaKino, MeineCloud, StreamKiste |
+| 🇩🇪 German | Einschalten, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste |
 | 🇮🇳 Gujarati | HDHub4u |
 | 🇮🇳 Hindi | 4KHDHub, HDHub4u |
 | 🇮🇹 Italian | Eurostreaming, MostraGuarda, VixSrc |
@@ -110,6 +110,7 @@ This fork tracks [webstreamr/webstreamr](https://github.com/webstreamr/webstream
 | **`FLARESOLVERR_TIMEOUT`** | Configurable FlareSolverr timeout for slow hardware such as a Raspberry Pi. |
 | **Fewer dead links** | HubCloud links pointing to deleted pixeldrain files are filtered out. |
 | **Reliable lazy extraction** | `/extract` links carry a label, so a stream is still found when re-extraction returns fewer results. Returns 404 instead of redirecting to `undefined`. |
+| **More German sources** | KinoKing (kinoking.cc) and Movie2k (movie2k.cx), for movies and series. |
 | **Updated domains** | Moved domains for Cuevana, 4KHDHub, Frembed, HDHub4u, StreamKiste, Kokoshka and Movix. |
 
 ## Self-hosting

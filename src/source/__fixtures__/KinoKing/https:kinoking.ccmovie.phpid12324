@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="de" class="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inception (2010) JETZT 100% GRATIS Streamen! ⭐8.4 | HD/4K</title>
+    <meta name="description" content="Inception 2010 komplett gratis in Ultra HD streamen! Bewertung: 8.4/10. KEINE Anmeldung, SOFORT STARTEN!">
+    <meta name="keywords" content="Inception, Inception kostenlos, Inception kostenlos anschauen, Inception stream, Inception online schauen, Inception ganzer film, Inception deutsch, Inception german, Inception HD, Inception 4K, Inception 2010, Inception 2010 kostenlos, Action filme kostenlos, Action stream, Sci-Fi filme kostenlos, Sci-Fi stream, Abenteuer filme kostenlos, Abenteuer stream, kinofilm kostenlos, filme online schauen, kostenlose filme, movie stream, filmstream, ohne anmeldung, legal schauen">
+
+    <!-- Schema.org Movie Structured Data (2026 SEO) -->
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Movie","name":"Inception","dateCreated":"2010-07-15","description":"Beim Versuch in das Unterbewusstsein des Industriellen Saito einzudringen, stoßen Cobb und seine Mitstreiter auf unerwartete Schwierigkeiten. Saito hatte Verteidigungsstrategien gegen den Gedankendiebstahl trainiert und baut nun einen Abwehrriegel auf, doch erst der Verrat eines Kollegen lässt den Versuch scheitern, dem Schlafenden Geheimnisse zu entlocken. Da seine Auftraggeber unbedingten Erfolg gefordert hatten, muss Cobb, der auf Grund einer drohenden Verurteilung nicht mehr in die USA zurück kann, fliehen, doch Saito kommt ihm zuvor. Allerdings nicht um ihn zu bestrafen, sondern um ihm einen Deal vorzuschlagen.","image":"https://image.tmdb.org/t/p/w500/t5WUY5ZSxwVIVExaMZmmIj88BKA.jpg","aggregateRating":{"@type":"AggregateRating","ratingValue":"8.4","bestRating":"10","ratingCount":250}}    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link rel="preload" as="image" href="https://image.tmdb.org/t/p/w500/t5WUY5ZSxwVIVExaMZmmIj88BKA.jpg" fetchpriority="high">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    },
+                    colors: {
+                        indigo: { 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5' }
+                    }
+                }
+            }
+        }
+        window.addEventListener('load', () => document.body.classList.add('tw-loaded'));
+        setTimeout(() => document.body.classList.add('tw-loaded'), 800);
+    </script>
+
+    <style>
+        body {
+            background-color: #070709;
+            color: #EDEDED;
+            opacity: 0;
+            transition: opacity 0.2s ease-out;
+            overflow-x: hidden;
+        }
+        body.tw-loaded { opacity: 1; }
+
+        .modal { opacity: 0; pointer-events: none; visibility: hidden; transition: opacity 0.2s ease, visibility 0.2s; }
+        .modal.active { opacity: 1; pointer-events: auto; visibility: visible; }
+        .modal-content { transform: scale(0.96) translateY(8px); transition: all 0.2s ease-out; }
+        .modal.active .modal-content { transform: scale(1) translateY(0); }
+
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #070709; }
+        ::-webkit-scrollbar-thumb { background: #22222A; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+
+        /* 2026 Ambient Cinema Glow */
+        #ambientGlow {
+            transition: opacity 0.6s ease;
+            filter: blur(95px) saturate(190%);
+        }
+        body.ambient-off #ambientGlow {
+            opacity: 0 !important;
+        }
+
+        /* Theater Mode Layout */
+        body.theater-mode #mainGrid {
+            grid-template-columns: 1fr !important;
+        }
+        body.theater-mode #sidebarCol {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        body.theater-mode #posterCard {
+            max-width: 260px;
+        }
+    </style>
+</head>
+<body class="min-h-screen font-sans selection:bg-indigo-500/30 text-[#EDEDED]">
+
+    
+        <div class="bottom-ad adsbox ad-banner ad-unit" id="LavXngdFojBe" style="width:1px;height:1px;position:absolute;left:-10000px;">HI</div>
+    <div class="pub_300x250 text-ad" style="position:absolute;left:-10000px;width:1px;height:1px;"></div>
+    <script type="text/javascript" data-cfasync="false">
+    (function(){var q=window,x="edb5e32970a3b0ec1e507c65f512d394",c=[["siteId",73*344*272+371-185-2158191],["minBid",0.0012],["popundersPerIP","0"],["delayBetween",0],["default",false],["defaultPerDay",0],["topmostLayer","auto"]],w=["d3d3LmludGVsbGlwb3B1cC5jb20vbnovWVcvaGpzb25NYXNrLm1pbi5qcw==","ZDNtcjd5MTU0ZDJxZzUuY2xvdWRmcm9udC5uZXQvcmZsdi5taW4uanM="],t=-1,k,g,p=function(){clearTimeout(g);t++;if(w[t]&&!(1789848506000<(new Date).getTime()&&1<t)){k=q.document.createElement("script");k.type="text/javascript";k.async=!0;var u=q.document.getElementsByTagName("script")[0];k.src="https://"+atob(w[t]);k.crossOrigin="anonymous";k.onerror=p;k.onload=function(){clearTimeout(g);q[x.slice(0,16)+x.slice(0,16)]||p()};g=setTimeout(p,5E3);u.parentNode.insertBefore(k,u)}};if(!q[x]){try{Object.freeze(q[x]=c)}catch(e){}p()}})();
+    </script>
+    <script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js" defer></script>
+    <script type="text/javascript"> document.addEventListener('DOMContentLoaded', () => { if(typeof aclib !== 'undefined') aclib.runPop({ zoneId: '10637298' }); }); </script>
+    
+    <!-- Adblock Modal -->
+    <div id="adblockOverlay" class="fixed inset-0 z-[9999] flex items-center justify-center bg-black/95 p-6 modal">
+        <div class="max-w-md w-full bg-[#141417] border border-white/10 rounded-[2rem] p-10 text-center shadow-2xl modal-content">
+            <svg class="w-16 h-16 text-indigo-500 mx-auto mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+            <h2 class="text-2xl font-bold mb-4">Zugriff eingeschränkt</h2>
+            <p class="text-white/40 mb-8 text-sm">Unser System benötigt Werbeeinnahmen für den Betrieb. Bitte deaktivieren Sie Ihren Ad-Blocker.</p>
+            <button onclick="window.location.reload()" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-4 rounded-2xl active:scale-95">Verbindung wiederherstellen</button>
+        </div>
+    </div>
+
+    <!-- Hintergrund Backdrop -->
+    <div class="fixed inset-0 z-[-2] pointer-events-none overflow-hidden">
+                    <div class="absolute inset-0 bg-cover bg-center opacity-15 scale-105" style="background-image: url('https://image.tmdb.org/t/p/w500/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg')"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-[#070709]/80 via-[#070709]/95 to-[#070709]"></div>
+    </div>
+
+    <!-- Top Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 h-20 border-b border-white/10 flex items-center justify-between px-4 sm:px-8 bg-[#070709]/85 backdrop-blur-xl transition-colors duration-200">
+        <div class="flex items-center gap-4 sm:gap-6">
+            <a href="javascript:history.back()" class="flex items-center gap-2 px-3.5 py-2 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl text-xs font-bold uppercase tracking-wider text-white transition-all group">
+                <svg class="w-4 h-4 text-indigo-400 group-hover:-translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="m15 19-7-7 7-7"/></svg>
+                <span class="hidden sm:inline">Zurück</span>
+            </a>
+
+            <div class="flex items-center gap-3 group cursor-pointer" onclick="window.location.href='/'">
+                <div class="w-9 h-9 rounded-xl bg-indigo-600/20 border border-indigo-500/30 flex items-center justify-center">
+                    <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/></svg>
+                </div>
+                <span class="text-base sm:text-lg font-display font-black tracking-tight uppercase text-white">KinoKing <span class="text-indigo-400 font-mono text-xs">2026</span></span>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+            
+                        <a href="https://kinoking.cc/premium.php" target="_blank" class="flex items-center gap-2 px-4 sm:px-6 py-2.5 bg-gradient-to-r from-indigo-600 to-violet-600 text-white rounded-xl text-[10px] font-black uppercase tracking-[0.2em] border border-white/15 hover:scale-105 transition-transform shadow-[0_0_25px_rgba(79,70,229,0.4)]">
+                <svg class="w-3.5 h-3.5 text-amber-300" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>PREMIUM</span>
+            </a>
+                    </div>
+    </nav>
+
+    <!-- Hauptbereich -->
+    <main id="mainGrid" class="max-w-[1540px] mx-auto p-4 pt-24 md:p-8 md:pt-28 grid grid-cols-1 lg:grid-cols-4 gap-6 lg:gap-8 relative">
+        
+        <!-- Linke / Haupt-Spalte: Player & Server-Matrix -->
+        <div class="lg:col-span-3 space-y-6">
+            
+            <!-- Player Card -->
+            <div class="bg-[#111115]/90 backdrop-blur-xl border border-white/10 rounded-[2rem] p-4 sm:p-6 md:p-8 shadow-2xl relative">
+                
+                <!-- Dynamischer Ambient-Glow hinter dem Player -->
+                                <div id="ambientGlow" class="absolute -inset-2 z-[-1] rounded-[3rem] opacity-35 pointer-events-none bg-cover bg-center" style="background-image: url('https://image.tmdb.org/t/p/w500/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg')"></div>
+                
+                <!-- Obere Info-Bar über dem Player -->
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-2.5 mb-1.5 flex-wrap">
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-indigo-500/15 border border-indigo-500/30 text-[10px] font-mono font-bold text-indigo-400 uppercase tracking-widest">
+                                <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse"></span>
+                                Stream_Engine v4
+                            </span>
+                                                            <span class="px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-[10px] font-mono font-bold text-white/70">2010</span>
+                                                        <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-[10px] font-mono font-bold text-emerald-400">UHD / HD</span>
+                                                            <span class="hidden sm:inline-block px-2.5 py-0.5 rounded-full bg-white/5 text-[10px] font-bold text-white/50">Action</span>
+                                                            <span class="hidden sm:inline-block px-2.5 py-0.5 rounded-full bg-white/5 text-[10px] font-bold text-white/50">Sci-Fi</span>
+                                                            <span class="hidden sm:inline-block px-2.5 py-0.5 rounded-full bg-white/5 text-[10px] font-bold text-white/50">Abenteuer</span>
+                                                    </div>
+                        <h1 class="text-2xl sm:text-4xl lg:text-5xl font-display font-black uppercase tracking-tight text-white truncate">
+                            Inception                        </h1>
+                    </div>
+
+                    <!-- Aktiver Server Status-Pill -->
+                    <div class="flex items-center gap-2 bg-[#0A0A0D] border border-white/10 px-4 py-2.5 rounded-2xl shrink-0">
+                        <div class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></div>
+                        <div class="text-left">
+                            <div class="text-[8px] font-mono uppercase tracking-widest text-white/40">Aktives Gateway</div>
+                            <div id="activeServerLabel" class="text-xs font-mono font-bold text-white">Bereit</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Container -->
+                <div id="playerContainer" class="relative aspect-video bg-black rounded-2xl sm:rounded-3xl overflow-hidden border border-white/10 shadow-[0_25px_70px_rgba(0,0,0,0.85)] group">
+                    
+                    <!-- Start-Fassade -->
+                    <div id="playerFacade" class="absolute inset-0 flex flex-col items-center justify-center cursor-pointer z-20" onclick="initCaptcha()">
+                                                    <img src="https://image.tmdb.org/t/p/w500/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg" class="absolute inset-0 w-full h-full object-cover opacity-45 group-hover:scale-105 group-hover:opacity-60 transition-all duration-500" loading="eager">
+                                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/60"></div>
+                        
+                        <div class="relative z-10 flex flex-col items-center gap-3">
+                            <div class="w-16 h-16 sm:w-22 sm:h-22 bg-indigo-600 hover:bg-indigo-500 rounded-full flex items-center justify-center shadow-[0_0_45px_rgba(99,102,241,0.7)] transform transition-transform group-hover:scale-110 border border-white/20">
+                                <svg class="w-8 h-8 sm:w-10 sm:h-10 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            </div>
+                            <span class="px-4 py-1.5 rounded-full bg-black/80 border border-white/15 text-[10px] font-mono font-bold uppercase tracking-[0.25em] text-white/90 backdrop-blur-md">
+                                Sofort abspielen
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Cloudflare Turnstile Captcha -->
+                    <div id="captchaContainer" class="absolute inset-0 bg-black/95 flex flex-col items-center justify-center hidden z-[150] backdrop-blur-md">
+                        <div class="mb-4 text-xs font-bold uppercase tracking-widest text-indigo-400 font-mono animate-pulse">Sicherheitsprüfung...</div>
+                        <div id="turnstile-widget"></div>
+                    </div>
+
+                    <!-- Toast für gespeicherte Wiedergabezeit -->
+                    <div id="resumeToast" class="absolute top-4 left-4 z-[140] hidden bg-black/85 border border-indigo-500/40 backdrop-blur-md px-4 py-2 rounded-xl text-xs font-mono text-indigo-300 flex items-center gap-2 shadow-xl">
+                        <span>⏱ Fortgesetzt bei <strong id="resumeTimeLabel">00:00</strong></span>
+                    </div>
+                    
+                    <!-- Ziel-Container für <video> (HLS) oder <iframe> -->
+                    <div id="iframeTarget" class="absolute inset-0 hidden z-30 bg-black"></div>
+                </div>
+
+                <!-- Moderne Action-Toolbar direkt unter dem Video -->
+                <div class="mt-4 pt-4 border-t border-white/5 flex flex-wrap items-center justify-between gap-2.5">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button onclick="toggleFullscreen()" class="px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-white/80 hover:text-white transition-all" title="Vollbildmodus (Taste F)">
+                            <svg class="w-3.5 h-3.5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+                            <span>Vollbild [F]</span>
+                        </button>
+
+                        <button onclick="toggleTheaterMode()" id="theaterBtn" class="hidden lg:flex px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-white/80 hover:text-white transition-all" title="Kino-Modus umschalten (Taste T)">
+                            <svg class="w-3.5 h-3.5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/></svg>
+                            <span>Kino-Modus [T]</span>
+                        </button>
+
+                        <button onclick="toggleAmbientLight()" id="ambientBtn" class="px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-white/80 hover:text-white transition-all" title="Ambilight ein-/ausschalten (Taste L)">
+                            <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                            <span class="hidden sm:inline">Ambilight [L]</span>
+                        </button>
+
+                        <button id="pipBtn" onclick="togglePiP()" class="hidden px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-white/80 hover:text-white transition-all" title="Bild-in-Bild (Taste P)">
+                            <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><rect width="18" height="14" x="3" y="5" rx="2"/><rect width="7" height="5" x="12" y="12" rx="1"/></svg>
+                            <span>PiP [P]</span>
+                        </button>
+
+                        <button onclick="reloadPlayer()" class="px-4 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-white/80 hover:text-white transition-all" title="Stream neu laden (Taste R)">
+                            <svg class="w-3.5 h-3.5 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+                            <span>Reload [R]</span>
+                        </button>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <a href="?id=12324&refresh_servers=1" class="px-3.5 py-2.5 bg-indigo-500/10 hover:bg-indigo-500/20 border border-indigo-500/20 rounded-xl flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-indigo-300 transition-all" title="Alle Backup-Server frisch scannen">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+                            <span class="hidden sm:inline">Quellen neu scannen</span>
+                        </a>
+
+                        <button onclick="toggleModal('reportModal')" class="px-4 py-2.5 bg-red-500/10 hover:bg-red-500/20 border border-red-500/20 rounded-xl flex items-center gap-2 text-[10px] font-bold uppercase tracking-wider text-red-400 transition-all">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+                            <span class="hidden sm:inline">Defekt melden</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ZERO-RELOAD SERVER & BACKUP MATRIX -->
+                        <div id="serverLinksContainer" class="bg-[#111115]/90 backdrop-blur-xl border border-white/10 rounded-[2rem] p-5 sm:p-7 flex flex-col gap-5 blur-md opacity-40 pointer-events-none select-none transition-all duration-500">
+                <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/5 pb-4">
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-10 h-10 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-[10px] font-mono font-black text-white/40 uppercase tracking-[0.25em]">Zero-Reload Node Gateway</h3>
+                            <p class="text-xs sm:text-sm font-bold text-white">Server &amp; Backup-Streams <span class="text-white/40 font-normal text-xs">(Mehrfachklick wechselt Mirror)</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Dynamische Audio-Hilfe für Vidsync / Byse -->
+                    <div id="vidsyncAudioHelp" class="relative group/audio hidden">
+                        <button class="px-3.5 py-2 bg-amber-500/15 border border-amber-500/30 hover:bg-amber-500/25 text-amber-400 rounded-xl text-[10px] font-black uppercase tracking-wider flex items-center gap-2 transition-colors">
+                            <svg class="w-4 h-4 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                            <span>Sprache auf Deutsch stellen</span>
+                        </button>
+                        <div class="absolute bottom-full mb-2 right-0 hidden group-hover/audio:block z-[130]">
+                            <div class="w-[280px] bg-[#0A0A0D] border border-amber-500/40 rounded-2xl shadow-2xl p-4 text-left">
+                                <h4 class="text-xs font-bold text-amber-400 uppercase tracking-wider mb-2">Sprache ändern</h4>
+                                <ol class="text-[11px] text-white/80 leading-relaxed list-decimal pl-4 space-y-1">
+                                    <li>Im Player auf <strong>Play (▶)</strong> drücken.</li>
+                                    <li>Unten rechts auf das <strong>Zahnrad (⚙️)</strong> klicken.</li>
+                                    <li>Unter <strong>Audio ➔ Track / Audio Tracks</strong> auf <strong class="text-amber-400">Deutsch</strong> stellen.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Server Buttons Grid (wird per JS ohne Reload gesteuert) -->
+                <div id="serverButtonsGrid" class="flex flex-wrap gap-2.5 items-center"></div>
+            </div>
+            
+        </div>
+
+        <!-- Rechte Spalte: Poster & Film-Metadaten -->
+        <div id="sidebarCol" class="lg:col-span-1 space-y-6">
+                        <div id="posterCard" class="aspect-[2/3] bg-[#111115] border border-white/10 rounded-[2rem] relative overflow-hidden shadow-2xl group">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent z-10"></div>
+                <img src="https://image.tmdb.org/t/p/w500/t5WUY5ZSxwVIVExaMZmmIj88BKA.jpg" alt="Inception" class="w-full h-full object-cover transition-transform duration-500 md:group-hover:scale-105" fetchpriority="high" decoding="sync" />
+            </div>
+            
+            <div class="bg-[#111115]/90 backdrop-blur-xl border border-white/10 rounded-[2rem] p-6 sm:p-7 space-y-6 shadow-2xl relative overflow-hidden">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="text-3xl sm:text-4xl font-display font-black text-white">8.4</div>
+                        <div>
+                            <p class="text-[9px] font-mono font-black text-indigo-400 uppercase tracking-[0.25em]">TMDB Score</p>
+                            <div class="flex gap-1 mt-1">
+                                                                    <svg class="w-3 h-3 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                                    <svg class="w-3 h-3 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                                    <svg class="w-3 h-3 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                                    <svg class="w-3 h-3 text-amber-400 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                                    <svg class="w-3 h-3 text-white/15" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                                            </div>
+                        </div>
+                    </div>
+                    <span class="px-3 py-1 rounded-xl bg-white/5 border border-white/10 text-[10px] font-mono font-bold text-white/60">
+                        75 GATEWAYS
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/10">
+                    <div>
+                        <p class="text-[9px] font-mono font-black text-white/30 uppercase tracking-widest">Laufzeit</p>
+                        <p class="text-xs font-bold text-white/80 mt-0.5">2h 28m</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-[9px] font-mono font-black text-white/30 uppercase tracking-widest">Release</p>
+                        <p class="text-xs font-bold text-white/80 mt-0.5">2010</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Filmbeschreibung -->
+                <div class="lg:col-span-4 bg-[#111115]/90 backdrop-blur-xl border border-white/10 rounded-[2rem] p-6 sm:p-10 shadow-2xl">
+            <div class="flex items-center gap-3.5 mb-4">
+                <div class="w-9 h-9 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center">
+                    <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><line x1="21" x2="3" y1="6" y2="6"/><line x1="15" x2="3" y1="12" y2="12"/><line x1="17" x2="3" y1="18" y2="18"/></svg>
+                </div>
+                <div>
+                    <h3 class="text-[9px] font-mono font-black uppercase tracking-[0.3em] text-white/30">Archiv / Details</h3>
+                    <p class="text-xs font-bold text-white/80">HANDLUNGS_PROTOKOLL</p>
+                </div>
+            </div>
+            <p class="max-w-5xl text-[#EDEDED]/70 leading-relaxed text-sm sm:text-base font-medium">
+                Beim Versuch in das Unterbewusstsein des Industriellen Saito einzudringen, stoßen Cobb und seine Mitstreiter auf unerwartete Schwierigkeiten. Saito hatte Verteidigungsstrategien gegen den Gedankendiebstahl trainiert und baut nun einen Abwehrriegel auf, doch erst der Verrat eines Kollegen lässt den Versuch scheitern, dem Schlafenden Geheimnisse zu entlocken. Da seine Auftraggeber unbedingten Erfolg gefordert hatten, muss Cobb, der auf Grund einer drohenden Verurteilung nicht mehr in die USA zurück kann, fliehen, doch Saito kommt ihm zuvor. Allerdings nicht um ihn zu bestrafen, sondern um ihm einen Deal vorzuschlagen.            </p>
+        </div>
+            </main>
+
+    <footer class="h-14 border-t border-white/10 px-8 flex items-center justify-between text-[10px] text-white/40 font-mono bg-[#070709] mt-12">
+        <div class="flex gap-6 uppercase tracking-widest">
+            <span>SITZUNG: 5e922a54</span>
+        </div>
+        <div class="flex gap-4 items-center">
+                        <div class="flex gap-2 items-center">
+                <div class="w-1.5 h-1.5 rounded-full bg-indigo-500"></div>
+                <span class="uppercase tracking-[0.2em] hidden sm:inline">2026 Next-Gen Streaming Core</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Report Button -->
+    <button onclick="toggleModal('reportModal')" class="fixed bottom-5 right-5 md:bottom-8 md:right-8 w-13 h-13 md:w-16 md:h-16 bg-red-600 hover:bg-red-500 rounded-2xl shadow-[0_10px_25px_rgba(220,38,38,0.5)] flex items-center justify-center hover:scale-105 transition-transform z-[90] border-2 border-[#070709]" title="Problem melden">
+        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="m8 2 1.88 1.88"/><path d="M14.12 3.88 16 2"/><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"/><path d="M12 20v-9"/></svg>
+    </button>
+
+    <!-- Report Modal -->
+    <div id="reportModal" class="fixed inset-0 z-[300] flex items-center justify-center p-4 sm:p-6 bg-black/95 modal ">
+        <div class="w-full max-w-xl bg-[#141417] border border-indigo-500/20 shadow-2xl relative p-6 sm:p-10 rounded-[2rem] modal-content max-h-screen overflow-y-auto">
+            <div class="flex justify-between items-start sm:items-center mb-6 gap-4">
+                <div>
+                    <h3 class="text-lg sm:text-2xl font-black tracking-tight uppercase text-white">SYSTEM_FEHLER_MELDUNG</h3>
+                    <p class="text-[9px] sm:text-[10px] text-red-500 font-mono font-black tracking-widest mt-1">STATUS: DRINGEND</p>
+                </div>
+                <button onclick="toggleModal('reportModal')" class="w-10 h-10 shrink-0 flex items-center justify-center hover:bg-red-500/10 hover:text-red-500 rounded-xl transition-colors text-white/50 bg-white/5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+
+                        
+                        <form method="POST" action="" class="space-y-4 sm:space-y-5">
+                <div>
+                    <label class="block text-[10px] font-black text-white/50 uppercase tracking-widest mb-2 font-mono">Kategorie *</label>
+                    <select name="issue_type" required class="w-full bg-[#0A0A0B] border border-white/10 rounded-xl px-4 py-3.5 text-xs sm:text-sm font-bold focus:outline-none focus:border-indigo-500 text-white cursor-pointer">
+                        <option value="">-- BITTE WÄHLEN --</option>
+                        <option value="video_not_loading">VIDEO LÄDT NICHT</option>
+                        <option value="broken_link">STREAM OFFLINE / DEFEKT</option>
+                        <option value="audio_issues">AUDIO-PROBLEME</option>
+                        <option value="quality_issues">SCHLECHTE QUALITÄT</option>
+                        <option value="other">SONSTIGES</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-[10px] font-black text-white/50 uppercase tracking-widest mb-2 font-mono">Beschreibung</label>
+                    <textarea name="description" rows="3" class="w-full bg-[#0A0A0B] border border-white/10 rounded-xl px-4 py-3 text-xs sm:text-sm font-medium focus:outline-none focus:border-indigo-500 resize-none text-white/90 placeholder:text-white/20" placeholder="Bitte beschreibe das Problem genau..."></textarea>
+                </div>
+                <div class="bg-[#0A0A0B] p-4 rounded-xl border border-white/5 flex items-center gap-3 justify-between">
+                    <div class="font-mono text-[10px] sm:text-xs uppercase tracking-widest text-white/50 font-bold">Verifikation:</div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-indigo-400 font-black text-base">2 + 6 = </span>
+                        <input type="number" name="captcha" required class="w-16 sm:w-20 bg-[#141417] border border-white/10 rounded-lg px-3 py-2 text-center text-xs sm:text-sm font-bold focus:border-indigo-500 text-white" placeholder="?">
+                    </div>
+                </div>
+                <button type="submit" name="submit_report" class="w-full bg-indigo-600 text-white py-4 rounded-xl font-black text-xs uppercase tracking-[0.2em] hover:bg-indigo-500 transition-colors">
+                    BERICHT ÜBERMITTELN
+                </button>
+            </form>
+                    </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 🚀 2026 ZERO-RELOAD STREAM ENGINE
+        // ==========================================
+        const MOVIE_ID = 12324;
+        const MOVIE_META = {
+            uniqueId: 'movie-' + MOVIE_ID,
+            type: 'movie',
+            id: String(MOVIE_ID),
+            title: "Inception",
+            img: "https:\/\/image.tmdb.org\/t\/p\/w500\/t5WUY5ZSxwVIVExaMZmmIj88BKA.jpg",
+            quality: 'HD',
+            url: 'movie.php?id=' + MOVIE_ID
+        };
+
+        const SERVERS = [{"id":"meinecloud_backup","name":"Backup Yes","is_group":false,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://meinecloud.click/movie/tt1375666"]},{"id":"backup","name":"VIDSYNC AUTO","is_group":false,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://vidsync.xyz/embed/movie/27205?defaultServer=cineflix&autoPlay=true"]},{"id":"group_huhu_erver2","name":"Server R2 (DE)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://vidsonic.net/e/8zwnbxa44ivc"]},{"id":"group_huhu_erver1","name":"Server A1 (DE)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://dood.to/e/lyng9y8m1x4j","https://dood.to/e/gsoim06ntct5"]},{"id":"group_huhu_erver2","name":"Server M2 (DE)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://supervideo.cc/e/j6cy8xunhtk6"]},{"id":"group_huhu_erver1","name":"Server C1 (DE)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://voe.sx/e/lb7kmulv4yzs"]},{"id":"group_huhu_erver1","name":"Server B1 (DE)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://dood.yt/w/CGBKR6qVzL","https://dood.yt/w/QrV94uBqro","https://dood.yt/w/oGyIuYePlL","https://dood.yt/w/3OUCNrAXxr"]},{"id":"group_huhu_erver1","name":"Server A1 (EN)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://dood.to/e/vkm4wsplshwt"]},{"id":"group_huhu_erver1","name":"Server B1 (EN)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://dood.yt/w/VLIBBNH3rQ","https://dood.yt/w/LkbnsdGMsH","https://dood.yt/w/nVaSdBHGgj"]},{"id":"group_huhu_erver1","name":"Server C1 (FR)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://voe.sx/e/7coh0wjsyp7w"]},{"id":"group_huhu_erver1","name":"Server A1 (FR)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://dood.to/e/bosjlkl6mu3h"]},{"id":"group_huhu_erver1","name":"Server O1 (DE)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://vidoza.net/m54ggdriq6sw.html"]},{"id":"group_filmo_","name":"VOE (FILMO DE)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://voe.sx/e/zjlsmujc3jrb?default_audio_language=de","https://voe.sx/e/t2s6olpohaii?default_audio_language=de","https://voe.sx/e/t2s6olpohaii?default_audio_language=en"]},{"id":"group_filmo_","name":"BYSE (FILMO DE)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://bysezejataos.com/d/bjg4jnzquz0j","https://bysezejataos.com/d/h02tmh8547vm"]},{"id":"group_filmo_","name":"VOE (FILMO EN)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://voe.sx/e/zjlsmujc3jrb?default_audio_language=de","https://voe.sx/e/t2s6olpohaii?default_audio_language=en","https://voe.sx/e/t2s6olpohaii?default_audio_language=de"]},{"id":"group_filmo_","name":"BYSE (FILMO EN)","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://bysezejataos.com/d/bjg4jnzquz0j","https://bysezejataos.com/d/h02tmh8547vm"]},{"id":"cinesrc_backup","name":"Kinoking UP","is_group":false,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://cinesrc.st/embed/movie/27205?prioritize=true&lastserver=sturm"]},{"id":"group_huhudirect_","name":"DIRECT HLS (DE)","is_group":true,"is_huhu_direct":true,"is_backup":true,"mirrors":["https://vidsonic.net/e/8zwnbxa44ivc","https://dood.to/e/lyng9y8m1x4j","https://supervideo.cc/e/j6cy8xunhtk6","https://voe.sx/lb7kmulv4yzs","https://dood.yt/w/CGBKR6qVzL","https://dood.to/e/gsoim06ntct5","https://dood.yt/w/QrV94uBqro","https://dood.yt/w/oGyIuYePlL","https://dood.yt/w/3OUCNrAXxr","https://vidoza.net/m54ggdriq6sw.html"]},{"id":"group_huhudirect_","name":"DIRECT HLS (EN)","is_group":true,"is_huhu_direct":true,"is_backup":true,"mirrors":["https://dood.to/d/vkm4wsplshwt","https://dood.yt/w/VLIBBNH3rQ","https://dood.yt/w/LkbnsdGMsH","https://dood.yt/w/nVaSdBHGgj"]},{"id":"group_huhudirect_","name":"DIRECT HLS (FR)","is_group":true,"is_huhu_direct":true,"is_backup":true,"mirrors":["https://voe.sx/e/7coh0wjsyp7w","https://dood.to/e/bosjlkl6mu3h"]},{"id":"group_kk_ares","name":"ARES","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://streamtape.com/v/arx7va3KGQuQaW/1126%29_Inception.mp4","https://streamtape.com/e/MzY1PW82YoCD0z/1126%29_Inception.mp4","https://streamtape.com/e/egqmjkYpDoC2jJ/1126%29_Inception.mp4","https://streamtape.com/e/7my2MOevabIAlBe","https://streamtape.com/e/6jDbvz6yMxT9zBK","https://streamtape.com/v/z6wYezbalLTokL/1126%29_Inception.mp4","https://streamtape.com/e/jqKVDq1VQVczKwB","https://streamtape.com/e/rb0Y00y2zyFbp7R","https://streamtape.com/e/B4DBgpPao1iyy2r","https://streamtape.com/e/vQB2kebj12s4mod","https://streamtape.com/v/owx4Gey9aBCJeZA/inception.ogg","https://streamtape.com/v/4PQdLl9W6QHJ1q/inception.ogg","https://streamtape.com/v/y0j2MazraMI1AZv/inception.ogg","https://streamtape.com/e/INCEPTION","https://streamtape.to/e/INCEPTION","https://streamtape.com/e/m1jBgjdo6dcBJL/W9QSRJ0wWLRvK7UVQPc.mkv","https://streamtape.com/v/XgvvbmjVjdsDYW0/Inception.2010.German.DL.1080p.BluRay.x264.iNTERNAL-VideoStarMovieDream.mkv","https://streamtape.com/e/PvlBY6q6YGi0J2X","https://streamtape.com/e/9yj78W6laJuaM1g","https://streamtape.com/v/1RlrjX1qVDielJo/Inception.2010.German.DL.1080p.BluRay.x264.iNTERNAL-VideoStarMovieDream.mkv","https://streamtape.com/e/416XjWW0RGFK4Ob","https://streamtape.com/e/AwJ2ePjb4MFX3a6","https://streamtape.com/v/J3d8PmbKylcjKzM/Inception.2010.German.DL.720p.BluRay.x264.iNTERNAL-HTPG","https://streamtape.com/e/aoKR3lmpDvTO3o","https://streamtape.com/v/zXrQVbjz4bHQey/inception-2010.mp4","https://streamtape.com/e/J0yROX0ooqtj32z","https://streamtape.com/v/ZzyvJQaRdehoba/Inception.2010.German.DL.1080p.BluRay.x264.iNTERNAL-VideoStarMovieDream.mkv","https://streamtape.com/v/YekgZ8Y6qMFvYYm/Inception.2010.German.DL.1080p.BluRay.x264.iNTERNAL-VideoStarMovieDream.mkv","https://streamtape.com/e/oQyeJvY9L6tJXr6","https://streamtape.com/e/jlybD2aXQpsz9Ww","https://streamtape.com/v/mQ4RodqGw4IXJq/inception-2010.mp4","https://streamtape.com/e/wYr497aXk2T6Jb","https://streamtape.com/e/pbAQ1e8GdzirK2Y","https://streamtape.com/e/abz67d2JgKSxgBJ","https://streamtape.com/e/1aR3dBqJpLCeeDM","https://streamtape.com/e/L3eyq36jJZua77","https://streamtape.com/e/gwoVvZzY0afYXA","https://streamtape.com/e/YBWMjjGRpxSo1Q","https://streamtape.com/e/0ezX2lqjQVFbw96/","https://streamtape.com/v/9oqgoxYZYKS13D/Inception.2010.German.AC3.DL.1080p.BluRay.x265-HQX.mkv.mp4","https://streamtape.com/e/4yrWeddQo4cyxW","https://streamtape.com/e/eVdMM4W2arhYBlZ","https://streamtape.com/e/1ddwAyQBz2upgJ","https://streamtape.com/v/QPWLgk1881f04eO/inception-2010.mp4","https://streamtape.to/v/0dBkpPyPMqubdGe/Inception.2010.German.DL.720p.BluRay.x264.iNTERNAL-HTPG","https://streamtape.com/e/XoBkyLaJ3dsDD0V","https://streamtape.com/e/LXXRJzDloxTeQw","https://streamtape.com/v/6QYzWqAdOzC9D1R/Inception.2010.German.DL.720p.BluRay.x264.iNTERNAL-HTPG","https://streamtape.com/e/6R7OdBYw7Jup7G","https://streamtape.com/v/ZXy0YRAekkhqX13/inception-2010.mp4","https://streamtape.com/e/Ak9vYrwB9Pfvk6","https://streamtape.com/e/GkG8w9p141T1jx4","https://streamtape.com/v/9vlKqoX1P7uaWAV/Inception.2010.German.DL.720p.BluRay.x264.iNTERNAL-HTPG","https://streamtape.com/e/9poDyGDYBxTBPQ","https://streamtape.com/e/e02Wkwzea2iY3d8","https://streamtape.com/e/MzMy631YBZtm4GQ","https://streamtape.com/v/Zj8YvvX6Y4TqAQP/inception-2010.mp4","https://streamtape.com/v/BOXjv0bO9khyqyb/inception-2010.mp4","https://streamtape.com/e/WPqlrq3azyTbVml","https://streamtape.com/e/RjV7XadverT0AB","https://streamtape.com/e/BJkkV1Qq3QuyaXq","https://streamtape.com/v/o120q6D4OKCJqZB/inception-2010.mp4","https://streamtape.com/v/kowqPA0ggZuO2RP/inception-2010.mp4","https://streamtape.com/v/94GxGBk8xGUOrk/inception-2010.mp4","https://streamtape.com/v/Qbd7vP2dJ1H06JK/inception-2010.mp4","https://streamtape.com/e/i","https://streamtape.com/e/08zZg6awA8ib79P/inception-2010.mp4","https://streamtape.com/e/4mBgLJv3XbfK6xp","https://streamtape.com/e/2PvrlWBqVptZ8Ae","https://streamtape.com/e/90a23zaPDmhaMAD","https://streamtape.com/e/1Dl2wPqXxlt6ly","https://streamtape.com/e/dP6dXbv9KwckYLb","https://streamtape.com/e/ywgxl2JzOWC1pPp","https://streamtape.com/v/883GmxdoAdHoaMB/inception-2010.mp4","https://streamtape.com/e/dg4v2kdBk0hkdxX","https://streamtape.com/e/y78oMdqoxgUBoy","https://streamtape.com/e/jZbAvKR4XZs2bD","https://streamtape.com/e/xqRbvKbdRaFkMKd","https://streamtape.com/e/4owrYXw1X4iK39x","https://streamtape.com/e/2DPzy6j4WQiZ4e9","https://streamtape.com/e/adBweMra1kCWdr","https://streamtape.com/e/YqmKdKQxBdcvk40","https://streamtape.com/e/PwzLBx6BqZsbe4","https://streamtape.com/e/6QD6vxea47I93gk"]},{"id":"group_kk_upstream","name":"UPSTREAM","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://upstream.to/o4jhamzdjtks","https://upstream.to/iepsd18t8c19","https://upstream.to/snltt77ngi3q","https://upstream.to/embed-lxme40449gwj.html","https://upstream.to/embed-alkm5tf1pq2b.html","https://upstream.to/embed-remyh1mladb0.html","https://upstream.to/embed-i9h3wgi594e7.html","https://upstream.to/embed-e1zq9tle7zvy.html","https://upstream.to/embed-q69cb9kbq0yo.html"]},{"id":"group_kk_zeus","name":"ZEUS","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://voe.sx/e/3vsgmrw8cvv1","https://voe.sx/e/ctzut7969pd8","https://voe.sx/e/cwrvodpr1u0m","https://voe.sx/e/juar3q92v99g","https://voe.sx/e/juar3q92v99g?2fFgjt","https://voe.sx/e/m8pwpfvxhfwv?wHGWpR","https://voe.sx/e/przoaymyrwcr?VHfwzf","https://voe.sx/e/przoaymyrwcr?EULdEp","https://voe.sx/e/przoaymyrwcr?vTEXvX","https://voe.sx/e/pi4a0gwvq9gs","https://voe.sx/e/fuvzksre6tpd","https://voe.sx/e/nabyj4fvsv9q","https://voe.sx/e/scpegryptpvp","https://voe.sx/e/sezkpt3wtvj3","https://voe.sx/e/0uwzyo74hyqa","https://voe.sx/e/eabmctc5tbgm","https://voe.sx/e/b7dota3iv1oh","https://voe.sx/e/7g9zunjznnwc","https://voe.sx/e/hcdxeobr4qqo","https://voe.sx/e/0aqfb4c6rnqn","https://voe.sx/e/tce158a7hgtd","https://voe.sx/e/ji9baifmt6ui","https://voe.sx/e/eir4yfhqenxv","https://voe.sx/e/v70nknmhz4zr","https://voe.sx/e/crzqksrergd9","https://voe.sx/e/cx3hikid6vf6","https://voe.sx/e/zlvr0ps9wplk","https://voe.sx/e/htmd5f6nzceh","https://voe.sx/e/bvjhwyjfhqhu","https://voe.sx/e/aijg0strpd1a","https://voe.sx/e/2dkwkgwxcawu?HEjLWV","https://voe.sx/e/2dkwkgwxcawu?as8Kfr","https://voe.sx/e/2dkwkgwxcawu?MBmWRt","https://voe.sx/e/2dkwkgwxcawu?qSdFAg","https://voe.sx/e/2dkwkgwxcawu?ebEQF8","https://voe.sx/e/2dkwkgwxcawu?ANR9FP","https://voe.sx/e/qgwy9sf1mao5?w8xMxD","https://voe.sx/e/a9lgcoephy3f","https://voe.sx/e/qgwy9sf1mao5?GjPGpA","https://voe.sx/e/qgwy9sf1mao5?BLQwQa","https://voe.sx/e/qgwy9sf1mao5?vadn9W","https://voe.sx/e/qgwy9sf1mao5?YWFnyV","https://voe.sx/e/oohz6fokddfc?tRqszV","https://voe.sx/e/lbmsigjc8yrm?dnMKQX","https://voe.sx/e/tycirftxnbbq?uMUrLr","https://voe.sx/e/abuhhmda6zz4?nZsxaq","https://voe.sx/e/saj9zxdckbqv?ejdGaZ","https://voe.sx/e/ybqllp31vnrj?3Tr9Nc","https://voe.sx/e/yswyqh2ekrqf","https://voe.sx/e/ybqllp31vnrj?YrxzN3","https://voe.sx/e/xqvcxuqudc52?uazMdn","https://voe.sx/e/xqvcxuqudc52?xsJY6f","https://voe.sx/e/wiwqncpaxf7v?6awnMf","https://voe.sx/e/wiwqncpaxf7v?vGHrmm","https://voe.sx/e/nmqhwqtwaqat?uzTzUx","https://voe.sx/e/kcrtg5c7prfv?dnaMLz","https://voe.sx/e/kcrtg5c7prfv?FcbFZZ","https://voe.sx/e/nxpya9cflcs4?QQTfda","https://voe.sx/e/rejdymcira3b?ZQWVhM","https://voe.sx/e/74iq3bxclyr2?3gh3WG","https://voe.sx/e/uf20hdhiqfrp?VAmSrG","https://voe.sx/e/hv8mvsulojyv?BeaGFm","https://voe.sx/e/ckh6r1qhcy08"]},{"id":"group_kk_dood","name":"DOOD","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://dood.watch/e/l1jta4zq1b28","https://dood.to/e/n8loci7n9ys2","https://dood.to/e/e7fyc1ub89yq","https://dood.to/e/ytzel5zbpz74","https://dood.to/e/nkh883zqf8tz","https://dood.to/e/wo6y2rlo1zsm","https://dood.to/e/nso5xnqv9fw5","https://dood.to/e/pxvf41974z0v"]},{"id":"group_kk_wolfstream","name":"WOLFSTREAM","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://wolfstream.tv/embed-8r1ljgluxp5g.html","https://wolfstream.tv/embed-96cos1q6hnme.html"]},{"id":"group_kk_30sensualizeexpression","name":"30SENSUALIZEEXPRESSION","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://30sensualizeexpression.com/jtxybmqupsv6"]},{"id":"group_kk_321naturelikefurfuroid","name":"321NATURELIKEFURFUROID","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://321naturelikefurfuroid.com/jtxybmqupsv6"]},{"id":"group_kk_streamta","name":"STREAMTA","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://streamta.site/v/4o8mRXzBZlUKM1d/W9QSRJ0wWLRvK7UVQPc.mkv.mp4"]},{"id":"group_kk_chronos","name":"CHRONOS","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://filemoon.sx/e/5sjebj55xiav","https://filemoon.sx/e/z1jaxmedxqk3","https://filemoon.sx/e/lcxbaznyrkx2","https://filemoon.sx/e/g7nhbnpdb68z","https://filemoon.sx/e/o9i5v9zae5v3","https://filemoon.sx/e/uw795jaxveje","https://filemoon.sx/e/hdtfe5eyty9a"]},{"id":"group_kk_antecoxalbobbing1010","name":"ANTECOXALBOBBING1010","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://antecoxalbobbing1010.com/fuvzksre6tpd"]},{"id":"group_kk_matriculant401merited","name":"MATRICULANT401MERITED","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://matriculant401merited.com/fuvzksre6tpd"]},{"id":"group_kk_streamtapeadblockuser","name":"STREAMTAPEADBLOCKUSER","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://streamtapeadblockuser.xyz/v/Dqr9qLw4JdfkMQA/Inception.2010.German.DL.720p.BluRay.x264.iNTERNAL-HTPG","https://streamtapeadblockuser.xyz/v/LevJ9B2QBeURGBJ/Inception.2010.German.DL.720p.BluRay.x264.iNTERNAL-HTPG","https://streamtapeadblockuser.xyz/v/B4yDPQ8xZGFQda/Inception.2010.German.DL.720p.BluRay.x264.iNTERNAL-HTPG"]},{"id":"group_kk_lvturbo","name":"LVTURBO","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://lvturbo.com/e/c7t6axqkedu2","https://lvturbo.com/e/bb1k09zt7q7z.html"]},{"id":"group_kk_dl","name":"DL","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://dl.streamcloud.club/files/movies/360p/6195193258607cdfb9fa3402.mp4","https://dl.streamcloud.club/StreamHide.php?id=81754&res=360p&poster=Ly9pbWFnZXMud2VzZXJ2Lm5sLz91cmw9Ly9pbWFnZS50bWRiLm9yZy90L3Avb3JpZ2luYWwvczNUQnJSR0IxaWF2N2dGT0NOeDNIMzFNb0VTLmpwZyZ3PTEyMDA="]},{"id":"group_kk_rb","name":"RB","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://rb.gy/4kje8","https://rb.gy/9ekmn"]},{"id":"group_kk_bit","name":"BIT","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://bit.ly/3oa30Pp","https://bit.ly/3oddI81"]},{"id":"group_kk_hephaistos","name":"HEPHAISTOS","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://supervideo.tv/e/j6cy8xunhtk6","https://supervideo.cc/e/j6cy8xunhtk6"]},{"id":"group_kk_mixdrop","name":"MIXDROP","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://mixdrop.co/e/zpwdnd3kupdr4e","https://mixdrop.co/e/vn0o40gncqgnxg6","https://mixdrop.co/e/7rejdvllidv0pz","https://mixdrop.co/e/pkw3o879s061x9","https://mixdrop.co/e/zpn70eq6c3pk3z","https://mixdrop.co/e/qljx7o8pixn8o0","https://mixdrop.co/e/o7l88108smxwjj","https://mixdrop.co/e/7rexxejesdd7vg0","https://mixdrop.ag/e/pk7nzneksnerv6","https://mixdrop.ag/e/3670eql1s1kdw4","https://mixdrop.ag/e/8lrjm9dqu66pdke"]},{"id":"group_kk_hades","name":"HADES","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://dropload.io/embed-z3lzzhbvcdir.html"]},{"id":"group_kk_goodstream","name":"GOODSTREAM","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://goodstream.uno/video/embed/15aB/680x420","https://goodstream.uno/video/embed/3f4cfb1463b2f5ea/680x420","https://goodstream.uno/video/embed/2d04bf272f6f2b64/680x420"]},{"id":"group_kk_sbrapid","name":"SBRAPID","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://sbrapid.com/e/c7t6axqkedu2"]},{"id":"group_kk_sbbrisk","name":"SBBRISK","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://sbbrisk.com/94f084h4t8c1"]},{"id":"group_kk_dooood","name":"DOOOOD","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://dooood.com/e/u41519f891ee"]},{"id":"group_kk_streamhide","name":"STREAMHIDE","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://streamhide.com/e/26xqs5t41kyb"]},{"id":"group_kk_streamsb","name":"STREAMSB","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://streamsb.net/embed-hm4syt32lwov.html"]},{"id":"group_kk_filelions","name":"FILELIONS","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://filelions.live/v/on6fiokttjzx"]},{"id":"group_kk_ds2play","name":"DS2PLAY","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://ds2play.com/e/lwob7pna8dob"]},{"id":"group_kk_luluvdo","name":"LULUVDO","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://luluvdo.com/e/b9zasf7i8fvy"]},{"id":"group_kk_vidmoly","name":"VIDMOLY","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://vidmoly.to/embed-ff7vjna7gx8r.html"]},{"id":"group_kk_strtape","name":"STRTAPE","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://strtape.site/e/A4lQl1oo8JiZre/v","https://strtape.site/e/LdMPJd4BPdURmmW/I","https://strtape.site/e/LdMPJd4BPdURmmW/Is"]},{"id":"group_kk_strtapeadblock","name":"STRTAPEADBLOCK","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://strtapeadblock.me/e/LdMPJd4BPdURmmW/I","https://strtapeadblock.me/e/LdMPJd4BPdURmmW/Is"]},{"id":"group_kk_hermes","name":"HERMES","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://veev.to/e/dAAea7TXrTy98VDh1CcPH3XgUgittKvCWPT72E","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3Xgig31lKTZhNWfNi","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3XgiqrIgfmE48eeIg","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3XgiaBqCtg6Nixrmc","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3Xgj5EU6gnvsygSKn","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3Xgy4Bds9pG2J8xkr","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3XgyHMt4ZUekKtuEJ","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3XgyT559ZHqrbEpJI","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3XhDSVHur5mUk82jf","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3XhDCEprFa4KMu9BQ","https://veev.to/e/dAAea7TXrTy98VDh1CcPH3XhDla1w3aO9ZvZIN","https://veev.to/e/22MddAsWngPYBWB3eAg8JJdShr86rCiG8ePGck4","https://veev.to/e/22MddAsWngPYBWB3eAg8JJdSi37WbJrN92GvHBs","https://veev.to/e/22MddAsWngPYBWB3eAg8JJdSi3KHGPvUsDpfhYI","https://veev.to/e/22MddAsWngPYBWB3eAg8JJdSiKVOy1UXgT3bM1G","https://veev.to/e/22MddAsWngPYBWB3eAg8JJdSiKf79yzll6a7xs2","https://veev.to/e/22MddAsWngPYBWB3eAg8JJsv9hw8bla85HM3Ww1","https://veev.to/e/22MddAsWngPYBWB3eAg8JJsv9i3xGrnwQsFtUd8","https://veev.to/e/22MddAsWngPYBWB3eAg8JJsv9iDAuOqFBiKtK7Z","https://veev.to/e/22MddAsWngPYBWB3eAg8JJsv9iOM6UiQrnAwl4H","https://veev.to/e/22MddAsWngPYBWB3eAg8JJswFxUrI2EIEruEx15","https://veev.to/e/22MddAsWngPYBWB3eAg8JJswFxeCYJhYAGIGlmt","https://veev.to/e/22MddAsWngPYBWB3eAg8JJswFxpNmPf2IgjXXDc","https://veev.to/e/22MddAsWngPYBWB3eAg8JJswG9njwxMuf7BWVV7","https://veev.to/e/22MddAsWngPYBWB3eAg8JJswG9yW8cQbKJ9GZh1","https://veev.to/e/22MddAsWngPYBWB3eAg8JJswGD6Fiyt45nZWwVf","https://veev.to/e/22MddAsWngPYBWB3eAg8JJswGDFtMWBuwdDiIM4"]},{"id":"group_kk_vidhideplus","name":"VIDHIDEPLUS","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://vidhideplus.com/file/7s5oxw18eu9e"]},{"id":"group_kk_vinovo","name":"VINOVO","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://vinovo.to/e/v2wnxkxyb581yo","https://vinovo.to/e/ogxq3yn6s50dg5k?01","https://vinovo.si/e/ogxq3yn6s50dg5k?01","https://vinovo.to/e/ogxq3yn6s50dg5k?02","https://vinovo.si/e/ogxq3yn6s50dg5k?02","https://vinovo.to/e/ogxq3yn6s50dg5k?hh179","https://vinovo.si/e/ogxq3yn6s50dg5k?hh179","https://vinovo.to/e/ogxq3yn6s50dg5k?hh191","https://vinovo.si/e/ogxq3yn6s50dg5k?hh191","https://vinovo.to/e/ogxq3yn6s50dg5k?hh197","https://vinovo.si/e/ogxq3yn6s50dg5k?hh197","https://vinovo.to/e/ogxq3yn6s50dg5k?hh202","https://vinovo.si/e/ogxq3yn6s50dg5k?hh202","https://vinovo.to/e/ogxq3yn6s50dg5k?hh231","https://vinovo.si/e/ogxq3yn6s50dg5k?hh231","https://vinovo.to/e/ogxq3yn6s50dg5k?hh264","https://vinovo.si/e/ogxq3yn6s50dg5k?hh264","https://vinovo.to/e/ogxq3yn6s50dg5k?hh266","https://vinovo.si/e/ogxq3yn6s50dg5k?hh266","https://vinovo.to/e/ogxq3yn6s50dg5k?hh318","https://vinovo.si/e/ogxq3yn6s50dg5k?hh318","https://vinovo.to/e/ogxq3yn6s50dg5k?hh319","https://vinovo.si/e/ogxq3yn6s50dg5k?hh319","https://vinovo.to/e/ogxq3yn6s50dg5k?hh321","https://vinovo.si/e/ogxq3yn6s50dg5k?hh321"]},{"id":"group_kk_savefiles","name":"SAVEFILES","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://savefiles.com/7pj1sh7x4jse","https://savefiles.com/gxwo2k1jj038?HEjLWV","https://savefiles.com/gxwo2k1jj038?as8Kfr","https://savefiles.com/gxwo2k1jj038?MBmWRt","https://savefiles.com/gxwo2k1jj038?qSdFAg","https://savefiles.com/gxwo2k1jj038?ebEQF8","https://savefiles.com/gxwo2k1jj038?ANR9FP","https://savefiles.com/gxwo2k1jj038?w8xMxD","https://savefiles.com/gxwo2k1jj038?GjPGpA","https://savefiles.com/gxwo2k1jj038?BLQwQa","https://savefiles.com/gxwo2k1jj038?vadn9W","https://savefiles.com/p8kvj7ggx5x6","https://savefiles.com/gxwo2k1jj038?YWFnyV","https://savefiles.com/gxwo2k1jj038?tRqszV","https://savefiles.com/gxwo2k1jj038?dnMKQX","https://savefiles.com/gxwo2k1jj038?nZsxaq","https://savefiles.com/gxwo2k1jj038?YrxzN3","https://savefiles.com/gxwo2k1jj038?uazMdn","https://savefiles.com/tydfhqvpvi47","https://savefiles.com/gxwo2k1jj038?xsJY6f","https://savefiles.com/1m5sqewa5yc1","https://savefiles.com/gxwo2k1jj038?vGHrmm"]},{"id":"group_kk_bigwarp","name":"BIGWARP","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://bigwarp.pro/k36pzb3r7u3p"]},{"id":"group_kk_is","name":"IS","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://is.gd/jp7cSo"]},{"id":"group_kk_doods","name":"DOODS","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://doods.pro/d/asnppts6zq0n/fme5","https://doods.pro/d/asnppts6zq0n/fme6","https://doods.pro/d/asnppts6zq0n/fme7","https://doods.pro/d/asnppts6zq0n/fme9","https://doods.pro/d/asnppts6zq0n/fme11","https://doods.pro/d/asnppts6zq0n/fme13","https://doods.pro/d/asnppts6zq0n/fme14","https://doods.pro/d/asnppts6zq0n/fme15"]},{"id":"group_kk_do7go","name":"DO7GO","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://do7go.com/d/wb448irar7nm/fme5","https://do7go.com/d/wb448irar7nm/fme6","https://do7go.com/d/wb448irar7nm/fme7","https://do7go.com/d/wb448irar7nm/fme9","https://do7go.com/d/wb448irar7nm/fme11","https://do7go.com/d/wb448irar7nm/fme13","https://do7go.com/d/wb448irar7nm/fme14","https://do7go.com/d/wb448irar7nm/fme15"]},{"id":"group_kk_poseidon","name":"POSEIDON","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://vidara.so/e/Oon96y3LJSFQ?nn1","https://vidara.to/e/Oon96y3LJSFQ?nn1","https://vidara.so/e/5nT7ntPWwCki?p06","https://vidara.to/e/5nT7ntPWwCki?p06","https://vidara.so/e/5nT7ntPWwCki?p07","https://vidara.to/e/5nT7ntPWwCki?p07","https://vidara.so/e/5nT7ntPWwCki?p08","https://vidara.to/e/5nT7ntPWwCki?p08","https://vidara.so/e/5nT7ntPWwCki?p09","https://vidara.to/e/5nT7ntPWwCki?p09","https://vidara.so/e/5nT7ntPWwCki?p10","https://vidara.to/e/5nT7ntPWwCki?p10","https://vidara.so/e/5nT7ntPWwCki?p11","https://vidara.to/e/5nT7ntPWwCki?p11","https://vidara.so/e/5nT7ntPWwCki?p12","https://vidara.to/e/5nT7ntPWwCki?p12","https://vidara.so/e/5nT7ntPWwCki?p13","https://vidara.to/e/5nT7ntPWwCki?p13","https://vidara.to/e/5nT7ntPWwCki?p14","https://vidara.so/e/5nT7ntPWwCki?p16","https://vidara.to/e/5nT7ntPWwCki?p16","https://vidara.so/e/5nT7ntPWwCki?p17","https://vidara.to/e/5nT7ntPWwCki?p17","https://vidara.so/e/5nT7ntPWwCki?p18","https://vidara.to/e/5nT7ntPWwCki?p18","https://vidara.so/e/5nT7ntPWwCki?p19","https://vidara.to/e/5nT7ntPWwCki?p19","https://vidara.so/e/5nT7ntPWwCki?p20","https://vidara.to/e/5nT7ntPWwCki?p20","https://vidara.so/e/5nT7ntPWwCki?p22","https://vidara.to/e/5nT7ntPWwCki?p22","https://vidara.so/e/Oon96y3LJSFQ?nn11","https://vidara.to/e/Oon96y3LJSFQ?nn11"]},{"id":"group_kk_vidaraa","name":"VIDARAA","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://vidaraa.cc/e/Oon96y3LJSFQ?nn1","https://vidaraa.cc/e/5nT7ntPWwCki?p06","https://vidaraa.cc/e/5nT7ntPWwCki?p07","https://vidaraa.cc/e/5nT7ntPWwCki?p08","https://vidaraa.cc/e/5nT7ntPWwCki?p09","https://vidaraa.cc/e/5nT7ntPWwCki?p10","https://vidaraa.cc/e/5nT7ntPWwCki?p11","https://vidaraa.cc/e/5nT7ntPWwCki?p12","https://vidaraa.cc/e/5nT7ntPWwCki?p13","https://vidaraa.cc/e/5nT7ntPWwCki?p14","https://vidaraa.cc/e/5nT7ntPWwCki?p16","https://vidaraa.cc/e/5nT7ntPWwCki?p17","https://vidaraa.cc/e/5nT7ntPWwCki?p18","https://vidaraa.cc/e/5nT7ntPWwCki?p19","https://vidaraa.cc/e/5nT7ntPWwCki?p20","https://vidaraa.cc/e/5nT7ntPWwCki?p22","https://vidaraa.cc/e/Oon96y3LJSFQ?nn11"]},{"id":"group_kk_fhjabs","name":"FHJABS","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://fhjabs.com/e/5nT7ntPWwCki?p06","https://fhjabs.com/e/5nT7ntPWwCki?p07","https://fhjabs.com/e/5nT7ntPWwCki?p08","https://fhjabs.com/e/5nT7ntPWwCki?p09","https://fhjabs.com/e/5nT7ntPWwCki?p10","https://fhjabs.com/e/5nT7ntPWwCki?p11","https://fhjabs.com/e/5nT7ntPWwCki?p12","https://fhjabs.com/e/5nT7ntPWwCki?p13","https://fhjabs.com/e/5nT7ntPWwCki?p14","https://fhjabs.com/e/Oon96y3LJSFQ?nn1","https://fhjabs.com/e/Oon96y3LJSFQ?nn11"]},{"id":"group_kk_czzbgnw","name":"CZZBGNW","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://czzbgnw.com/e/5nT7ntPWwCki?p06","https://czzbgnw.com/e/5nT7ntPWwCki?p07","https://czzbgnw.com/e/5nT7ntPWwCki?p08","https://czzbgnw.com/e/5nT7ntPWwCki?p09","https://czzbgnw.com/e/5nT7ntPWwCki?p10","https://czzbgnw.com/e/5nT7ntPWwCki?p11","https://czzbgnw.com/e/5nT7ntPWwCki?p12","https://czzbgnw.com/e/5nT7ntPWwCki?p13","https://czzbgnw.com/e/5nT7ntPWwCki?p14","https://czzbgnw.com/e/Oon96y3LJSFQ?nn1","https://czzbgnw.com/e/Oon96y3LJSFQ?nn11"]},{"id":"group_kk_firestream","name":"FIRESTREAM","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://firestream.to/e/f_Xcc3B6?p06"]},{"id":"group_kk_frstream","name":"FRSTREAM","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://frstream.life/e/f_Xcc3B6?p07","https://frstream.life/e/f_Xcc3B6?p08","https://frstream.life/e/f_Xcc3B6?p09","https://frstream.life/e/f_Xcc3B6?p10","https://frstream.life/e/f_Xcc3B6?p11","https://frstream.life/e/f_Xcc3B6?p12","https://frstream.life/e/f_Xcc3B6?p13","https://frstream.life/e/f_Xcc3B6?p16","https://frstream.life/e/f_Xcc3B6?p17","https://frstream.life/e/f_Xcc3B6?p18","https://frstream.life/e/f_Xcc3B6?p19","https://frstream.life/e/f_Xcc3B6?p20","https://frstream.life/e/f_Xcc3B6?p22"]},{"id":"group_kk_gvfiosuab","name":"GVFIOSUAB","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://gvfiosuab.co/e/5nT7ntPWwCki?p16","https://gvfiosuab.co/e/5nT7ntPWwCki?p17","https://gvfiosuab.co/e/5nT7ntPWwCki?p18","https://gvfiosuab.co/e/Oon96y3LJSFQ?nn1","https://gvfiosuab.com/e/5nT7ntPWwCki?p19","https://gvfiosuab.co/e/5nT7ntPWwCki?p19","https://gvfiosuab.co/e/Oon96y3LJSFQ?nn11","https://gvfiosuab.com/e/Oon96y3LJSFQ?nn11"]},{"id":"group_kk_sufgbva","name":"SUFGBVA","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://sufgbva.co/e/5nT7ntPWwCki?p16","https://sufgbva.co/e/5nT7ntPWwCki?p17","https://sufgbva.co/e/5nT7ntPWwCki?p18","https://sufgbva.co/e/Oon96y3LJSFQ?nn1","https://sufgbva.Co/e/Oon96y3LJSFQ?nn11"]},{"id":"group_kk_pofqwn","name":"POFQWN","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://pofqwn.com/e/5nT7ntPWwCki?p20","https://pofqwn.com/e/5nT7ntPWwCki?p22","https://pofqwn.com/e/Oon96y3LJSFQ?nn11"]},{"id":"group_kk_oafsuwb","name":"OAFSUWB","is_group":true,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://oafsuwb.com/e/5nT7ntPWwCki?p20","https://oafsuwb.com/e/5nT7ntPWwCki?p22","https://oafsuwb.com/e/Oon96y3LJSFQ?nn11"]},{"id":"dyn_fpto_365a7b","name":"VIDARA (LIVE)","is_group":false,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://odysseusa.cc/e/YgztaLbNXPhPr"]},{"id":"dyn_fpto_790c00","name":"VOE (LIVE)","is_group":false,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://voe.sx/e/yhwifm7duchl"]},{"id":"dyn_fpto_607410","name":"FIRESTREAM (LIVE)","is_group":false,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://firestream.to/e/777zhD-W"]},{"id":"dyn_fpto_5f3f1d","name":"VIXEO (LIVE)","is_group":false,"is_huhu_direct":false,"is_backup":true,"mirrors":["https://vidsonic.net/e/8zwnbxa44ivc"]},{"id":"12282","name":"VOE","is_group":false,"is_huhu_direct":false,"is_backup":false,"mirrors":["https://voe.sx/e/htmd5f6nzceh"]},{"id":"12283","name":"VIDHIDEPLUS","is_group":false,"is_huhu_direct":false,"is_backup":false,"mirrors":["https://vidhideplus.com/file/7s5oxw18eu9e"]}];
+        let activeServerId = "meinecloud_backup";
+        let activeMirrorIdx = 0;
+
+        let lastSolved = localStorage.getItem('cf_captcha_solved_time');
+        let captchaSolvedThisSession = !!(lastSolved && (Date.now() - lastSolved < 86400000));
+        let turnstileRendered = false;
+        let activeHlsInstance = null;
+        let resolvedCache = {};
+
+        function getActiveServerObj() {
+            let found = SERVERS.find(s => s.id === activeServerId);
+            if (!found && SERVERS.length > 0) {
+                found = SERVERS[0];
+                activeServerId = found.id;
+                activeMirrorIdx = 0;
+            }
+            return found || null;
+        }
+
+        function renderServerButtons() {
+            const grid = document.getElementById('serverButtonsGrid');
+            if (!grid) return;
+            grid.innerHTML = '';
+
+            const currentSrv = getActiveServerObj();
+            const labelEl = document.getElementById('activeServerLabel');
+            if (currentSrv && labelEl) {
+                const total = currentSrv.mirrors.length;
+                const mLabel = total > 1 ? ` (${(activeMirrorIdx % total) + 1}/${total})` : '';
+                labelEl.textContent = currentSrv.name + mLabel;
+            }
+
+            // Vidsync / Byse Audio-Hilfe ein-/ausblenden
+            const audioHelp = document.getElementById('vidsyncAudioHelp');
+            if (audioHelp && currentSrv) {
+                const activeUrl = currentSrv.mirrors[activeMirrorIdx % currentSrv.mirrors.length] || '';
+                if (activeUrl.includes('vidsync.xyz') || activeUrl.includes('byse') || currentSrv.id.includes('filmo')) {
+                    audioHelp.classList.remove('hidden');
+                } else {
+                    audioHelp.classList.add('hidden');
+                }
+            }
+
+            SERVERS.forEach(srv => {
+                const isActive = (srv.id === activeServerId);
+                const total = srv.mirrors.length;
+                const currentDisplayIdx = isActive ? ((activeMirrorIdx % total) + 1) : 1;
+                const displayName = (srv.is_group || total > 1) ? `${srv.name} ${currentDisplayIdx}/${total}` : srv.name;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+
+                const baseClasses = "flex items-center gap-2 relative px-4 sm:px-5 py-2.5 rounded-xl text-[10px] font-bold uppercase tracking-[0.14em] transition-all cursor-pointer ";
+                if (isActive) {
+                    btn.className = baseClasses + (srv.is_backup
+                        ? "bg-amber-600 text-white border border-amber-400 shadow-[0_0_20px_rgba(217,119,6,0.35)] scale-[1.02]"
+                        : "bg-indigo-600 text-white border border-indigo-400 shadow-[0_0_20px_rgba(79,70,229,0.35)] scale-[1.02]");
+                } else {
+                    btn.className = baseClasses + "bg-white/5 text-white/50 hover:bg-white/10 hover:text-white border border-white/10";
+                }
+
+                const iconColor = isActive ? 'text-white' : (srv.is_backup ? 'text-amber-400' : 'text-indigo-400');
+                btn.innerHTML = `
+                    <svg class="w-3.5 h-3.5 ${iconColor} shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/>
+                    </svg>
+                    <span>${displayName}</span>
+                `;
+
+                btn.onclick = () => {
+                    if (srv.id === activeServerId) {
+                        activeMirrorIdx = (activeMirrorIdx + 1) % total;
+                    } else {
+                        activeServerId = srv.id;
+                        activeMirrorIdx = 0;
+                    }
+                    const newUrl = `?id=${MOVIE_ID}&link=${encodeURIComponent(activeServerId)}&mirror=${activeMirrorIdx}`;
+                    window.history.replaceState({ server: activeServerId, mirror: activeMirrorIdx }, '', newUrl);
+                    renderServerButtons();
+                    loadIframe();
+                };
+
+                grid.appendChild(btn);
+            });
+        }
+
+        function saveToWatchHistory() {
+            try {
+                let history = JSON.parse(localStorage.getItem('kinoking_history') || '[]');
+                history = history.filter(item => item.uniqueId !== MOVIE_META.uniqueId);
+                history.unshift(MOVIE_META);
+                if (history.length > 25) history.pop();
+                localStorage.setItem('kinoking_history', JSON.stringify(history));
+            } catch (e) {}
+        }
+
+        function initCaptcha() {
+            const facade = document.getElementById('playerFacade');
+            const captchaContainer = document.getElementById('captchaContainer');
+
+            if (captchaSolvedThisSession) {
+                loadIframe();
+                return;
+            }
+
+            if (facade) facade.style.display = 'none';
+            captchaContainer.classList.remove('hidden');
+
+            if (!turnstileRendered && typeof turnstile !== 'undefined') {
+                turnstileRendered = true;
+                turnstile.render('#turnstile-widget', {
+                    sitekey: '0x4AAAAAADQCi8v92a6gv4Ag',
+                    theme: 'dark',
+                    callback: function() {
+                        captchaSolvedThisSession = true;
+                        localStorage.setItem('cf_captcha_solved_time', Date.now());
+                        setTimeout(() => { loadIframe(); }, 300);
+                    }
+                });
+            }
+        }
+
+        function formatTime(sec) {
+            const m = Math.floor(sec / 60);
+            const s = Math.floor(sec % 60);
+            return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+        }
+
+        function startHlsPlayback(rawStreamUrl, target, fallbackEmbedUrl = '') {
+            if (activeHlsInstance) {
+                activeHlsInstance.destroy();
+                activeHlsInstance = null;
+            }
+
+            const proxyStreamUrl = `?hls_proxy=1&url=${encodeURIComponent(rawStreamUrl)}`;
+            const needsProxy = (window.location.protocol === 'https:' && rawStreamUrl.startsWith('http://'));
+            const initialPlayUrl = needsProxy ? proxyStreamUrl : rawStreamUrl;
+
+            target.innerHTML = `<video id="videoPlayer" class="w-full h-full bg-black border-none outline-none" controls autoplay playsinline></video>`;
+            const videoEl = document.getElementById('videoPlayer');
+            const pipBtn = document.getElementById('pipBtn');
+            if (pipBtn && document.pictureInPictureEnabled) {
+                pipBtn.classList.remove('hidden');
+                pipBtn.classList.add('flex');
+            }
+
+            const progressKey = 'kinoking_progress_movie_' + MOVIE_ID;
+            const savedTime = parseFloat(localStorage.getItem(progressKey) || '0');
+
+            videoEl.addEventListener('loadedmetadata', () => {
+                if (savedTime > 15 && savedTime < (videoEl.duration - 30)) {
+                    videoEl.currentTime = savedTime;
+                    const toast = document.getElementById('resumeToast');
+                    const lbl = document.getElementById('resumeTimeLabel');
+                    if (toast && lbl) {
+                        lbl.textContent = formatTime(savedTime);
+                        toast.classList.remove('hidden');
+                        setTimeout(() => toast.classList.add('hidden'), 4000);
+                    }
+                }
+            }, { once: true });
+
+            videoEl.addEventListener('timeupdate', () => {
+                if (videoEl.currentTime > 10) {
+                    localStorage.setItem(progressKey, Math.floor(videoEl.currentTime));
+                }
+            });
+
+            if (typeof Hls !== 'undefined' && Hls.isSupported()) {
+                let usingFallbackProxy = needsProxy;
+                const hls = new Hls({
+                    enableWorker: true,
+                    lowLatencyMode: false,
+                    backBufferLength: 60,
+                    maxBufferLength: 35,
+                    maxMaxBufferLength: 70,
+                    manifestLoadingTimeOut: 10000,
+                    manifestLoadingMaxRetry: 2,
+                    levelLoadingTimeOut: 10000,
+                    fragLoadingTimeOut: 15000,
+                    fragLoadingMaxRetry: 4
+                });
+                activeHlsInstance = hls;
+
+                hls.loadSource(initialPlayUrl);
+                hls.attachMedia(videoEl);
+                hls.on(Hls.Events.MANIFEST_PARSED, function() {
+                    videoEl.play().catch(() => {});
+                });
+                hls.on(Hls.Events.ERROR, function(event, data) {
+                    if (data.fatal) {
+                        if (data.type === Hls.ErrorTypes.NETWORK_ERROR && !usingFallbackProxy) {
+                            usingFallbackProxy = true;
+                            hls.loadSource(proxyStreamUrl);
+                            hls.startLoad();
+                        } else if (data.type === Hls.ErrorTypes.MEDIA_ERROR) {
+                            hls.recoverMediaError();
+                        } else {
+                            hls.destroy();
+                            if (fallbackEmbedUrl) {
+                                renderEmbedIframe(fallbackEmbedUrl, target);
+                            }
+                        }
+                    }
+                });
+            } else if (videoEl.canPlayType('application/vnd.apple.mpegurl')) {
+                videoEl.src = initialPlayUrl;
+                videoEl.play().catch(() => {});
+            } else if (fallbackEmbedUrl) {
+                renderEmbedIframe(fallbackEmbedUrl, target);
+            }
+        }
+
+        function renderEmbedIframe(url, target) {
+            if (activeHlsInstance) {
+                activeHlsInstance.destroy();
+                activeHlsInstance = null;
+            }
+            const pipBtn = document.getElementById('pipBtn');
+            if (pipBtn) {
+                pipBtn.classList.add('hidden');
+                pipBtn.classList.remove('flex');
+            }
+            // referrerpolicy="no-referrer" verhindert Domain-Blockaden ("embedding from kinoking.cc is not allowed")
+            target.innerHTML = `<iframe id="videoPlayer" src="${url}" referrerpolicy="no-referrer" class="w-full h-full border-none" allowfullscreen webkitallowfullscreen mozallowfullscreen allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>`;
+        }
+
+        function loadIframe() {
+            const captchaContainer = document.getElementById('captchaContainer');
+            const target = document.getElementById('iframeTarget');
+            const facade = document.getElementById('playerFacade');
+            const linksContainer = document.getElementById('serverLinksContainer');
+
+            if (facade) facade.style.display = 'none';
+            if (captchaContainer) captchaContainer.classList.add('hidden');
+            target.classList.remove('hidden');
+
+            if (linksContainer) {
+                linksContainer.classList.remove('blur-md', 'opacity-40', 'pointer-events-none', 'select-none');
+            }
+
+            saveToWatchHistory();
+            renderServerButtons();
+
+            const srv = getActiveServerObj();
+            if (!srv || !srv.mirrors || srv.mirrors.length === 0) {
+                target.innerHTML = `<div class="flex flex-col items-center justify-center h-full text-white/50 font-mono bg-black space-y-3">
+                    <div class="text-xs uppercase tracking-widest font-bold text-red-400">Stream Offline</div>
+                </div>`;
+                return;
+            }
+
+            const total = srv.mirrors.length;
+            const currentMirrorUrl = srv.mirrors[activeMirrorIdx % total];
+
+            if (srv.is_huhu_direct) {
+                if (currentMirrorUrl.toLowerCase().includes('.m3u8')) {
+                    startHlsPlayback(currentMirrorUrl, target);
+                    return;
+                }
+
+                if (resolvedCache[currentMirrorUrl]) {
+                    startHlsPlayback(resolvedCache[currentMirrorUrl], target, currentMirrorUrl);
+                    return;
+                }
+
+                const rotatedMirrors = [];
+                for (let i = 0; i < total; i++) {
+                    rotatedMirrors.push(srv.mirrors[(activeMirrorIdx + i) % total]);
+                }
+
+                target.innerHTML = `<div class="flex flex-col items-center justify-center h-full text-white/80 font-mono bg-black space-y-4">
+                    <div class="w-11 h-11 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin"></div>
+                    <div class="text-[11px] uppercase tracking-[0.25em] font-bold text-indigo-400">Löse Direct HLS Stream auf...</div>
+                </div>`;
+
+                const formData = new FormData();
+                formData.append('urls', JSON.stringify(rotatedMirrors));
+
+                fetch('?ajax_resolve_huhu=1', { method: 'POST', body: formData })
+                    .then(r => r.json())
+                    .then(res => {
+                        if (res && res.url) {
+                            resolvedCache[currentMirrorUrl] = res.url;
+                            startHlsPlayback(res.url, target, currentMirrorUrl);
+                        } else {
+                            renderEmbedIframe(currentMirrorUrl, target);
+                        }
+                    })
+                    .catch(() => {
+                        renderEmbedIframe(currentMirrorUrl, target);
+                    });
+            } else {
+                renderEmbedIframe(currentMirrorUrl, target);
+            }
+        }
+
+        function toggleFullscreen() {
+            const container = document.getElementById('playerContainer');
+            if (!document.fullscreenElement) container.requestFullscreen().catch(() => {});
+            else document.exitFullscreen();
+        }
+
+        function toggleTheaterMode() {
+            document.body.classList.toggle('theater-mode');
+        }
+
+        function toggleAmbientLight() {
+            document.body.classList.toggle('ambient-off');
+        }
+
+        function togglePiP() {
+            const video = document.getElementById('videoPlayer');
+            if (video && video.tagName === 'VIDEO') {
+                if (document.pictureInPictureElement) document.exitPictureInPicture().catch(() => {});
+                else video.requestPictureInPicture().catch(() => {});
+            }
+        }
+
+        function reloadPlayer() {
+            const player = document.getElementById('videoPlayer');
+            if (player && player.tagName === 'IFRAME') {
+                const src = player.src;
+                player.src = '';
+                setTimeout(() => player.src = src, 50);
+            } else {
+                loadIframe();
+            }
+        }
+
+        function toggleModal(id) {
+            const modal = document.getElementById(id);
+            if (modal.classList.contains('active')) {
+                modal.classList.remove('active');
+                document.body.style.overflow = '';
+            } else {
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderServerButtons();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
+            const key = e.key.toLowerCase();
+            if (key === 'f') toggleFullscreen();
+            if (key === 't') toggleTheaterMode();
+            if (key === 'l') toggleAmbientLight();
+            if (key === 'p') togglePiP();
+            if ((e.ctrlKey || e.metaKey) && key === 'r') {
+                e.preventDefault();
+                reloadPlayer();
+            }
+        });
+
+        document.addEventListener('click', (e) => {
+            let target = e.target;
+            while (target && target !== document.documentElement) {
+                if (target.tagName === 'A') {
+                    const href = target.href;
+                    if (href.startsWith('javascript:')) return;
+                    const allowedDomains = ['veev.to', 'vidbinge.to', 'playersb.com', 'dropload.io', 'voe.sx', 'filemoon', 'supervideo.cc', 'byse', 'bysezejataos.com'];
+                    const isAllowed = allowedDomains.some(d => href.includes(d)) || href.startsWith(window.location.origin) || href.startsWith('/') || href === '#';
+                    if (!isAllowed && target.target === '_blank') {
+                        e.preventDefault();
+                    }
+                    break;
+                }
+                target = target.parentElement;
+            }
+        }, true);
+
+                (function() {
+            function detectAdblock() {
+                let isBlocked = false;
+                const bait = document.createElement('div');
+                bait.className = 'adsbox ad-banner ad-unit ads advertisement pub_300x250';
+                bait.style.cssText = 'width:1px;height:1px;position:absolute;left:-10000px;top:-10000px;';
+                document.body.appendChild(bait);
+                if (window.getComputedStyle(bait).display === 'none' || bait.offsetHeight === 0) isBlocked = true;
+                document.body.removeChild(bait);
+
+                const staticBait = document.getElementById('LavXngdFojBe');
+                if (staticBait) {
+                    const style = window.getComputedStyle(staticBait);
+                    if (style.display === 'none' || style.visibility === 'hidden' || staticBait.offsetHeight === 0) isBlocked = true;
+                }
+
+                const overlay = document.getElementById('adblockOverlay');
+                if (isBlocked) {
+                    if (overlay && !overlay.classList.contains('active')) {
+                        overlay.classList.add('active');
+                        document.body.style.overflow = 'hidden';
+                    }
+                } else {
+                    if (overlay && overlay.classList.contains('active')) {
+                        overlay.classList.remove('active');
+                        document.body.style.overflow = 'auto';
+                    }
+                }
+            }
+            setTimeout(detectAdblock, 1000);
+            setInterval(detectAdblock, 2500);
+        })();
+            </script>
+
+
+</body>
+</html>

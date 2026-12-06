@@ -1,0 +1,201 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`KinoKing handle dead city s01e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/series.php?id=210",
+      "title": "The Walking Dead: Dead City 1x1",
+    },
+    "url": "https://voe.sx/e/7xi4fgabfuml",
+  },
+]
+`;
+
+exports[`KinoKing handle ghosts (2019) s01e01 next to a same-named series 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/series.php?id=4659",
+      "title": "Ghosts 1x1",
+    },
+    "url": "https://voe.sx/e/wwstoqbehno0",
+  },
+]
+`;
+
+exports[`KinoKing handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://vidsonic.net/e/8zwnbxa44ivc",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://dood.to/e/lyng9y8m1x4j",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://dood.to/e/gsoim06ntct5",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://supervideo.cc/e/j6cy8xunhtk6",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://voe.sx/e/lb7kmulv4yzs",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://dood.yt/w/CGBKR6qVzL",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://dood.yt/w/QrV94uBqro",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://dood.yt/w/oGyIuYePlL",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://dood.yt/w/3OUCNrAXxr",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://vidoza.net/m54ggdriq6sw.html",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://odysseusa.cc/e/YgztaLbNXPhPr",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://voe.sx/e/yhwifm7duchl",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://firestream.to/e/777zhD-W",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://voe.sx/e/htmd5f6nzceh",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/movie.php?id=12324",
+      "title": "Inception (2010)",
+    },
+    "url": "https://vidhideplus.com/file/7s5oxw18eu9e",
+  },
+]
+`;
+
+exports[`KinoKing handle stranger things s01e02 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://kinoking.cc/series.php?id=29681",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://voe.sx/e/ooztumbf1hbh",
+  },
+]
+`;

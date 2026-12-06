@@ -1,0 +1,78 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Movie2k handle dead city s01e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://movie2k.cx/stream/the-walking-dead:-dead-city-2023-dHQxODU0NjczMC0wYTVmNT?type=series&season=1&episode=1",
+      "title": "The Walking Dead: Dead City 1x1",
+    },
+    "url": "https://voe.sx/dhfiizsd5ucp",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://movie2k.cx/stream/the-walking-dead:-dead-city-2023-dHQxODU0NjczMC0wYTVmNT?type=series&season=1&episode=1",
+      "title": "The Walking Dead: Dead City 1x1",
+    },
+    "url": "https://voe.sx/e/bx85cdf9d8yb",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://movie2k.cx/stream/the-walking-dead:-dead-city-2023-dHQxODU0NjczMC0wYTVmNT?type=series&season=1&episode=1",
+      "title": "The Walking Dead: Dead City 1x1",
+    },
+    "url": "https://vinovo.to/e/dd1v6jdxf9en4e",
+  },
+]
+`;
+
+exports[`Movie2k handle ghosts (2019) s01e01 next to a same-named series 1`] = `[]`;
+
+exports[`Movie2k handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://movie2k.cx/stream/inception--cmevgf8gq002ckv26xy6pivi3",
+      "title": "Inception (2010)",
+    },
+    "url": "https://voe.sx/e/uk9f0o1kpn7o",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://movie2k.cx/stream/inception--cmevgf8gq002ckv26xy6pivi3",
+      "title": "Inception (2010)",
+    },
+    "url": "https://vinovo.to/e/489o2kryiqwjj0",
+  },
+]
+`;
+
+exports[`Movie2k handle stranger things s01e02 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "de",
+      ],
+      "referer": "https://movie2k.cx/stream/stranger-things-2016-dHQ0NTc0MzM0LTBhNWY1ND?type=series&season=1&episode=2",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://doodstream.com/e/p0s3j37frl3p",
+  },
+]
+`;
