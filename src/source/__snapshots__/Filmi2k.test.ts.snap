@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Filmi2k handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "bg",
+      ],
+      "referer": "https://www.filmi2k.com/inception-genezis-2010/",
+      "title": "Inception (2010)",
+    },
+    "url": "https://myvidplay.com/e/x6cos4xz7p02",
+  },
+]
+`;
+
+exports[`Filmi2k handle stranger things s01e02 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://www.filmi2k.com/stranger-things-s01e02-stranni-neshta-s01e02/",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://streamtape.com/e/oAkXRJ7vjltd9d/",
+  },
+]
+`;

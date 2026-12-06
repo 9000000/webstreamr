@@ -1,0 +1,1267 @@
+<!DOCTYPE html><html lang="bg"><head><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark light"> <meta property="og:locale" content="bg_BG">
+<link rel="dns-prefetch" href="https://filmifen.com"><link rel="preconnect" href="https://filmifen.com" crossorigin> <title>Търсене в сайта » Филми онлайн - FilmiFen</title>
+<meta charset="utf-8">
+<meta name="description" content="Систематизиран каталог за онлайн филми с 14-годишна история. FilmiFen предлага филми онлайн и сериали онлайн, които се обновяват ежедневно от специализиран екип. Гледай онлайн без регистрация.">
+<meta name="keywords" content="филми, гледай, онлайн, сериали, филми онлайн">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://filmifen.com/" fetchpriority="high">
+<meta property="twitter:card" content="summary">
+<meta property="twitter:title" content="Търсене в сайта » Филми онлайн - FilmiFen">
+<meta property="twitter:description" content="Систематизиран каталог за онлайн филми с 14-годишна история. FilmiFen предлага филми онлайн и сериали онлайн, които се обновяват ежедневно от специализиран екип. Гледай онлайн без регистрация.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Филми онлайн - FilmiFen">
+<meta property="og:title" content="Търсене в сайта » Филми онлайн - FilmiFen">
+<meta property="og:description" content="Систематизиран каталог за онлайн филми с 14-годишна история. FilmiFen предлага филми онлайн и сериали онлайн, които се обновяват ежедневно от специализиран екип. Гледай онлайн без регистрация.">
+<link rel="shortcut icon" href="/templates/filmi/images/favicon/favicon.ico"> <link rel="icon" type="image/png" sizes="32x32" href="/templates/filmi/images/favicon/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/templates/filmi/images/favicon/apple-touch-icon.png"> <meta name="theme-color" content="#1f1f1f">
+
+<link rel="preload" href="/templates/filmi/css/styles.css?v=2.7.11" as="style">
+<link href="/templates/filmi/css/styles.css?v=2.7.11" type="text/css" rel="stylesheet">
+	
+<link rel="preload" href="/templates/filmi/css/engine.css?v=2.7.11" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/templates/filmi/css/engine.css?v=2.7.11"></noscript>
+
+<link rel="preload" href="/templates/filmi/css/light.css?v=2.7.11" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/templates/filmi/css/light.css?v=2.7.11"></noscript>
+</head><body>
+
+
+<script>document.addEventListener("DOMContentLoaded",function(){var e=document.querySelectorAll(".poster__img img[data-src]"),t=new IntersectionObserver(function(e,o){e.forEach(function(e){if(!e.isIntersecting)return;var r=e.target;r.dataset.srcset&&(r.srcset=r.dataset.srcset),r.src=r.dataset.src,r.loading="lazy",o.unobserve(r)})},{rootMargin:"200px"});e.forEach(function(e){t.observe(e)})});</script>
+	
+<script>function switchLight(){const e=localStorage.getItem("theme"),t=document.body;"light"===e?t.classList.add("l-theme"):t.classList.remove("l-theme")}switchLight();</script>
+<div class="wrapper"><div class="wrapper-container wrapper-main">
+    <header class="header vw100" id="header">
+      <div class="header__inner d-flex ai-center">
+		<button class="header__btn-menu js-show-menu" aria-label="Отвори менюто"><span class="icon-bars" aria-hidden="true">
+			<svg viewBox="0 0 24 24" width="22" height="22"><line x1="3" y1="7" x2="21" y2="7" stroke="#cea649" stroke-width="2" stroke-linecap="round"/><line x1="3" y1="12" x2="21" y2="12" stroke="#cea649" stroke-width="2" stroke-linecap="round"/>
+				<line x1="3" y1="17" x2="21" y2="17" stroke="#cea649" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+		   <a href="/" class="logo header__logo"><img src="/templates/filmi/images/logo.webp?v=2.7.3" width="160" height="37" alt="Filmifen.com" decoding="async" fetchpriority="low" loading="eager"></a>
+		  
+
+<div class="main-search-block"><div class="search-container"> 
+<input type="text" id="movie-search-top" name="search" class="main-xc-search" placeholder="Търси в сайта..." autocomplete="off"
+aria-label="Търсене"><button type="button" class="story-search-btn" style="display:none;">Търси</button>
+<select id="search-category" name="search-category" style="display:none;"> <option value="">Избери</option> <option value="film">Филм</option>
+<option value="serial">Сериал</option> <option value="actor">Актьор</option> <option value="director">Режисьор</option>
+<option value="story">Сюжет</option></select><input type="hidden" id="search-xf" name="xf" value=""><div class="custom-select" id="category-select">
+<div class="custom-select__trigger"><span class="selected-icon"></span><span class="selected-text">Избери</span> 
+<span class="arrow"><svg viewBox="0 0 24 24" width="18" height="18"><polyline points="6 9 12 15 18 9" stroke="#cea649" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div> <div class="custom-options"> <div class="custom-option" data-value="" data-label="Избери"><span class="type-icon"></span><span>Избери</span></div> <div class="custom-option" data-value="film" data-label="Филм"> <span class="type-icon"><svg viewBox="0 0 40 30" width="26" height="26"><rect width="40" height="30" fill="#8f7337" rx="3"/><text x="20" y="16" font-size="22" font-weight="900" fill="#1f1f1f" text-anchor="middle" dominant-baseline="middle">Ф</text></svg></span> <span>Филм</span></div> <div class="custom-option" data-value="serial" data-label="Сериал"> <span class="type-icon"><svg viewBox="0 0 40 30" width="26" height="26"><rect width="40" height="30" fill="#416d97" rx="3"/><text x="20" y="16" font-size="22" font-weight="900" fill="#1f1f1f" text-anchor="middle" dominant-baseline="middle">С</text></svg></span><span>Сериал</span></div> <div class="custom-option" data-value="actor" data-label="Актьор"><span class="type-icon"><svg viewBox="0 0 40 30" width="26" height="26"><rect width="40" height="30" fill="#3b673d" rx="3"/> <text x="20" y="16" font-size="22" font-weight="900" fill="#1f1f1f" text-anchor="middle" dominant-baseline="middle">А</text></svg></span> <span>Актьор</span></div> <div class="custom-option" data-value="director" data-label="Режисьор"><span class="type-icon"><svg viewBox="0 0 40 30" width="26" height="26"><rect width="40" height="30" fill="#85529f" rx="3"/><text x="20" y="16" font-size="22" font-weight="900" fill="#1f1f1f" text-anchor="middle" dominant-baseline="middle">Р</text></svg></span> <span>Режисьор</span></div>
+<div class="custom-option" data-value="story" data-label="Сюжет"> <span class="type-icon"><svg viewBox="0 0 40 30" width="26" height="26"> <rect width="40" height="30" fill="#bbb" rx="3"/><text x="20" y="16" font-size="20" font-weight="900" fill="#1f1f1f" text-anchor="middle" dominant-baseline="middle">C</text></svg></span><span>Търси в сюжета</span></div></div></div></div><div class="main-search-data"></div></div>  
+ 
+		  
+<div class="icon-container-group">	
+<div class="icon-container theme-toggle" role="button" tabindex="0" title="Смени цвета на графиката">
+    <span class="sr-only">Превключване между тъмна и светла тема</span> <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" stroke="#cea649" stroke-width="1.7" fill="none"/>
+        <line x1="12" y1="1" x2="12" y2="4" stroke="#cea649" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="12" y1="20" x2="12" y2="23" stroke="#cea649" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="1" y1="12" x2="4" y2="12" stroke="#cea649" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="20" y1="12" x2="23" y2="12" stroke="#cea649" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="4.22" y1="4.22" x2="6.34" y2="6.34" stroke="#cea649" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="17.66" y1="17.66" x2="19.78" y2="19.78" stroke="#cea649" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="4.22" y1="19.78" x2="6.34" y2="17.66" stroke="#cea649" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="17.66" y1="6.34" x2="19.78" y2="4.22" stroke="#cea649" stroke-width="1.7" stroke-linecap="round"/>
+    </svg></div>
+<a class="favorites" href="/favorites/" title="Любими"><div class="icon-container favorites-item"><span class="sr-only">Любими</span>
+    <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"> <path d="M20.8 4.6c-1.9-2-5-2-6.9 0l-.9 1-1-1c-1.9-2-5-2-6.9 0-2 2.1-2 5.5 0 7.6l7.9 8 7.9-8c2-2.1 2-5.5 0-7.6z" stroke="#cea649" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    <span class="favorites-count">0</span></div></a>
+		<div class="header__login d-flex ai-center">
+<button class="header__login-btn header__login-btn--not-logged js-show-login" aria-label="Вход в сайта">Вход в сайта</button>
+
+
+<div class="login login--not-logged d-none" role="dialog" aria-labelledby="login-form">
+	<div class="login__header d-flex jc-space-between ai-center">
+		<a href="/?do=register"><div class="login__title stretch-free-width ws-nowrap" id="login-form">Регистрация</div></a>
+		<div class="login__close">
+			<span class="icon-close">
+				<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+					<line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+					<line x1="6" y1="18" x2="18" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+				</svg>
+			</span>
+		</div>
+	</div>
+	<form method="post">
+		<div class="login__content">
+			
+<div class="login__row">
+    <div class="login__caption">Потребителско име:</div>
+    <div class="login__input"><input type="text" name="login_name" id="login_name" placeholder="Вашето потребителско име" aria-label="Потребителско име"></div>
+</div>
+			
+			
+<div class="login__row">
+    <div class="login__caption">Парола: <a href="/index.php?do=lostpassword">Забравена парола?</a></div>
+    <div class="login__input"><input type="password" name="login_password" id="login_password" placeholder="Вашата парола" aria-label="Парола"></div>
+</div>
+
+			<label class="login__row checkbox" for="login_not_save">
+				<input type="checkbox" name="login_not_save" id="login_not_save" value="1">
+				<span>Не ме запомняй</span>
+			</label>
+			<div class="login__row">
+				<button onclick="submit();" type="submit" title="Вход">Вход в сайта</button>
+				<input name="login" type="hidden" id="login" value="submit">
+			</div>
+		</div>
+		
+		
+		
+	</form>
+</div>
+
+</div>
+		</div>
+		  
+      </div>
+		
+    </header>
+    
+	 
+    
+    <div class="grid-container">
+      <div class="first-column js-this-in-mobile-menu">
+		﻿<aside class="js-this-in-mobile-menu">
+  <div class="side-block__title">КАТАЛОЗИ</div>
+  <nav aria-label="Каталози">
+    <ul class="menu__block">
+      <li><a href="/catalog-filmi.html" title="Каталог филми" aria-label="Каталог филми"><span class="catalog-icon">📂</span>Филми</a></li>
+      <li><a href="/catalog-seriali.html" title="Каталог сериали" aria-label="Каталог сериали"><span class="catalog-icon">📂</span>Сериали</a></li>
+      <li><a href="/actors.html" title="Каталог актьори" aria-label="Вижте каталога ни с филмови актьори"><span class="catalog-icon">📂</span>Актьори</a></li>
+      <li><a href="/directors.html" title="Каталог режисьори" aria-label="Вижте каталога ни с филмови режисьори"><span class="catalog-icon">📂</span>Режисьори</a></li>
+      <li><a href="/katalog-filmi-seriali.html" title="Общ каталог" aria-label="Общ каталог"><span class="catalog-icon">📂</span>Общ каталог</a></li>
+      <li><a href="/filmovi-aktiori/" title="Биографии на филмови актьори" aria-label="Биографии на филмови актьори"><span class="catalog-icon">📂</span>Биографии</a></li>
+    </ul>
+  </nav>
+	
+  <div class="side-block__title">КАТЕГОРИИ</div>
+  <nav aria-label="Категории">
+    <ul class="menu__block">
+      <li> <a href="/filmi/ekshan/" title="Екшън Филми" aria-label="Гледай екшън филми онлайн">Екшън</a></li>
+      <li> <a href="/filmi/komediya/" title="Комедийни Филми" aria-label="Гледай комедийни филми онлайн">Комедийни</a></li>
+      <li> <a href="/filmi/filmi-drama/" title="Драматични Филми" aria-label="Гледай драматични филми онлайн">Драматични</a></li>
+      <li> <a href="/filmi/ujasi/" title="Филми Ужаси" aria-label="Гледай ужаси филми онлайн">Ужаси</a></li>
+      <li> <a href="/filmi/trilari/" title="Филми Трилъри" aria-label="Гледай трилъри онлайн">Трилъри<span class="sr-only"> онлайн</span></a></li>
+      <li> <a href="/filmi/romantichni/" title="Романтични Филми" aria-label="Гледай романтични филми онлайн">Романтични</a></li>
+      <li> <a href="/filmi/fantastika/" title="Фантастика" aria-label="Гледай фантастични филми онлайн">Фантастика</a></li>
+      <li> <a href="/filmi/kriminalni/" title="Криминални Филми" aria-label="Гледай криминални филми онлайн">Криминални</a></li>
+      <li> <a href="/filmi/dokumentalni/" title="Документални Филми" aria-label="Гледай документални филми онлайн">Документални</a></li>
+      <li> <a href="/filmi/detski/" title="Детски и Анимационни Филми" aria-label="Гледай анимационни филми онлайн">Детски, анимация</a></li>
+      <li> <a href="/filmi/istoricheski/" title="Исторически Филми" aria-label="Гледай исторически филми онлайн">Исторически</a></li>
+      <li> <a href="/filmi/priklyuchenski/" title="Приключенски Филми" aria-label="Гледай приключенски филми онлайн">Приключенски</a></li>
+      <li> <a href="/filmi/voenni/" title="Военни Филми" aria-label="Гледай военни филми онлайн">Военни</a></li>
+      <li> <a href="/filmi/aziatski/" title="Азиатски Филми" aria-label="Гледай азиатски филми онлайн">Азиатски</a></li>
+      <li> <a href="/filmi/indiyski/" title="Индийски Филми" aria-label="Гледай индийски филми онлайн">Индийски</a></li>
+      <li> <a href="/filmi/semeyni/" title="Семейни Филми" aria-label="Гледай семейни филми онлайн">Семейни</a></li>
+      <li> <a href="/filmi/myuzikal/" title="Мюзикъл Филми" aria-label="Гледай музикални филми онлайн">Мюзикъл</a></li>
+      <li> <a href="/filmi/uestarn/" title="Уестърн Филми" aria-label="Гледай уестърн филми онлайн">Уестърн</a></li>
+      <li> <a href="/filmi/sportni/" title="Спортни Филми" aria-label="Гледай спортни филми онлайн">Спортни</a></li>
+      <li> <a href="/filmi/bg-filmi/" title="Български Филми" aria-label="Гледай български филми онлайн">Български</a></li>
+    </ul>
+  </nav> 
+</aside>
+		<div class="text__margin">Любопитни факти от света на киното</div>
+		<div class="curiously">Ръсел Кроу живее извън Холивуд. Той предпочита спокойствие.
+
+</div>
+		
+		
+		  
+	  </div>
+		
+      <div class="second-column">
+		  
+		
+			 
+<div class="underheader__row">
+	
+ <div class="breadcrumbs-speedbar" role="navigation" aria-label="Път на страницата"><span aria-hidden="true">
+<svg viewBox="0 0 28 22" width="16" height="16"><path d="M6 3c1 0 1.5 1 .8 1.6-.7.6-.2 1.4.6 1.6" stroke="#cea649" stroke-width="1.6" stroke-linecap="round" fill="none"/><rect x="7.5" y="6" width="3.5" height="6" fill="#cea649"/><path d="M2 11l12-7 12 7v11H17v-6h-6v6H2z" fill="#cea649"/></svg></span><a href="https://filmifen.com/">FilmiFen</a> » Търсене в сайта
+</div> 	
+	
+<div class="underheader-filter__group">
+<div id="new_filter" aria-label="Филтрирай" role="button" tabindex="0"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+<line x1="8" y1="4" x2="8" y2="20" stroke="#cea649" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="10" r="2" stroke="#cea649" stroke-width="1.6" fill="none"/><line x1="16" y1="4" x2="16" y2="20" stroke="#cea649" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="16" cy="14" r="2" stroke="#cea649" stroke-width="1.6" fill="none"/></svg>Разширен<span class="sr-only-mobile"> филтър</span></div>
+<div id="new_sorting" role="region" aria-labelledby="sort_header"><div id="sort_header" class="sort_header">Подреди</div>
+<span class="sort_text">по дата</span><span class="sort-toggle-arrow"><svg class="sort-icon sort-arrow" viewBox="0 0 24 24" aria-hidden="true">
+<polyline points="6 9 12 15 18 9" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
+<div id="new_sorting_list" role="group" aria-label="Опции за сортиране">
+<button class="list active" type="button" value="date;desc" aria-pressed="true">по дата<svg class="sort-icon sort-desc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/> </svg></button>
+<button class="list" type="button" value="date;asc" aria-pressed="false">по дата<svg class="sort-icon sort-asc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 15 12 9 18 15" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg></button> <div class="new_sorting_list_border" aria-hidden="true"></div>
+<button class="list" type="button" value="d.imdb_rating;desc" aria-pressed="false">по IMDB<svg class="sort-icon sort-desc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
+<button class="list" type="button" value="d.imdb_rating;asc" aria-pressed="false">по IMDB<svg class="sort-icon sort-asc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 15 12 9 18 15" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button> <div class="new_sorting_list_border" aria-hidden="true"></div>
+<button class="list" type="button" value="d.godina;desc" aria-pressed="false">по година<svg class="sort-icon sort-desc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
+<button class="list" type="button" value="d.godina;asc" aria-pressed="false">по година<svg class="sort-icon sort-asc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 15 12 9 18 15" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg></button> <div class="new_sorting_list_border" aria-hidden="true"></div>
+<button class="list" type="button" value="rating;desc" aria-pressed="false">по рейтинг<svg class="sort-icon sort-desc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/> </svg></button>
+<button class="list" type="button" value="rating;asc" aria-pressed="false">по рейтинг<svg class="sort-icon sort-asc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 15 12 9 18 15" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg></button> <div class="new_sorting_list_border" aria-hidden="true"></div>
+<button class="list" type="button" value="bg-title;asc" aria-pressed="false">от А до Я<svg class="sort-icon sort-desc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/> </svg></button>
+<button class="list" type="button" value="bg-title;desc" aria-pressed="false">от Я до А<svg class="sort-icon sort-asc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 15 12 9 18 15" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/> </svg></button> <div class="new_sorting_list_border" aria-hidden="true"></div>
+<button class="list" type="button" value="news_read;desc" aria-pressed="false">по гледаемост<svg class="sort-icon sort-desc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
+<button class="list" type="button" value="news_read;asc" aria-pressed="false">по гледаемост<svg class="sort-icon sort-asc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 15 12 9 18 15" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button> <div class="new_sorting_list_border" aria-hidden="true"></div>
+<button class="list" type="button" value="editdate" aria-pressed="false">по обновени<svg class="sort-icon sort-desc" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke="#cea649" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg></button></div></div></div>
+
+</div>
+
+ <div class="full-filter"><div id="filter_row"><div id="filter_mobile" class="">
+	
+<div id="filter_mobile_top">
+  <div id="filter_mobile_header">Филтър</div>
+	<div id="filter_mobile_close"><span class="icon-close" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22">
+	<line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="6" y1="18" x2="18" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></div>
+</div>
+	
+<div id="filter_mobile_bottom">
+  <div class="new_filter_submit">Филтрирай</div>
+  <div class="new_filter_reset">
+        <div class="icon">
+          <svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"></line>
+            <line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"></line>
+          </svg>
+        </div>
+        Изчисти филтъра
+  </div>
+</div>
+<div class="new_filter_top"><div class="new_filter_row">
+
+
+<div class="cell">
+<!-- BUTTON -->
+<div class="button">Категория<span class="button-arrow"><svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+
+<div class="block category">
+<!-- Списък с категории -->
+<div class="filter"><input type="checkbox" name="cat" id="cat118" value="118"><label for="cat118"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></span>Сериали</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat6" value="6"><label for="cat6"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Екшън</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat9" value="9"><label for="cat9"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Комедия</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat5" value="5"><label for="cat5"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Драма</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat13" value="13"><label for="cat13"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ужаси</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat15" value="15"><label for="cat15"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Трилъри</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat12" value="12"><label for="cat12"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Романтични</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat14" value="14"><label for="cat14"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Фантастика</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat10" value="10"><label for="cat10"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Криминални</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat4" value="4"><label for="cat4"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Документални</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat16" value="16"><label for="cat16"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Анимационни</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat8" value="8"><label for="cat8"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Исторически</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat11" value="11"><label for="cat11"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Приключенски</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat3" value="3"><label for="cat3"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Военни</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat2" value="2"><label for="cat2"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Азиатски</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat7" value="7"><label for="cat7"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Индийски</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat116" value="116"><label for="cat116"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Семейни</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat17" value="17"><label for="cat17"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Музикални</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat106" value="106"><label for="cat106"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Уестърн</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat129" value="129"><label for="cat129"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Спортни</label></div>
+<div class="filter"><input type="checkbox" name="cat" id="cat20" value="20"><label for="cat20"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Български</label></div>
+	
+<!-- ... Филтрирай -->
+<div class="bottom_row"><div class="new_filter_submit">Филтрирай</div><div class="new_filter_reset"><div class="icon">
+<svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"/>
+<line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"/></svg></div>Изчисти филтъра</div></div></div></div>
+	
+	
+	
+
+<div class="cell">
+<!-- BUTTON -->
+<div class="button">Държава<span class="button-arrow"><svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+
+<div class="block country">
+<!-- Списък с държави -->
+<div class="filter"><input type="checkbox" name="darjava" id="country0" value="САЩ"><label for="country0"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>САЩ</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country1" value="Великобритания"><label for="country1"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Великобритания</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country2" value="Франция"><label for="country2"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Франция</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country3" value="Испания"><label for="country3"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Испания</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country4" value="Италия"><label for="country4"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Италия</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country5" value="Германия"><label for="country5"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Германия</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country6" value="Русия"><label for="country6"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Русия</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country7" value="СССР"><label for="country7"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>СССР</label></div>	
+<div class="filter"><input type="checkbox" name="darjava" id="country8" value="Китай"><label for="country8"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Китай</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country9" value="Индия"><label for="country9"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Индия</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country10" value="Япония"><label for="country10"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Япония</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country11" value="Южна Корея"><label for="country11"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Южна Корея</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country12" value="България"><label for="country12"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>България</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country13" value="Австралия"><label for="country13"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Австралия</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country14" value="Аржентина"><label for="country14"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Аржентина</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country15" value="Мексико"><label for="country15"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Мексико</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country16" value="Бразилия"><label for="country16"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Бразилия</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country17" value="Гърция"><label for="country17"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Гърция</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country18" value="Швеция"><label for="country18"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Швеция</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country19" value="Тайланд"><label for="country19"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Тайланд</label></div>
+<div class="filter"><input type="checkbox" name="darjava" id="country20" value="Финландия"><label for="country20"><span class="checkbox-box">
+<svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Финландия</label></div>
+	
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country21" value="Австрия"><label for="country21"><span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Австрия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country22" value="Бангладеш"><label for="country22">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Бангладеш</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country23" value="Белгия"><label for="country23">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Белгия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country24" value="Венецуела"><label for="country24">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Венецуела</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country25" value="Грузия"><label for="country25">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Грузия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country26" value="Дания"><label for="country26">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Дания</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country27" value="Естония"><label for="country27">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Естония</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country28" value="Индонезия"><label for="country28">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Индонезия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country29" value="Ирландия"><label for="country29">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ирландия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country30" value="Исландия"><label for="country30">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Исландия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country31" value="Казахстан"><label for="country31">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Казахстан</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country32" value="Канада"><label for="country32">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Канада</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country33" value="Кения"><label for="country33">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Кения</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country34" value="Колумбия"><label for="country34">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Колумбия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country35" value="Литва"><label for="country35">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Литва</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country36" value="Люксембург"><label for="country36">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Люксембург</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country37" value="Малайзия"><label for="country37">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Малайзия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country38" value="Малта"><label for="country38">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Малта</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country39" value="Мароко"><label for="country39">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Мароко</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country40" value="Монако"><label for="country40">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Монако</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country41" value="Монголия"><label for="country41">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Монголия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country42" value="Нидерландия"><label for="country42">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Нидерландия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country43" value="Нова Зеландия"><label for="country43">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Нова Зеландия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country44" value="Норвегия"><label for="country44">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Норвегия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country45" value="ОАЕ"><label for="country45">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>ОАЕ</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country46" value="Полша"><label for="country46">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Полша</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country47" value="Пуерто Рико"><label for="country47">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Пуерто Рико</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country48" value="РЮА"><label for="country48">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>РЮА</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country49" value="Сенегал"><label for="country49">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Сенегал</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country50" value="Сингапур"><label for="country50">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Сингапур</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country51" value="Словения"><label for="country51">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Словения</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country52" value="Сърбия"><label for="country52">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Сърбия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country53" value="Тайван"><label for="country53">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Тайван</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country54" value="Турция"><label for="country54">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Турция</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country55" value="Украйна"><label for="country55">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Украйна</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country56" value="Унгария"><label for="country56">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Унгария</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country57" value="Филипини"><label for="country57">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Филипини</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country58" value="Хонконг"><label for="country58">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Хонконг</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country59" value="Хърватия"><label for="country59">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Хърватия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country60" value="Чехия"><label for="country60">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Чехия</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country61" value="Чили"><label for="country61">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Чили</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country62" value="Швейцария"><label for="country62">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Швейцария</label></div>
+<div class="filter full hided"><input type="checkbox" name="darjava" id="country63" value="ЮАР"><label for="country63">
+<span class="checkbox-box"><svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true"><polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>ЮАР</label></div>
+                
+
+<!-- Показване на още -->
+<div class="height__15"></div>
+<div class="show_all_country"><button type="button">Виж целия списък с държави</button></div>
+<div class="height__15"></div>
+
+<!-- bottom row -->
+<div class="bottom_row"><div class="new_filter_submit">Филтрирай</div>
+<div class="new_filter_reset">
+<div class="icon">
+<svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"/><line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"/></svg></div>Изчисти филтъра</div></div></div></div>
+	
+
+
+<div class="cell">
+<div class="button">Година<span class="button-arrow"><svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true">
+<polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+
+<div class="block year">
+
+    <!-- Slider -->
+    <div class="filter_slider">
+      <input name="year" id="year" value="" type="text" class="sr-only" tabindex="-1" readonly>
+      <span>Година</span>
+    </div>
+
+    <!-- ================= SELECT ================= -->
+    <div class="filter_full">
+      Избери:
+
+      <div class="select-wrapper">
+        <select class="year_select" name="year">
+          <option value="0" disabled selected>Избери година</option>
+        </select>
+
+        <!-- стрелка вътре в селекта -->
+        <span class="select-arrow">
+          <svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </div>
+
+      <button type="button" class="year_filter year_all" data-from="1900" data-to="2025">Всички години</button>
+    </div>
+
+    <!-- ========== БЪРЗИ ФИЛТРИ ПО ДЕСЕТИЛЕТИЯ ========== -->
+    <div class="filter_full">
+      <button type="button" class="year_filter" data-from="1950" data-to="1959">50-60</button>
+      <button type="button" class="year_filter" data-from="1960" data-to="1969">60-70</button>
+      <button type="button" class="year_filter" data-from="1970" data-to="1979">70-80</button>
+      <button type="button" class="year_filter" data-from="1980" data-to="1989">80-90</button>
+      <button type="button" class="year_filter" data-from="1990" data-to="1999">90-2000</button>
+      <button type="button" class="year_filter" data-from="2000" data-to="2009">2000-2010</button>
+      <button type="button" class="year_filter" data-from="2010" data-to="2019">2010-2020</button>
+      <button type="button" class="year_filter" data-from="2020" data-to="2025">2020 +</button>
+    </div>
+
+    <!-- ================= BOTTOM ROW ================= -->
+    <div class="bottom_row">
+      <div class="new_filter_submit">Филтрирай</div>
+
+      <div class="new_filter_reset">
+        <div class="icon">
+          <!-- X иконата -->
+          <svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"/>
+            <line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"/>
+          </svg>
+        </div>
+        Изчисти филтъра
+      </div>
+    </div>
+
+  </div>
+</div>
+	
+
+
+<div class="cell">
+  <div class="button">
+    IMDB
+    <span class="button-arrow">
+      <!-- стрелка надолу -->
+      <svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </div>
+
+  <div class="block imdb">
+
+    <!-- Slider — оригиналният DLE input -->
+    <div class="filter_slider">
+      <input name="imdb" id="imdb" value="" type="text" class="sr-only" tabindex="-1" readonly>
+      <span>IMDB</span>
+    </div>
+
+    <!-- ========= Бутонен филтър: Всякакъв, 5+, 6+, 7+, 8+, 9+ ========= -->
+    <div class="filter_full">
+      <button type="button" class="imdb_filter imdb_all" data-from="0" data-to="10">Всякакъв</button>
+      <button type="button" class="imdb_filter" data-from="5" data-to="10">5+</button>
+      <button type="button" class="imdb_filter" data-from="6" data-to="10">6+</button>
+      <button type="button" class="imdb_filter" data-from="7" data-to="10">7+</button>
+      <button type="button" class="imdb_filter" data-from="8" data-to="10">8+</button>
+      <button type="button" class="imdb_filter" data-from="9" data-to="10">9+</button>
+    </div>
+
+    <!-- ================= bottom row ================= -->
+    <div class="bottom_row">
+      <div class="new_filter_submit">Филтрирай</div>
+
+      <div class="new_filter_reset">
+        <div class="icon">
+          <!-- X иконата -->
+          <svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"/>
+            <line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"/>
+          </svg>
+        </div>
+        Изчисти филтъра
+      </div>
+    </div>
+
+  </div>
+</div>
+	
+
+
+<div class="cell">
+  <div class="button">
+    Рейтинг
+    <span class="button-arrow">
+      <!-- стрелка надолу -->
+      <svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </div>
+
+  <div class="block rating">
+
+    <!-- Slider — оригиналният DLE input -->
+    <div class="filter_slider">
+      <input name="rating" id="rating" value="" type="text" class="sr-only" tabindex="-1" readonly>
+      <span>Рейтинг</span>
+    </div>
+
+    <!-- ========= Бутонен филтър: Всякакъв, 5+, 6+, 7+, 8+, 9+ ========= -->
+    <div class="filter_full">
+      <button type="button" class="rating_filter rating_all" data-from="0" data-to="10">Всякакъв</button>
+      <button type="button" class="rating_filter" data-from="5" data-to="10">5+</button>
+      <button type="button" class="rating_filter" data-from="6" data-to="10">6+</button>
+      <button type="button" class="rating_filter" data-from="7" data-to="10">7+</button>
+      <button type="button" class="rating_filter" data-from="8" data-to="10">8+</button>
+      <button type="button" class="rating_filter" data-from="9" data-to="10">9+</button>
+    </div>
+
+    <!-- ================= bottom row ================= -->
+    <div class="bottom_row">
+      <div class="new_filter_submit">Филтрирай</div>
+
+      <div class="new_filter_reset">
+        <div class="icon">
+          <!-- X иконата -->
+          <svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"/>
+            <line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"/>
+          </svg>
+        </div>
+        Изчисти филтъра
+      </div>
+    </div>
+
+  </div>
+</div>
+	
+	
+
+<div class="cell">
+  <div class="button">
+    Селекция
+    <span class="button-arrow">
+      <svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </div>
+
+  <div class="block selection">
+
+    <!-- HD 720 -->
+    <div class="filter">
+      <input type="checkbox" name="kachestvo[]" id="kachestvo_hd" value="HD 720">
+      <label for="kachestvo_hd">
+        <span class="checkbox-box">
+          <svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+        </span>
+        HD 720
+      </label>
+    </div>
+
+    <!-- Full HD -->
+    <div class="filter">
+      <input type="checkbox" name="kachestvo[]" id="kachestvo_fullhd" value="Full HD 1080">
+      <label for="kachestvo_fullhd">
+        <span class="checkbox-box">
+          <svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+        </span>
+        Full HD
+      </label>
+    </div>
+
+    <!-- По реални събития -->
+    <div class="filter">
+      <input type="checkbox" name="deystvitelen_sluchay" id="deystvitelen_sluchay_yes" value="1">
+      <label for="deystvitelen_sluchay_yes">
+        <span class="checkbox-box">
+          <svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+        </span>
+        По реални събития
+      </label>
+    </div>
+
+    <!-- bottom row -->
+    <div class="bottom_row">
+      <div class="new_filter_submit">Филтрирай</div>
+
+      <div class="new_filter_reset">
+        <div class="icon">
+          <svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"/>
+            <line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"/>
+          </svg>
+        </div>
+        Изчисти филтъра
+      </div>
+    </div>
+
+  </div>
+</div>
+	
+	
+
+<div class="cell">
+  <div class="button">
+    Превод
+    <span class="button-arrow">
+      <!-- стрелка надолу -->
+      <svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </div>
+
+  <div class="block translation">
+
+    <!-- Субтитри -->
+    <div class="filter">
+      <input type="checkbox" name="bg-audio" id="translation_sub" value="Субтитри">
+      <label for="translation_sub">
+        <span class="checkbox-box">
+          <svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+        </span>
+        Субтитри
+      </label>
+    </div>
+
+    <!-- БГ Аудио -->
+    <div class="filter">
+      <input type="checkbox" name="bg-audio" id="translation_audio" value="БГ Аудио">
+      <label for="translation_audio">
+        <span class="checkbox-box">
+          <svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+        </span>
+        БГ Аудио
+      </label>
+    </div>
+
+    <!-- Оригинал -->
+    <div class="filter">
+      <input type="checkbox" name="bg-audio" id="translation_none" value="Оригинал">
+      <label for="translation_none">
+        <span class="checkbox-box">
+          <svg class="filter-svg checkbox-check" viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="5 13 9 17 19 7" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          </svg>
+        </span>
+        Оригинал
+      </label>
+    </div>
+
+    <!-- bottom row -->
+    <div class="bottom_row">
+      <div class="new_filter_submit">Филтрирай</div>
+
+      <div class="new_filter_reset">
+        <div class="icon">
+          <svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"/>
+            <line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"/>
+          </svg>
+        </div>
+        Изчисти филтъра
+      </div>
+    </div>
+
+  </div>
+</div>
+	
+	
+	
+<div class="cell">
+  <div class="button">
+    Актьор
+    <span class="button-arrow">
+      <svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </div>
+
+  <div class="block actor">
+
+    <!-- ========= INPUT + SEARCH ICON ========= -->
+    <div class="filter_input">
+
+      <span class="search-icon-box">
+        <!-- Search icon – Outline B -->
+        <svg class="filter-svg search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke-width="2" fill="none"></circle>
+          <line x1="16" y1="16" x2="22" y2="22" stroke-width="2" stroke-linecap="round"></line>
+        </svg>
+      </span>
+
+      <input type="text" id="actor" placeholder="Търсене на актьор...">
+    </div>
+
+    <!-- AJAX резултати -->
+    <div class="filter_result"></div>
+
+    <!-- Избрани елементи -->
+    <div class="filter_select"></div>
+
+    <!-- bottom row -->
+    <div class="bottom_row">
+      <div class="new_filter_submit">Филтрирай</div>
+
+      <div class="new_filter_reset">
+        <div class="icon">
+          <!-- X icon -->
+          <svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"/>
+            <line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"/>
+          </svg>
+        </div>
+        Изчисти филтъра
+      </div>
+    </div>
+
+  </div>
+</div>
+	
+	
+
+<div class="cell">
+  <div class="button">
+    Режисьор
+    <span class="button-arrow">
+      <svg class="filter-svg arrow-down" viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </div>
+
+  <div class="block director">
+
+    <!-- ========= INPUT + SEARCH ICON ========= -->
+    <div class="filter_input">
+
+      <span class="search-icon-box">
+        <!-- Search icon (Outline Style B) -->
+        <svg class="filter-svg search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke-width="2" fill="none"></circle>
+          <line x1="16" y1="16" x2="22" y2="22" stroke-width="2" stroke-linecap="round"></line>
+        </svg>
+      </span>
+
+      <input type="text" id="director" placeholder="Търсене на режисьор...">
+    </div>
+
+    <!-- AJAX резултати -->
+    <div class="filter_result"></div>
+
+    <!-- селекция -->
+    <div class="filter_select"></div>
+
+    <!-- bottom row -->
+    <div class="bottom_row">
+		  <div class="new_filter_submit">Филтрирай</div>
+
+		  <div class="new_filter_reset">
+			<div class="icon">
+			  <!-- X icon -->
+			  <svg class="filter-svg close-icon" aria-hidden="true" viewBox="0 0 24 24">
+				<line x1="6" y1="6" x2="18" y2="18" stroke-linecap="round"/>
+				<line x1="18" y1="6" x2="6" y2="18" stroke-linecap="round"/>
+			  </svg>
+			</div>
+			Изчисти филтъра
+		  </div>
+      </div>
+</div>
+  </div>
+</div>
+	
+<div class="new_filter_state"></div>	
+	</div></div></div>
+</div>
+				  
+		  
+        
+        <div class="pmovie__main">
+          <main class="content"> 
+            
+            <div class="sect">
+              <div class="sect__header d-flex ai-center">
+                <nav class="fz-topnav__menu">
+                  <ul>
+                    <li><a href="/filmi/" title="Нови филми онлайн">Филми</a></li>
+                    <li><a href="/seriali/" title="Сериали онлайн">Сериали</a></li>
+                    <li><a href="/filmi-bg-audio/" title="Нови филми с БГ аудио онлайн">БГ Аудио</a></li>
+                    <li><a href="/hd-filmi-onlain/" title="Нови HD филми онлайн">HD Филми</a></li>
+                    <li><a href="/filmi-2026/" title="Нови филми от 2026 година">Филми 2026</a></li>
+					<li><a href="/filmi-2025/" title="Онлайн филми от 2025 година">Филми 2025</a></li>
+					
+                  </ul>
+                </nav>
+              </div>
+            </div>
+            
+			  
+			<h1 class="page-title"> </h1>
+
+            
+
+
+
+
+			<section class="sect__content grid-items" aria-label="Каталог филми"><div id="dle-content"><form name="fullsearch" id="fullsearch" action="" method="get">
+<input type="hidden" name="do" id="do" value="search">
+<input type="hidden" name="subaction" id="subaction" value="search">
+<input type="hidden" name="search_start" id="search_start" value="0">
+<input type="hidden" name="full_search" id="full_search" value="0">
+<article class="box story searchpage">
+  <div class="box_in">
+    <h1 class="title">Търси в сюжета. Включва и заглавия, актьори, режисьори</h1>
+    <div id="searchtable" name="searchtable" class="searchtable"> 
+      <table style="width:100%;">
+        <tr>
+          <td class="search"><div style="margin:20px 10px;"> <input type="text" dir="auto" name="story" id="searchinput" value="Stranger Things season 1 episode 2" onchange="document.getElementById('search_start').value = 0;"><br/><br/>
+              <input type="button" class="bbcodes" name="dosearch" id="dosearch" value="Търси" onclick="javascript:list_submit(-1); return false;">
+              <input type="button" class="bbcodes" name="dofullsearch" id="dofullsearch" value="Разширено търсене" onclick="javascript:full_submit(1); return false;">
+            </div></td>
+        </tr>
+      </table><br/>
+       </div>
+    <div class="search_result_num grey">По вашата заявка са намерени 8 резултата (Резултати от търсенето 1 - 8) :</div></div>
+</article>
+<script>
+<!--
+function clearform(frmname){
+  var frm = document.getElementById(frmname);
+  for (var i=0;i<frm.length;i++) {
+    var el=frm.elements[i];
+    if (el.type=="checkbox" || el.type=="radio") {
+    	if (el.name=='showposts') {document.getElementById('rb_showposts_0').checked=1; } else {el.checked=0; }
+    }
+    if ((el.type=="text") || (el.type=="textarea") || (el.type == "password")) { el.value=""; continue; }
+    if ((el.type=="select-one") || (el.type=="select-multiple")) { el.selectedIndex=0; }
+  }
+  
+  if( document.getElementById('replylimit') ) {
+  	document.getElementById('replylimit').value = 0;
+  }
+  
+  document.getElementById('search_start').value = 0;
+}
+function list_submit(prm){
+	var frm = document.getElementById('fullsearch');
+	
+	frm.action = dle_root +'index.php';
+	
+	if (prm == -1) {
+		prm=0;
+	}
+
+	frm.search_start.value=prm;
+	frm.submit();
+	return false;
+}
+function full_submit(prm){
+    document.getElementById('fullsearch').full_search.value=prm;
+    list_submit(-1);
+}
+//-->
+</script>
+</form>
+
+<a class="item item-poster grid-item" href="https://filmifen.com/seriali/12991-stranger-things-season-1-episode-8.html" aria-label="Преглед на Stranger Things - Season 1 Episode 8"><div class="item-poster__img img-fit-cover img-responsive img-responsive--portrait img-mask-short">
+	
+	
+
+	  <div class="series-season__badge"><span class="series-season__label">Се 1</span>
+				<span class="series-season__number">Еп 8</span> </div>  
+	
+	<div class="imdb-rating-label"><span class="sr-only">IMDb рейтинг:</span> 8.6</div> 
+
+<img src="https://filmizet.com/uploads/posts/2026-03/things-2016.webp" srcset="https://filmizet.com/uploads/posts/2026-03/thumbs/things-2016.webp 150w, https://filmizet.com/uploads/posts/2026-03/medium/things-2016.webp 230w, https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" sizes="(min-width: 1200px) 16.6vw, (min-width: 870px) 25vw, (min-width: 640px) 33.3vw, 50vw" alt="Stranger Things - Season 1 Episode 8 (2016) онлайн" width="300" height="450" loading="eager" decoding="async" fetchpriority="high">
+
+
+
+	
+	
+<div class="item-poster__year"><time datetime="2016">2016</time><span class="icon-subs" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 10" width="20" height="10"><text x="0" y="0" font-size="10" font-family="Arial, sans-serif" fill="currentColor" font-weight="700" dominant-baseline="hanging" text-anchor="start">SUB</text></svg></span><span class="sr-only">Субтитри</span></div>
+<div class="film-quality-label"><span class="sr-only">Качество: </span> <span class="film-quality clr_blue" translate="no"><abbr title="HD 720p (1280×720)">HD 720</abbr></span> </div>
+</div><div class="item-poster__title ws-nowrap"> Странни Неща </div><div class="like-dislike-row"><div class="likes"><span class="fal fa-thumbs-up" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 21H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3v11z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 9l2-6c.3-1 1.7-1 2 0l1 4h4c1.1 0 2 .9 2 2 0 .3-.1.7-.2 1l-2 7a2 2 0 0 1-2 1H9.5A2.5 2.5 0 0 1 7 15.5v-4A2.5 2.5 0 0 1 9.5 9H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="like-text"><span data-likes-id="12991">0</span></span></div><div class="vote-count"><span data-vote-num-id="12991">0</span></div><div class="dislikes"><span class="fal fa-thumbs-down" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 3H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3V3z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 15l2 6c.3 1 1.7 1 2 0l1-4h4a2 2 0 0 0 2-2c0-.3-.1-.7-.2-1l-2-7a2 2 0 0 0-2-1H9.5A2.5 2.5 0 0 0 7 8.5v4A2.5 2.5 0 0 0 9.5 15H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="dislike-text"><span data-dislikes-id="12991">0</span></span></div> </div></a>
+
+
+
+
+
+
+<a class="item item-poster grid-item" href="https://filmifen.com/seriali/12990-stranger-things-season-1-episode-7.html" aria-label="Преглед на Stranger Things - Season 1 Episode 7"><div class="item-poster__img img-fit-cover img-responsive img-responsive--portrait img-mask-short">
+	
+	
+
+	  <div class="series-season__badge"><span class="series-season__label">Се 1</span>
+				<span class="series-season__number">Еп 7</span> </div>  
+	
+	<div class="imdb-rating-label"><span class="sr-only">IMDb рейтинг:</span> 8.6</div> 
+
+
+
+<img src="https://filmizet.com/uploads/posts/2026-03/things-2016.webp" srcset="https://filmizet.com/uploads/posts/2026-03/thumbs/things-2016.webp 150w, https://filmizet.com/uploads/posts/2026-03/medium/things-2016.webp 230w, https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" sizes="(min-width: 1200px) 16.6vw, (min-width: 870px) 25vw, (min-width: 640px) 33.3vw, 50vw" alt="Stranger Things - Season 1 Episode 7 (2016) онлайн" width="300" height="450" loading="eager" decoding="async" fetchpriority="auto">
+
+	
+	
+<div class="item-poster__year"><time datetime="2016">2016</time><span class="icon-subs" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 10" width="20" height="10"><text x="0" y="0" font-size="10" font-family="Arial, sans-serif" fill="currentColor" font-weight="700" dominant-baseline="hanging" text-anchor="start">SUB</text></svg></span><span class="sr-only">Субтитри</span></div>
+<div class="film-quality-label"><span class="sr-only">Качество: </span> <span class="film-quality clr_blue" translate="no"><abbr title="HD 720p (1280×720)">HD 720</abbr></span> </div>
+</div><div class="item-poster__title ws-nowrap"> Странни Неща </div><div class="like-dislike-row"><div class="likes"><span class="fal fa-thumbs-up" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 21H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3v11z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 9l2-6c.3-1 1.7-1 2 0l1 4h4c1.1 0 2 .9 2 2 0 .3-.1.7-.2 1l-2 7a2 2 0 0 1-2 1H9.5A2.5 2.5 0 0 1 7 15.5v-4A2.5 2.5 0 0 1 9.5 9H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="like-text"><span data-likes-id="12990">0</span></span></div><div class="vote-count"><span data-vote-num-id="12990">0</span></div><div class="dislikes"><span class="fal fa-thumbs-down" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 3H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3V3z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 15l2 6c.3 1 1.7 1 2 0l1-4h4a2 2 0 0 0 2-2c0-.3-.1-.7-.2-1l-2-7a2 2 0 0 0-2-1H9.5A2.5 2.5 0 0 0 7 8.5v4A2.5 2.5 0 0 0 9.5 15H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="dislike-text"><span data-dislikes-id="12990">0</span></span></div> </div></a>
+
+
+
+
+
+
+<a class="item item-poster grid-item" href="https://filmifen.com/seriali/12989-stranger-things-season-1-episode-6.html" aria-label="Преглед на Stranger Things - Season 1 Episode 6"><div class="item-poster__img img-fit-cover img-responsive img-responsive--portrait img-mask-short">
+	
+	
+
+	  <div class="series-season__badge"><span class="series-season__label">Се 1</span>
+				<span class="series-season__number">Еп 6</span> </div>  
+	
+	<div class="imdb-rating-label"><span class="sr-only">IMDb рейтинг:</span> 8.6</div> 
+
+
+
+<img src="https://filmizet.com/uploads/posts/2026-03/things-2016.webp" srcset="https://filmizet.com/uploads/posts/2026-03/thumbs/things-2016.webp 150w, https://filmizet.com/uploads/posts/2026-03/medium/things-2016.webp 230w, https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" sizes="(min-width: 1200px) 16.6vw, (min-width: 870px) 25vw, (min-width: 640px) 33.3vw, 50vw" alt="Stranger Things - Season 1 Episode 6 (2016) онлайн" width="300" height="450" loading="eager" decoding="async" fetchpriority="auto">
+
+	
+	
+<div class="item-poster__year"><time datetime="2016">2016</time><span class="icon-subs" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 10" width="20" height="10"><text x="0" y="0" font-size="10" font-family="Arial, sans-serif" fill="currentColor" font-weight="700" dominant-baseline="hanging" text-anchor="start">SUB</text></svg></span><span class="sr-only">Субтитри</span></div>
+<div class="film-quality-label"><span class="sr-only">Качество: </span> <span class="film-quality clr_blue" translate="no"><abbr title="HD 720p (1280×720)">HD 720</abbr></span> </div>
+</div><div class="item-poster__title ws-nowrap"> Странни Неща </div><div class="like-dislike-row"><div class="likes"><span class="fal fa-thumbs-up" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 21H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3v11z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 9l2-6c.3-1 1.7-1 2 0l1 4h4c1.1 0 2 .9 2 2 0 .3-.1.7-.2 1l-2 7a2 2 0 0 1-2 1H9.5A2.5 2.5 0 0 1 7 15.5v-4A2.5 2.5 0 0 1 9.5 9H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="like-text"><span data-likes-id="12989">0</span></span></div><div class="vote-count"><span data-vote-num-id="12989">0</span></div><div class="dislikes"><span class="fal fa-thumbs-down" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 3H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3V3z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 15l2 6c.3 1 1.7 1 2 0l1-4h4a2 2 0 0 0 2-2c0-.3-.1-.7-.2-1l-2-7a2 2 0 0 0-2-1H9.5A2.5 2.5 0 0 0 7 8.5v4A2.5 2.5 0 0 0 9.5 15H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="dislike-text"><span data-dislikes-id="12989">0</span></span></div> </div></a>
+
+
+
+
+
+
+<a class="item item-poster grid-item" href="https://filmifen.com/seriali/12988-stranger-things-season-1-episode-5.html" aria-label="Преглед на Stranger Things - Season 1 Episode 5"><div class="item-poster__img img-fit-cover img-responsive img-responsive--portrait img-mask-short">
+	
+	
+
+	  <div class="series-season__badge"><span class="series-season__label">Се 1</span>
+				<span class="series-season__number">Еп 5</span> </div>  
+	
+	<div class="imdb-rating-label"><span class="sr-only">IMDb рейтинг:</span> 8.6</div> 
+
+
+
+<img src="https://filmizet.com/uploads/posts/2026-03/things-2016.webp" srcset="https://filmizet.com/uploads/posts/2026-03/thumbs/things-2016.webp 150w, https://filmizet.com/uploads/posts/2026-03/medium/things-2016.webp 230w, https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" sizes="(min-width: 1200px) 16.6vw, (min-width: 870px) 25vw, (min-width: 640px) 33.3vw, 50vw" alt="Stranger Things - Season 1 Episode 5 (2016) онлайн" width="300" height="450" loading="eager" decoding="async" fetchpriority="auto">
+
+	
+	
+<div class="item-poster__year"><time datetime="2016">2016</time><span class="icon-subs" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 10" width="20" height="10"><text x="0" y="0" font-size="10" font-family="Arial, sans-serif" fill="currentColor" font-weight="700" dominant-baseline="hanging" text-anchor="start">SUB</text></svg></span><span class="sr-only">Субтитри</span></div>
+<div class="film-quality-label"><span class="sr-only">Качество: </span> <span class="film-quality clr_blue" translate="no"><abbr title="HD 720p (1280×720)">HD 720</abbr></span> </div>
+</div><div class="item-poster__title ws-nowrap"> Странни Неща </div><div class="like-dislike-row"><div class="likes"><span class="fal fa-thumbs-up" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 21H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3v11z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 9l2-6c.3-1 1.7-1 2 0l1 4h4c1.1 0 2 .9 2 2 0 .3-.1.7-.2 1l-2 7a2 2 0 0 1-2 1H9.5A2.5 2.5 0 0 1 7 15.5v-4A2.5 2.5 0 0 1 9.5 9H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="like-text"><span data-likes-id="12988">0</span></span></div><div class="vote-count"><span data-vote-num-id="12988">0</span></div><div class="dislikes"><span class="fal fa-thumbs-down" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 3H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3V3z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 15l2 6c.3 1 1.7 1 2 0l1-4h4a2 2 0 0 0 2-2c0-.3-.1-.7-.2-1l-2-7a2 2 0 0 0-2-1H9.5A2.5 2.5 0 0 0 7 8.5v4A2.5 2.5 0 0 0 9.5 15H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="dislike-text"><span data-dislikes-id="12988">0</span></span></div> </div></a>
+
+
+
+
+
+
+<a class="item item-poster grid-item" href="https://filmifen.com/seriali/12987-stranger-things-season-1-episode-4.html" aria-label="Преглед на Stranger Things - Season 1 Episode 4"><div class="item-poster__img img-fit-cover img-responsive img-responsive--portrait img-mask-short">
+	
+	
+
+	  <div class="series-season__badge"><span class="series-season__label">Се 1</span>
+				<span class="series-season__number">Еп 4</span> </div>  
+	
+	<div class="imdb-rating-label"><span class="sr-only">IMDb рейтинг:</span> 8.6</div> 
+
+
+
+<img src="https://filmizet.com/uploads/posts/2026-03/things-2016.webp" srcset="https://filmizet.com/uploads/posts/2026-03/thumbs/things-2016.webp 150w, https://filmizet.com/uploads/posts/2026-03/medium/things-2016.webp 230w, https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" sizes="(min-width: 1200px) 16.6vw, (min-width: 870px) 25vw, (min-width: 640px) 33.3vw, 50vw" alt="Stranger Things - Season 1 Episode 4 (2016) онлайн" width="300" height="450" loading="eager" decoding="async" fetchpriority="auto">
+
+	
+	
+<div class="item-poster__year"><time datetime="2016">2016</time><span class="icon-subs" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 10" width="20" height="10"><text x="0" y="0" font-size="10" font-family="Arial, sans-serif" fill="currentColor" font-weight="700" dominant-baseline="hanging" text-anchor="start">SUB</text></svg></span><span class="sr-only">Субтитри</span></div>
+<div class="film-quality-label"><span class="sr-only">Качество: </span> <span class="film-quality clr_blue" translate="no"><abbr title="HD 720p (1280×720)">HD 720</abbr></span> </div>
+</div><div class="item-poster__title ws-nowrap"> Странни Неща </div><div class="like-dislike-row"><div class="likes"><span class="fal fa-thumbs-up" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 21H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3v11z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 9l2-6c.3-1 1.7-1 2 0l1 4h4c1.1 0 2 .9 2 2 0 .3-.1.7-.2 1l-2 7a2 2 0 0 1-2 1H9.5A2.5 2.5 0 0 1 7 15.5v-4A2.5 2.5 0 0 1 9.5 9H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="like-text"><span data-likes-id="12987">0</span></span></div><div class="vote-count"><span data-vote-num-id="12987">0</span></div><div class="dislikes"><span class="fal fa-thumbs-down" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 3H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3V3z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 15l2 6c.3 1 1.7 1 2 0l1-4h4a2 2 0 0 0 2-2c0-.3-.1-.7-.2-1l-2-7a2 2 0 0 0-2-1H9.5A2.5 2.5 0 0 0 7 8.5v4A2.5 2.5 0 0 0 9.5 15H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="dislike-text"><span data-dislikes-id="12987">0</span></span></div> </div></a>
+
+
+
+
+
+
+<a class="item item-poster grid-item" href="https://filmifen.com/seriali/12981-stranger-things-season-1-episode-3.html" aria-label="Преглед на Stranger Things - Season 1 Episode 3"><div class="item-poster__img img-fit-cover img-responsive img-responsive--portrait img-mask-short">
+	
+	
+
+	  <div class="series-season__badge"><span class="series-season__label">Се 1</span>
+				<span class="series-season__number">Еп 3</span> </div>  
+	
+	<div class="imdb-rating-label"><span class="sr-only">IMDb рейтинг:</span> 8.6</div> 
+
+
+
+<img src="https://filmizet.com/uploads/posts/2026-03/things-2016.webp" srcset="https://filmizet.com/uploads/posts/2026-03/thumbs/things-2016.webp 150w, https://filmizet.com/uploads/posts/2026-03/medium/things-2016.webp 230w, https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" sizes="(min-width: 1200px) 16.6vw, (min-width: 870px) 25vw, (min-width: 640px) 33.3vw, 50vw" alt="Stranger Things - Season 1 Episode 3 (2016) онлайн" width="300" height="450" loading="eager" decoding="async" fetchpriority="auto">
+
+	
+	
+<div class="item-poster__year"><time datetime="2016">2016</time><span class="icon-subs" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 10" width="20" height="10"><text x="0" y="0" font-size="10" font-family="Arial, sans-serif" fill="currentColor" font-weight="700" dominant-baseline="hanging" text-anchor="start">SUB</text></svg></span><span class="sr-only">Субтитри</span></div>
+<div class="film-quality-label"><span class="sr-only">Качество: </span> <span class="film-quality clr_blue" translate="no"><abbr title="HD 720p (1280×720)">HD 720</abbr></span> </div>
+</div><div class="item-poster__title ws-nowrap"> Странни Неща </div><div class="like-dislike-row"><div class="likes"><span class="fal fa-thumbs-up" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 21H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3v11z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 9l2-6c.3-1 1.7-1 2 0l1 4h4c1.1 0 2 .9 2 2 0 .3-.1.7-.2 1l-2 7a2 2 0 0 1-2 1H9.5A2.5 2.5 0 0 1 7 15.5v-4A2.5 2.5 0 0 1 9.5 9H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="like-text"><span data-likes-id="12981">0</span></span></div><div class="vote-count"><span data-vote-num-id="12981">0</span></div><div class="dislikes"><span class="fal fa-thumbs-down" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 3H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3V3z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 15l2 6c.3 1 1.7 1 2 0l1-4h4a2 2 0 0 0 2-2c0-.3-.1-.7-.2-1l-2-7a2 2 0 0 0-2-1H9.5A2.5 2.5 0 0 0 7 8.5v4A2.5 2.5 0 0 0 9.5 15H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="dislike-text"><span data-dislikes-id="12981">0</span></span></div> </div></a>
+
+
+
+
+
+
+<a class="item item-poster grid-item" href="https://filmifen.com/seriali/12980-stranger-things-season-1-episode-2.html" aria-label="Преглед на Stranger Things - Season 1 Episode 2"><div class="item-poster__img img-fit-cover img-responsive img-responsive--portrait img-mask-short">
+	
+	
+
+	  <div class="series-season__badge"><span class="series-season__label">Се 1</span>
+				<span class="series-season__number">Еп 2</span> </div>  
+	
+	<div class="imdb-rating-label"><span class="sr-only">IMDb рейтинг:</span> 8.6</div> 
+
+
+
+
+
+<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" srcset="https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" data-src="https://filmizet.com/uploads/posts/2026-03/things-2016.webp" data-srcset="https://filmizet.com/uploads/posts/2026-03/thumbs/things-2016.webp 150w, https://filmizet.com/uploads/posts/2026-03/medium/things-2016.webp 230w, https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" sizes="(min-width: 1200px) 16.6vw, (min-width: 870px) 25vw, (min-width: 640px) 33.3vw, 50vw" alt="Stranger Things - Season 1 Episode 2 (2016) онлайн" width="300" height="450" loading="lazy" decoding="async" fetchpriority="low">	
+	
+<div class="item-poster__year"><time datetime="2016">2016</time><span class="icon-subs" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 10" width="20" height="10"><text x="0" y="0" font-size="10" font-family="Arial, sans-serif" fill="currentColor" font-weight="700" dominant-baseline="hanging" text-anchor="start">SUB</text></svg></span><span class="sr-only">Субтитри</span></div>
+<div class="film-quality-label"><span class="sr-only">Качество: </span> <span class="film-quality clr_blue" translate="no"><abbr title="HD 720p (1280×720)">HD 720</abbr></span> </div>
+</div><div class="item-poster__title ws-nowrap"> Странни Неща </div><div class="like-dislike-row"><div class="likes"><span class="fal fa-thumbs-up" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 21H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3v11z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 9l2-6c.3-1 1.7-1 2 0l1 4h4c1.1 0 2 .9 2 2 0 .3-.1.7-.2 1l-2 7a2 2 0 0 1-2 1H9.5A2.5 2.5 0 0 1 7 15.5v-4A2.5 2.5 0 0 1 9.5 9H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="like-text"><span data-likes-id="12980">0</span></span></div><div class="vote-count"><span data-vote-num-id="12980">0</span></div><div class="dislikes"><span class="fal fa-thumbs-down" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 3H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3V3z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 15l2 6c.3 1 1.7 1 2 0l1-4h4a2 2 0 0 0 2-2c0-.3-.1-.7-.2-1l-2-7a2 2 0 0 0-2-1H9.5A2.5 2.5 0 0 0 7 8.5v4A2.5 2.5 0 0 0 9.5 15H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="dislike-text"><span data-dislikes-id="12980">0</span></span></div> </div></a>
+
+
+
+
+
+
+<a class="item item-poster grid-item" href="https://filmifen.com/seriali/12979-stranger-things-season-1-episode-1.html" aria-label="Преглед на Stranger Things - Season 1 Episode 1"><div class="item-poster__img img-fit-cover img-responsive img-responsive--portrait img-mask-short">
+	
+	
+
+	  <div class="series-season__badge"><span class="series-season__label">Се 1</span>
+				<span class="series-season__number">Еп 1</span> </div>  
+	
+	<div class="imdb-rating-label"><span class="sr-only">IMDb рейтинг:</span> 8.6</div> 
+
+
+
+
+
+<img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" srcset="https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" data-src="https://filmizet.com/uploads/posts/2026-03/things-2016.webp" data-srcset="https://filmizet.com/uploads/posts/2026-03/thumbs/things-2016.webp 150w, https://filmizet.com/uploads/posts/2026-03/medium/things-2016.webp 230w, https://filmizet.com/uploads/posts/2026-03/things-2016.webp 300w" sizes="(min-width: 1200px) 16.6vw, (min-width: 870px) 25vw, (min-width: 640px) 33.3vw, 50vw" alt="Stranger Things - Season 1 Episode 1 (2016) онлайн" width="300" height="450" loading="lazy" decoding="async" fetchpriority="low">	
+	
+<div class="item-poster__year"><time datetime="2016">2016</time><span class="icon-subs" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 10" width="20" height="10"><text x="0" y="0" font-size="10" font-family="Arial, sans-serif" fill="currentColor" font-weight="700" dominant-baseline="hanging" text-anchor="start">SUB</text></svg></span><span class="sr-only">Субтитри</span></div>
+<div class="film-quality-label"><span class="sr-only">Качество: </span> <span class="film-quality clr_blue" translate="no"><abbr title="HD 720p (1280×720)">HD 720</abbr></span> </div>
+</div><div class="item-poster__title ws-nowrap"> Странни Неща </div><div class="like-dislike-row"><div class="likes"><span class="fal fa-thumbs-up" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 21H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3v11z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 9l2-6c.3-1 1.7-1 2 0l1 4h4c1.1 0 2 .9 2 2 0 .3-.1.7-.2 1l-2 7a2 2 0 0 1-2 1H9.5A2.5 2.5 0 0 1 7 15.5v-4A2.5 2.5 0 0 1 9.5 9H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="like-text"><span data-likes-id="12979">0</span></span></div><div class="vote-count"><span data-vote-num-id="12979">0</span></div><div class="dislikes"><span class="fal fa-thumbs-down" aria-hidden="true" role="presentation"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M7 3H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3V3z" stroke="currentColor" fill="none" stroke-linejoin="round"/><path d="M10 15l2 6c.3 1 1.7 1 2 0l1-4h4a2 2 0 0 0 2-2c0-.3-.1-.7-.2-1l-2-7a2 2 0 0 0-2-1H9.5A2.5 2.5 0 0 0 7 8.5v4A2.5 2.5 0 0 0 9.5 15H10z" stroke="currentColor" stroke-linejoin="round" fill="none"/></svg></span><span class="dislike-text"><span data-dislikes-id="12979">0</span></span></div> </div></a>
+
+
+
+
+</div></section>
+				  
+			  
+            
+			  
+			  
+			  
+			
+
+
+
+
+<div class="genre-seo-block">
+  
+  
+</div>
+
+			  
+		  </main>
+        </div>
+         
+      </div>
+    </div>
+    
+	
+	<footer class="footer d-flex ai-center vw100">
+	  <ul class="footer__menu flex-grow-1 d-flex"> <li>FilmiFen.com™ 2012-2026</li>
+		
+		<li><a href="/?do=feedback">Връзка с нас </a></li>
+		
+	  </ul>
+	</footer>
+
+  </div>
+  <!-- END WRAPPER-MAIN --> 
+</div>
+<!-- END WRAPPER -->
+
+
+
+
+
+<link rel="preload" href="/templates/filmi/lazydev/dle_filter/assets/dle_filter.css?v=2.7.11" as="style" onload="this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/templates/filmi/lazydev/dle_filter/assets/dle_filter.css?v=2.7.11"></noscript>
+<script src="/engine/lazydev/dle_filter/lib/dle_filter.js.php?v=2.7.11" defer></script> 
+<script src="/templates/filmi/lazydev/dle_filter/assets/dle_filter.js?v=2.7.11" defer></script>
+<script src="/templates/filmi/js/filter.js?v=2.7.11" defer></script>
+
+
+	
+	
+	
+
+<script src="/public/js/jquery3.js?v=e8fc9"></script>
+<script src="/public/js/jqueryui.js?v=e8fc9" defer></script>
+<script src="/public/js/dle_js.js?v=e8fc9" defer></script>
+<script src="/public/js/lazyload.js?v=e8fc9" defer></script><script>
+<!--
+var dle_root       = '/';
+var dle_admin      = '';
+var dle_login_hash = '68ca465d46d652c55ed39384d0e0467a130c5eb3';
+var dle_group      = 5;
+var dle_skin       = 'filmi';
+var dle_wysiwyg    = 0;
+var dle_pm_wysiwyg = 1;
+var dle_min_search = '2';
+var dle_act_lang   = ["Потвърди", "Отказ", "Вмъкни", "Отказ", "Запази", "Изтрий", "Зареждане. Моля, изчакайте...", "Копирай", "Копирано!"];
+var menu_short     = 'Бързо редактиране';
+var menu_full      = 'Пълно редактиране';
+var menu_profile   = 'Преглед на профила';
+var menu_send      = 'Изпрати съобщение';
+var menu_uedit     = 'Админцентър';
+var dle_info       = 'Информация';
+var dle_confirm    = 'Потвърждение';
+var dle_prompt     = 'Въвеждане на информация';
+var dle_req_field  = ["Попълнете полето с име", "Попълнете полето със съобщение", "Попълнете полето с тема на съобщението"];
+var dle_del_agree  = 'Наистина ли искате да изтриете? Това действие не може да бъде отменено.';
+var dle_spam_agree = 'Наистина ли искате да отбележите потребителя като спамер? Това ще доведе до изтриване на всички негови коментари.';
+var dle_c_title    = 'Изпращане на жалба';
+var dle_complaint  = 'Посочете текста на вашата жалба до администрацията:';
+var dle_mail       = 'Вашият e-mail:';
+var dle_big_text   = 'Избрана е твърде голяма част от текста.';
+var dle_orfo_title = 'Посочете коментар за администрацията към намерената грешка на страницата:';
+var dle_p_send     = 'Изпрати';
+var dle_p_send_ok  = 'Уведомлението е изпратено успешно';
+var dle_save_ok    = 'Промените са успешно запазени. Да се обнови ли страницата?';
+var dle_reply_title= 'Отговор на коментар';
+var dle_tree_comm  = '0';
+var dle_del_news   = 'Изтрий статията';
+var dle_sub_agree  = 'Наистина ли искате да се абонирате за коментарите към тази публикация?';
+var dle_unsub_agree  = 'Наистина ли искате да се отпишете от коментарите към тази публикация?';
+var dle_captcha_type  = '4';
+var dle_allow_edit_users  = '0';
+var dle_link_copied  = 'Линкът е копиран в клипборда';
+var DLEPlayerLang     = {play: 'Възпроизвеждане',pause: 'Пауза',mute: 'Изключи звука', unmute: 'Включи звука', settings: 'Настройки', enterFullscreen: 'На цял екран', exitFullscreen: 'Изключи режима на цял екран', speed: 'Скорост', normal: 'Нормална', quality: 'Качество', pip: 'Режим PiP', volume: 'Сила на звука', playlist: 'Плейлист', subtitles: 'Субтитри',auto: 'Автоматично',off: 'Изкл.', audio: 'Аудио', prevVideo: 'Предишно видео', nextVideo: 'Следващо видео', prevAudio: 'Предишен запис', nextAudio: 'Следващ запис'};
+var DLEGalleryLang    = {CLOSE: 'Затвори (Esc)', NEXT: 'Следващо изображение', PREV: 'Предишно изображение', ERROR: 'Внимание! Открита е грешка', IMAGE_ERROR: 'Неуспешно зареждане на изображението', TOGGLE_AUTOPLAY: 'Преглед на слайдшоу', TOGGLE_SLIDESHOW: 'Преглед на слайдшоу', TOGGLE_FULLSCREEN: 'Режим на цял екран', TOGGLE_THUMBS: 'Покажи / скрий миниатюрите', TOGGLE_FULL: 'Увеличи / намали', ITERATEZOOM: 'Увеличи / намали', DOWNLOAD: 'Свали изображението' };
+var DLEGalleryMode    = 0;
+var DLELazyMode       = 0;
+var allow_dle_delete_news   = false;
+
+//-->
+</script><script>
+let urlFilter = 0;
+let dleFilterJSData = null;
+let dleFilterId = 1;
+</script>
+
+
+	
+<script src="/templates/filmi/js/srch-all.js?v=2.7.11" defer></script>
+
+
+<div class="sr-only"> <div id="histats_counter"></div> <script>var _Hasync=_Hasync||[];_Hasync.push(["Histats.start","1,4433330,4,4007,112,61,00010000"]);_Hasync.push(["Histats.fasi","1"]);_Hasync.push(["Histats.track_hits",""]);(function(){var hs=document.createElement("script");hs.type="text/javascript";hs.async=true;hs.src="//s10.histats.com/js15_as.js";(document.getElementsByTagName("head")[0]||document.getElementsByTagName("body")[0]).appendChild(hs)})();document.addEventListener("DOMContentLoaded",()=>{const o=new MutationObserver(()=>{const e=document.querySelector('a[href*="histats.com"]');if(e){e.setAttribute("title","info");o.disconnect()}});o.observe(document.body,{childList:true,subtree:true})});</script></div>
+
+
+	
+
+<script>window.addEventListener("load", function () {setTimeout(function () {var s = document.createElement("script"); s.src = "//ds.ossetbulimus.com/rRzupbdxfmC4WUCTW/115777"; s.async = true; s.type = "text/javascript"; s.setAttribute("data-cfasync", "false");
+        document.body.appendChild(s); }, 3000); });</script>
+	
+
+<script>(function(s){s.dataset.zone='11774201',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
+
+
+<script data-cfasync="false" src="https://aarems.org/1/25e3d64de76e14602c69e78dc9cbba67"></script>
+
+	
+
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65a25f75bd7d0e2',t:'MTc5NjU0ODEzMA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65a25f75bd7d0e2',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

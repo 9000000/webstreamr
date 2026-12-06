@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+
+
+<html lang="bg-BG">
+<head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>(()=>{class RocketLazyLoadScripts{constructor(){this.v="2.0.5",this.userEvents=["keydown","keyup","mousedown","mouseup","mousemove","mouseover","mouseout","touchmove","touchstart","touchend","touchcancel","wheel","click","dblclick","input"],this.attributeEvents=["onblur","onclick","oncontextmenu","ondblclick","onfocus","onmousedown","onmouseenter","onmouseleave","onmousemove","onmouseout","onmouseover","onmouseup","onmousewheel","onscroll","onsubmit"]}async t(){this.i(),this.o(),/iP(ad|hone)/.test(navigator.userAgent)&&this.h(),this.u(),this.l(this),this.m(),this.k(this),this.p(this),this._(),await Promise.all([this.R(),this.L()]),this.lastBreath=Date.now(),this.S(this),this.P(),this.D(),this.O(),this.M(),await this.C(this.delayedScripts.normal),await this.C(this.delayedScripts.defer),await this.C(this.delayedScripts.async),await this.T(),await this.F(),await this.j(),await this.A(),window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.lastTouchEnd&&await new Promise(t=>setTimeout(t,500-Date.now()+this.lastTouchEnd)),this.I(),this.H(),this.U(),this.W()}i(){this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))},{isRocket:!0})}o(){window.addEventListener("pageshow",t=>{this.persisted=t.persisted,this.realWindowLoadedFired=!0},{isRocket:!0}),window.addEventListener("pagehide",()=>{this.onFirstUserAction=null},{isRocket:!0})}h(){let t;function e(e){t=e}window.addEventListener("touchstart",e,{isRocket:!0}),window.addEventListener("touchend",function i(o){o.changedTouches[0]&&t.changedTouches[0]&&Math.abs(o.changedTouches[0].pageX-t.changedTouches[0].pageX)<10&&Math.abs(o.changedTouches[0].pageY-t.changedTouches[0].pageY)<10&&o.timeStamp-t.timeStamp<200&&(window.removeEventListener("touchstart",e,{isRocket:!0}),window.removeEventListener("touchend",i,{isRocket:!0}),"INPUT"===o.target.tagName&&"text"===o.target.type||(o.target.dispatchEvent(new TouchEvent("touchend",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new MouseEvent("mouseover",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new PointerEvent("click",{target:o.target,bubbles:!0,cancelable:!0,detail:1,clientX:o.changedTouches[0].clientX,clientY:o.changedTouches[0].clientY})),event.preventDefault()))},{isRocket:!0})}q(t){this.userActionTriggered||("mousemove"!==t.type||this.firstMousemoveIgnored?"keyup"===t.type||"mouseover"===t.type||"mouseout"===t.type||(this.userActionTriggered=!0,this.onFirstUserAction&&this.onFirstUserAction()):this.firstMousemoveIgnored=!0),"click"===t.type&&t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),"touchstart"===this.lastEvent&&"touchend"===t.type&&(this.lastTouchEnd=Date.now()),"click"===t.type&&(this.lastTouchEnd=0),this.lastEvent=t.type,t.composedPath&&t.composedPath()[0].getRootNode()instanceof ShadowRoot&&(t.rocketTarget=t.composedPath()[0]),this.savedUserEvents.push(t)}u(){this.savedUserEvents=[],this.userEventHandler=this.q.bind(this),this.userEvents.forEach(t=>window.addEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.addEventListener("visibilitychange",this.userEventHandler,{isRocket:!0})}U(){this.userEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.removeEventListener("visibilitychange",this.userEventHandler,{isRocket:!0}),this.savedUserEvents.forEach(t=>{(t.rocketTarget||t.target).dispatchEvent(new window[t.constructor.name](t.type,t))})}m(){const t="return false",e=Array.from(this.attributeEvents,t=>"data-rocket-"+t),i="["+this.attributeEvents.join("],[")+"]",o="[data-rocket-"+this.attributeEvents.join("],[data-rocket-")+"]",s=(e,i,o)=>{o&&o!==t&&(e.setAttribute("data-rocket-"+i,o),e["rocket"+i]=new Function("event",o),e.setAttribute(i,t))};new MutationObserver(t=>{for(const n of t)"attributes"===n.type&&(n.attributeName.startsWith("data-rocket-")||this.everythingLoaded?n.attributeName.startsWith("data-rocket-")&&this.everythingLoaded&&this.N(n.target,n.attributeName.substring(12)):s(n.target,n.attributeName,n.target.getAttribute(n.attributeName))),"childList"===n.type&&n.addedNodes.forEach(t=>{if(t.nodeType===Node.ELEMENT_NODE)if(this.everythingLoaded)for(const i of[t,...t.querySelectorAll(o)])for(const t of i.getAttributeNames())e.includes(t)&&this.N(i,t.substring(12));else for(const e of[t,...t.querySelectorAll(i)])for(const t of e.getAttributeNames())this.attributeEvents.includes(t)&&s(e,t,e.getAttribute(t))})}).observe(document,{subtree:!0,childList:!0,attributeFilter:[...this.attributeEvents,...e]})}I(){this.attributeEvents.forEach(t=>{document.querySelectorAll("[data-rocket-"+t+"]").forEach(e=>{this.N(e,t)})})}N(t,e){const i=t.getAttribute("data-rocket-"+e);i&&(t.setAttribute(e,i),t.removeAttribute("data-rocket-"+e))}k(t){Object.defineProperty(HTMLElement.prototype,"onclick",{get(){return this.rocketonclick||null},set(e){this.rocketonclick=e,this.setAttribute(t.everythingLoaded?"onclick":"data-rocket-onclick","this.rocketonclick(event)")}})}S(t){function e(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o,set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}e(document,"onreadystatechange"),e(window,"onload"),e(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}l(t){this.originalAddEventListener=EventTarget.prototype.addEventListener,this.originalRemoveEventListener=EventTarget.prototype.removeEventListener,this.savedEventListeners=[],EventTarget.prototype.addEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalAddEventListener.call(this,e,i,o):(t.savedEventListeners.push({target:this,remove:!1,type:e,func:i,options:o}),"mouseenter"!==e&&"mouseleave"!==e||t.originalAddEventListener.call(this,e,t.savedUserEvents.push,o))},EventTarget.prototype.removeEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalRemoveEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!0,type:e,func:i,options:o})}}J(t,e){this.savedEventListeners=this.savedEventListeners.filter(i=>{let o=i.type,s=i.target||window;return e!==o||t!==s||(this.B(o,s)&&(i.type="rocket-"+o),this.$(i),!1)})}H(){EventTarget.prototype.addEventListener=this.originalAddEventListener,EventTarget.prototype.removeEventListener=this.originalRemoveEventListener,this.savedEventListeners.forEach(t=>this.$(t))}$(t){t.remove?this.originalRemoveEventListener.call(t.target,t.type,t.func,t.options):this.originalAddEventListener.call(t.target,t.type,t.func,t.options)}p(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map(t=>"load"===t||t.startsWith("load.")?"rocket-jquery-load":t).join(" ")}function o(o){function s(e){const s=o.fn[e];o.fn[e]=o.fn.init.prototype[e]=function(){return this[0]===window&&t.userActionTriggered&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e})),s.apply(this,arguments),this}}if(o&&o.fn&&!t.allJQueries.includes(o)){const e={DOMContentLoaded:[],"rocket-DOMContentLoaded":[]};for(const t in e)document.addEventListener(t,()=>{e[t].forEach(t=>t())},{isRocket:!0});o.fn.ready=o.fn.init.prototype.ready=function(i){function s(){parseInt(o.fn.jquery)>2?setTimeout(()=>i.bind(document)(o)):i.bind(document)(o)}return"function"==typeof i&&(t.realDomReadyFired?!t.userActionTriggered||t.fauxDomReadyFired?s():e["rocket-DOMContentLoaded"].push(s):e.DOMContentLoaded.push(s)),this},s("on"),s("one"),s("off"),t.allJQueries.push(o)}e=o}t.allJQueries=[],o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}P(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript,o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async R(){return new Promise(t=>{this.userActionTriggered?t():this.onFirstUserAction=t})}async L(){return new Promise(t=>{document.addEventListener("DOMContentLoaded",()=>{this.realDomReadyFired=!0,t()},{isRocket:!0})})}async j(){return this.realWindowLoadedFired?Promise.resolve():new Promise(t=>{window.addEventListener("load",t,{isRocket:!0})})}M(){this.pendingScripts=[];this.scriptsMutationObserver=new MutationObserver(t=>{for(const e of t)e.addedNodes.forEach(t=>{"SCRIPT"!==t.tagName||!t.src||t.noModule||t.isWPRocket||this.pendingScripts.push({script:t,promise:new Promise(e=>{const i=()=>{const i=this.pendingScripts.findIndex(e=>e.script===t);i>=0&&this.pendingScripts.splice(i,1),e()};t.addEventListener("load",i,{isRocket:!0}),t.addEventListener("error",i,{isRocket:!0}),setTimeout(i,1e3)})})})}),this.scriptsMutationObserver.observe(document,{childList:!0,subtree:!0})}async F(){await this.X(),this.pendingScripts.length?(await this.pendingScripts[0].promise,await this.F()):this.scriptsMutationObserver.disconnect()}D(){this.delayedScripts={normal:[],async:[],defer:[]},document.querySelectorAll("script[type$=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _(){await this.L();let t=[];document.querySelectorAll("script[type$=rocketlazyloadscript][data-rocket-src]").forEach(e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){i.startsWith("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this.Y(t,"preconnect")}async G(t){if(await this.K(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise(e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.includes("Firefox/")||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))}),t.text&&(i.text=t.text),t.nonce&&(i.nonce=t.nonce),i.hasAttribute("src")?(i.addEventListener("load",o,{isRocket:!0}),i.addEventListener("error",()=>{i.setAttribute("data-rocket-status","failed-network"),e()},{isRocket:!0}),setTimeout(()=>{i.isConnected||e()},1)):(i.text=t.text,o()),i.isWPRocket=!0,t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o,{isRocket:!0}),t.addEventListener("error",i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: CSP fallback activated"),t.removeAttribute("src"),this.G(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())},{isRocket:!0}),s?(t.fetchPriority="high",t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}});t.setAttribute("data-rocket-status","skipped")}async C(t){const e=t.shift();return e?(e.isConnected&&await this.G(e),this.C(t)):Promise.resolve()}O(){this.Y([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}Y(t,e){this.trash=this.trash||[];let i=!0;var o=document.createDocumentFragment();t.forEach(t=>{const s=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(s&&!s.startsWith("data:")){const n=document.createElement("link");n.href=s,n.rel=e,"preconnect"!==e&&(n.as="script",n.fetchPriority=i?"high":"low"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),t.nonce&&(n.nonce=t.nonce),o.appendChild(n),this.trash.push(n),i=!1}}),document.head.appendChild(o)}W(){this.trash.forEach(t=>t.remove())}async T(){try{document.readyState="interactive"}catch(t){}this.fauxDomReadyFired=!0;try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(document,"DOMContentLoaded"),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.K(),this.J(window,"DOMContentLoaded"),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}catch(t){console.error(t)}}async A(){try{document.readyState="complete"}catch(t){}try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(window,"load"),window.dispatchEvent(new Event("rocket-load")),await this.K(),window.rocketonload&&window.rocketonload(),await this.K(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this.K(),this.J(window,"pageshow");const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.K(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}catch(t){console.error(t)}}async K(){Date.now()-this.lastBreath>45&&(await this.X(),this.lastBreath=Date.now())}async X(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}B(t,e=window){return e===document&&"readystatechange"===t||(e===document&&"DOMContentLoaded"===t||(e===window&&"DOMContentLoaded"===t||(e===window&&"load"===t||e===window&&"pageshow"===t)))}static run(){(new RocketLazyLoadScripts).t()}}RocketLazyLoadScripts.run()})();
+</script>
+
+<meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0' name='viewport' />
+<link rel="profile" href="https://gmpg.org/xfn/11">
+<link rel="icon" href="
+https://www.filmi2k.com/wp-content/uploads/2018/05/favicon.ico">
+
+
+
+
+<style>
+	.post-thumbnail {
+		padding-bottom: 56.25%;
+	}
+	.post-thumbnail video,
+	.post-thumbnail img {
+		object-fit: contain;
+	}
+
+	.video-debounce-bar {
+		background: #09ABBA!important;
+	}
+
+			@import url(https://fonts.googleapis.com/css?family=Open+Sans);
+			
+			button,
+		.button,
+		input[type="button"],
+		input[type="reset"],
+		input[type="submit"],
+		.label,
+		.label:visited,
+		.pagination ul li a,
+		.widget_categories ul li a,
+		.comment-reply-link,
+		a.tag-cloud-link,
+		.template-actors li a {
+			background: -moz-linear-gradient(top, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%); /* FF3.6-15 */
+			background: -webkit-linear-gradient(top, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0) 70%); /* Chrome10-25,Safari5.1-6 */
+			background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0) 70%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+			filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a62b2b2b', endColorstr='#00000000',GradientType=0 ); /* IE6-9 */
+			-moz-box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.12);
+			-webkit-box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.12);
+			-o-box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.12);
+			box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.12);
+		}
+		input[type="text"],
+		input[type="email"],
+		input[type="url"],
+		input[type="password"],
+		input[type="search"],
+		input[type="number"],
+		input[type="tel"],
+		input[type="range"],
+		input[type="date"],
+		input[type="month"],
+		input[type="week"],
+		input[type="time"],
+		input[type="datetime"],
+		input[type="datetime-local"],
+		input[type="color"],
+		select,
+		textarea,
+		.wp-editor-container {
+			-moz-box-shadow: 0 0 1px rgba(255, 255, 255, 0.3), 0 0 5px black inset;
+			-webkit-box-shadow: 0 0 1px rgba(255, 255, 255, 0.3), 0 0 5px black inset;
+			-o-box-shadow: 0 0 1px rgba(255, 255, 255, 0.3), 0 0 5px black inset;
+			box-shadow: 0 0 1px rgba(255, 255, 255, 0.3), 0 0 5px black inset;
+		}
+		#site-navigation {
+			background: #222222;
+			background: -moz-linear-gradient(top, #222222 0%, #333333 50%, #222222 51%, #151515 100%);
+			background: -webkit-linear-gradient(top, #222222 0%,#333333 50%,#222222 51%,#151515 100%);
+			background: linear-gradient(to bottom, #222222 0%,#333333 50%,#222222 51%,#151515 100%);
+			filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#222222', endColorstr='#151515',GradientType=0 );
+			-moz-box-shadow: 0 6px 6px 0 rgba(0, 0, 0, 0.12);
+			-webkit-box-shadow: 0 6px 6px 0 rgba(0, 0, 0, 0.12);
+			-o-box-shadow: 0 6px 6px 0 rgba(0, 0, 0, 0.12);
+			box-shadow: 0 6px 6px 0 rgba(0, 0, 0, 0.12);
+		}
+		#site-navigation > ul > li:hover > a,
+		#site-navigation ul li.current-menu-item a {
+			background: -moz-linear-gradient(top, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%);
+			background: -webkit-linear-gradient(top, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0) 70%);
+			background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0) 70%);
+			filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a62b2b2b', endColorstr='#00000000',GradientType=0 );
+			-moz-box-shadow: inset 0px 0px 2px 0px #000000;
+			-webkit-box-shadow: inset 0px 0px 2px 0px #000000;
+			-o-box-shadow: inset 0px 0px 2px 0px #000000;
+			box-shadow: inset 0px 0px 2px 0px #000000;
+			filter:progid:DXImageTransform.Microsoft.Shadow(color=#000000, Direction=NaN, Strength=2);
+		}
+		.rating-bar,
+		.categories-list .thumb-block .entry-header,
+		.actors-list .thumb-block .entry-header,
+		#filters .filters-select,
+		#filters .filters-options {
+			background: -moz-linear-gradient(top, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%); /* FF3.6-15 */
+			background: -webkit-linear-gradient(top, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0) 70%); /* Chrome10-25,Safari5.1-6 */
+			background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0) 70%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+			-moz-box-shadow: inset 0px 0px 2px 0px #000000;
+			-webkit-box-shadow: inset 0px 0px 2px 0px #000000;
+			-o-box-shadow: inset 0px 0px 2px 0px #000000;
+			box-shadow: inset 0px 0px 2px 0px #000000;
+			filter:progid:DXImageTransform.Microsoft.Shadow(color=#000000, Direction=NaN, Strength=2);
+		}
+		.breadcrumbs-area {
+			background: -moz-linear-gradient(top, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%); /* FF3.6-15 */
+			background: -webkit-linear-gradient(top, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0) 70%); /* Chrome10-25,Safari5.1-6 */
+			background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0) 70%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+		}
+	
+	.site-title a {
+		font-family: Open Sans;
+		font-size: 36px;
+	}
+	.site-branding .logo img {
+		max-width: 300px;
+		max-height: 120px;
+		margin-top: 0px;
+		margin-left: 0px;
+	}
+	a,
+	.site-title a i,
+	.thumb-block:hover .rating-bar i,
+	.categories-list .thumb-block:hover .entry-header .cat-title:before,
+	.required,
+	.like #more:hover i,
+	.dislike #less:hover i,
+	.top-bar i:hover,
+	.main-navigation .menu-item-has-children > a:after,
+	.menu-toggle i,
+	.main-navigation.toggled li:hover > a,
+	.main-navigation.toggled li.focus > a,
+	.main-navigation.toggled li.current_page_item > a,
+	.main-navigation.toggled li.current-menu-item > a,
+	#filters .filters-select:after,
+	.morelink i,
+	.top-bar .membership a i,
+	.thumb-block:hover .photos-count i {
+		color: #09ABBA;
+	}
+	button,
+	.button,
+	input[type="button"],
+	input[type="reset"],
+	input[type="submit"],
+	.label,
+	.pagination ul li a.current,
+	.pagination ul li a:hover,
+	body #filters .label.secondary.active,
+	.label.secondary:hover,
+	.main-navigation li:hover > a,
+	.main-navigation li.focus > a,
+	.main-navigation li.current_page_item > a,
+	.main-navigation li.current-menu-item > a,
+	.widget_categories ul li a:hover,
+	.comment-reply-link,
+	a.tag-cloud-link:hover,
+	.template-actors li a:hover {
+		border-color: #09ABBA!important;
+		background-color: #09ABBA!important;
+	}
+	.rating-bar-meter,
+	.vjs-play-progress,
+	#filters .filters-options span:hover,
+	.bx-wrapper .bx-controls-direction a,
+	.top-bar .social-share a:hover,
+	.thumb-block:hover span.hd-video,
+	.featured-carousel .slide a:hover span.hd-video,
+	.appContainer .ctaButton {
+		background-color: #09ABBA!important;
+	}
+	#video-tabs button.tab-link.active,
+	.title-block,
+	.widget-title,
+	.page-title,
+	.page .entry-title,
+	.comments-title,
+	.comment-reply-title,
+	.morelink:hover {
+		border-color: #09ABBA!important;
+	}
+
+	/* Small desktops ----------- */
+	@media only screen  and (min-width : 64.001em) and (max-width : 84em) {
+		#main .thumb-block {
+			width: 20%!important;
+		}
+	}
+
+	/* Desktops and laptops ----------- */
+	@media only screen  and (min-width : 84.001em) {
+		#main .thumb-block {
+			width: 20%!important;
+		}
+	}
+
+</style>
+
+
+
+
+
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	
+	<title>Stranger Things S01E02 / Странни Неща S01E02 | Гледай филми онлайн | FILMI2K.COM</title>
+<link data-rocket-prefetch href="https://connect.facebook.net" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://aarems.org" rel="dns-prefetch"><link rel="preload" data-rocket-preload as="image" href="https://www.filmi2k.com/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" fetchpriority="high">
+	<meta name="description" content="Вторият епизод на &quot;Странни Неща&quot; ни кара да се потопим още по-дълбоко в мистерията, обгърнала град Хокинс. След шокиращото изчезване на Уил, момчетата -" />
+	<link rel="canonical" href="https://www.filmi2k.com/stranger-things-s01e02-stranni-neshta-s01e02/" />
+	<meta property="og:locale" content="bg_BG" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Stranger Things S01E02 / Странни Неща S01E02 | Гледай филми онлайн | FILMI2K.COM" />
+	<meta property="og:description" content="Вторият епизод на &quot;Странни Неща&quot; ни кара да се потопим още по-дълбоко в мистерията, обгърнала град Хокинс. След шокиращото изчезване на Уил, момчетата -" />
+	<meta property="og:url" content="https://www.filmi2k.com/stranger-things-s01e02-stranni-neshta-s01e02/" />
+	<meta property="og:site_name" content="FILMI2K.COM" />
+	<meta property="og:image" content="https://www.filmi2k.com/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" />
+	<meta name="author" content="ivo" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:image" content="https://www.filmi2k.com/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/www.filmi2k.com\/stranger-things-s01e02-stranni-neshta-s01e02\/#article","isPartOf":{"@id":"https:\/\/www.filmi2k.com\/stranger-things-s01e02-stranni-neshta-s01e02\/"},"headline":"Stranger Things S01E02 \/ Странни Неща S01E02","mainEntityOfPage":{"@id":"https:\/\/www.filmi2k.com\/stranger-things-s01e02-stranni-neshta-s01e02\/"},"wordCount":206,"publisher":{"@id":"https:\/\/www.filmi2k.com\/#organization"},"keywords":["Странни Неща S01E02","Stranger Things S01E02"],"articleSection":["Stranger Things Season 1 \/ Странни Неща Сезон 1"],"inLanguage":"bg-BG","image":"https:\/\/www.filmi2k.com\/wp-content\/uploads\/2019\/12\/Stranger-Things-Season-1.jpg"},{"@type":"WebPage","@id":"https:\/\/www.filmi2k.com\/stranger-things-s01e02-stranni-neshta-s01e02\/","url":"https:\/\/www.filmi2k.com\/stranger-things-s01e02-stranni-neshta-s01e02\/","name":"Stranger Things S01E02 \/ Странни Неща S01E02 | Гледай филми онлайн | FILMI2K.COM","isPartOf":{"@id":"https:\/\/www.filmi2k.com\/#website"},"description":"Вторият епизод на \"Странни Неща\" ни кара да се потопим още по-дълбоко в мистерията, обгърнала град Хокинс. След шокиращото изчезване на Уил, момчетата -","breadcrumb":{"@id":"https:\/\/www.filmi2k.com\/stranger-things-s01e02-stranni-neshta-s01e02\/#breadcrumb"},"inLanguage":"bg-BG","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.filmi2k.com\/stranger-things-s01e02-stranni-neshta-s01e02\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/www.filmi2k.com\/stranger-things-s01e02-stranni-neshta-s01e02\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Начало","item":"https:\/\/www.filmi2k.com\/"},{"@type":"ListItem","position":2,"name":"Stranger Things S01E02 \/ Странни Неща S01E02"}]},{"@type":"WebSite","@id":"https:\/\/www.filmi2k.com\/#website","url":"https:\/\/www.filmi2k.com\/","name":"FILMI2K.COM","description":"Гледай филми онлайн","publisher":{"@id":"https:\/\/www.filmi2k.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.filmi2k.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"bg-BG"},{"@type":"Organization","@id":"https:\/\/www.filmi2k.com\/#organization","name":"filmi2k.com","url":"https:\/\/www.filmi2k.com\/","logo":{"@type":"ImageObject","inLanguage":"bg-BG","@id":"https:\/\/www.filmi2k.com\/#\/schema\/logo\/image\/","url":"https:\/\/www.filmi2k.com\/wp-content\/uploads\/2015\/01\/logo.png","contentUrl":"https:\/\/www.filmi2k.com\/wp-content\/uploads\/2015\/01\/logo.png","width":135,"height":60,"caption":"filmi2k.com"},"image":{"@id":"https:\/\/www.filmi2k.com\/#\/schema\/logo\/image\/"}},{"@type":"VideoObject","@id":"https:\/\/www.filmi2k.com\/stranger-things-s01e02-stranni-neshta-s01e02\/#video","name":"Stranger Things S01E02 \/ Странни Неща S01E02","description":"Вторият епизод на &#8222;Странни Неща&#8220; ни кара да се потопим още по-дълбоко в мистерията, обгърнала град Хокинс. След шокиращото изчезване на Уил, момчетата &#8211; Майк, Дъстин и Лукас &#8211; се борят да се справят с мъката и объркването. Те са…","uploadDate":"2019-12-20T11:10:57+00:00","thumbnailUrl":"https:\/\/www.filmi2k.com\/wp-content\/uploads\/2019\/12\/Stranger-Things-Season-1.jpg","duration":"PT52M"}]}</script>
+	
+
+
+<link rel='dns-prefetch' href='//www.filmi2k.com' />
+<link rel='dns-prefetch' href='//vjs.zencdn.net' />
+<link rel='dns-prefetch' href='//unpkg.com' />
+
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.filmi2k.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.filmi2k.com%2Fstranger-things-s01e02-stranni-neshta-s01e02%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.filmi2k.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.filmi2k.com%2Fstranger-things-s01e02-stranni-neshta-s01e02%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link data-minify="1" rel='stylesheet' id='rt-autocomplete-css' href='https://www.filmi2k.com/wp-content/cache/min/1/wp-content/rt-autocomplete/autocomplete.css?ver=1796326211' media='all' />
+<link data-minify="1" rel='stylesheet' id='wpst-font-awesome-css' href='https://www.filmi2k.com/wp-content/cache/min/1/wp-content/themes/retrotube/assets/stylesheets/font-awesome/css/font-awesome.min.css?ver=1796326211' media='all' />
+<link data-minify="1" rel='stylesheet' id='wpst-videojs-style-css' href='https://www.filmi2k.com/wp-content/cache/min/1/7.8.4/video-js.css?ver=1796326211' media='all' />
+<link data-minify="1" rel='stylesheet' id='wpst-style-css' href='https://www.filmi2k.com/wp-content/cache/min/1/wp-content/themes/retrotube/style.css?ver=1796326211' media='all' />
+<link data-minify="1" rel='stylesheet' id='rt-favorites-css' href='https://www.filmi2k.com/wp-content/cache/min/1/wp-content/themes/retrotube/assets/stylesheets/favorites.css?ver=1796326211' media='all' />
+<style id="rt-favorites-inline-css">
+:root{--rt-fav-accent:#09ABBA;}
+/*# sourceURL=rt-favorites-inline-css */
+</style>
+<script type="text/rocketlazyloadscript" id="jquery-core-js" data-rocket-src="https://www.filmi2k.com/wp-includes/js/jquery/jquery.min.js"></script>
+<script type="text/rocketlazyloadscript" id="jquery-migrate-js" data-rocket-src="https://www.filmi2k.com/wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<link rel="https://api.w.org/" href="https://www.filmi2k.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.filmi2k.com/wp-json/wp/v2/posts/37148" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.filmi2k.com/xmlrpc.php?rsd" />
+<link rel='shortlink' href='https://www.filmi2k.com/?p=37148' />
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript><meta name="generator" content="WP Rocket 3.24.3" data-wpr-features="wpr_delay_js wpr_minify_js wpr_lazyload_images wpr_lazyload_iframes wpr_preconnect_external_domains wpr_oci wpr_image_dimensions wpr_minify_css wpr_cdn wpr_desktop wpr_insights" /></head>
+
+<body
+class="wp-singular post-template-default single single-post postid-37148 single-format-video wp-embed-responsive wp-theme-retrotube custom-background">
+<div  id="page">
+	<a class="skip-link screen-reader-text" href="#content">Премини към съдържанието</a>
+
+	<header  id="masthead" class="site-header" role="banner">
+
+		
+		<div  class="site-branding row">
+			<div class="logo">
+															<p class="site-title"><a href="https://www.filmi2k.com/" rel="home">
+																								<i class="fa fa-play-circle"></i> 	FILMI2K.COM</a></p>
+										
+									<p class="site-description">
+											Гледай филми онлайн</p>
+							</div>
+							<div class="header-search ">
+	<form method="get" id="searchform" action="https://www.filmi2k.com/">        
+					<input class="input-group-field" value="Търсене..." name="s" id="s" onfocus="if (this.value == 'Търсене...') {this.value = '';}" onblur="if (this.value == '') {this.value = 'Търсене...';}" type="text" />
+				
+		<input class="button fa-input" type="submit" id="searchsubmit" value="&#xf002;" />        
+	</form>
+</div>								</div>
+
+		<nav id="site-navigation" class="main-navigation
+		" role="navigation">
+			<div id="head-mobile"></div>
+			<div class="button-nav"></div>
+			<ul id="menu-menu" class="row"><li id="menu-item-27013" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27013"><a href="/" title="Начална страница">Начало</a></li>
+<li id="menu-item-49432" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-49432"><a href="/tag/filmi-bg-audio/" title="Филми с БГ Аудио">БГ АУДИО</a></li>
+<li id="menu-item-15" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-15"><a href="https://www.filmi2k.com/category/filmi-ekshan/" title="Екшън филми">Екшън</a></li>
+<li id="menu-item-16" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-16"><a href="https://www.filmi2k.com/category/komediya-filmi/" title="Комедия , Романтичен филми">Комедия</a></li>
+<li id="menu-item-17" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-17"><a href="https://www.filmi2k.com/category/filmi-fantastika/" title="Фантастика филми">Фантастика</a></li>
+<li id="menu-item-18" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-18"><a href="https://www.filmi2k.com/category/filmi-ujasi/" title="Филми Ужаси">Ужаси</a></li>
+<li id="menu-item-19" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-19"><a href="https://www.filmi2k.com/category/filmi-priklyuchenski/" title="Приключенски филми">Приключенски</a></li>
+<li id="menu-item-21" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-21"><a href="https://www.filmi2k.com/category/filmi-drama/" title="Драма филми">Драма</a></li>
+<li id="menu-item-20" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-20"><a href="https://www.filmi2k.com/category/filmi-trilar/" title="Трилър филми">Трилър</a></li>
+<li id="menu-item-23" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-23"><a href="https://www.filmi2k.com/category/filmi-animatsiya/" title="Анимация филми">Анимация</a></li>
+<li id="menu-item-1259" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1259"><a href="https://www.filmi2k.com/category/filmi-western/" title="Уестърн филми">Уестърн</a></li>
+<li id="menu-item-4082" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4082"><a href="https://www.filmi2k.com/category/filmi-voenni/" title="Военни филми">Военни</a></li>
+<li id="menu-item-2369" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2369"><a href="https://www.filmi2k.com/category/indiiski-filmi/" title="Индийски филми">Индийски</a></li>
+<li id="menu-item-25217" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-25217"><a href="/tag/top-250-imdb-filmi/" title="Топ 250 IMDb филми">Топ IMDb</a></li>
+<li id="menu-item-23441" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23441"><a href="https://www.filmi2k.com/onlayn-seriali/">Сериали</a></li>
+</ul>		</nav>
+
+		<div  class="clear"></div>
+
+			</header>
+
+	
+	
+	<div  id="content" class="site-content row">
+	<div  id="primary" class="content-area ">
+		<main id="main" class="site-main " role="main">
+
+		
+<article id="post-37148" class="post-37148 post type-post status-publish format-video hentry category-stranger-things-season-1-stranni-neshta-sezon-1 tag-stranni-neshta-s01e02 tag-stranger-things-s01e02 post_format-post-format-video">
+	<header class="entry-header">
+
+		
+		<div class="video-player">
+	<meta itemprop="name" content="Stranger Things S01E02 / Странни Неща S01E02" /><meta itemprop="description" content="Вторият епизод на &quot;Странни Неща&quot; ни кара да се потопим още по-дълбоко в мистерията, обгърнала град Хокинс. След шокиращото изчезване на Уил, момчетата - Майк, Дъстин и Лукас - се борят да се справят с мъката и объркването. Те са…" /><meta itemprop="duration" content="P0DT0H52M0S" /><meta itemprop="thumbnailUrl" content="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" /><div class="responsive-player"><script type="text/rocketlazyloadscript" data-rocket-type="text/javascript">
+var embedCode = '<div class="responsive-player"><iframe src="/?rtp=%3D0TPBFGMSh0Y6BneMZXTIRWeWdVW0JFWZdnVtxka5clY2VlMMZnRwEWWKx2UzklbhNnUIpVNRJDT" scrolling="no" frameborder="0" width="100%" height="100%" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe></div>'
+</script>
+<div id="videocontainer" class="responsive-player" style="cursor: pointer;" onclick="document.getElementById('videocontainer').innerHTML = embedCode;">
+<img fetchpriority="high" width="700" height="400" src="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;"/>
+<div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.2);"><svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="11" fill="rgba(0,0,0,0.7)" stroke="#09ABBA" stroke-width="2"/><path d="M10 8L16 12L10 16V8Z" fill="#09ABBA"/></svg></div>
+</div></div></div>
+                            		
+		
+		
+		
+		<div  class="title-block box-shadow">
+			<h1 class="entry-title">Stranger Things S01E02 / Странни Неща S01E02</h1>							<div id="rating">
+					<span id="video-rate"><span class="post-like"><a href="#" data-post_id="37148" data-post_like="like"><span class="like" title="Харесвам това"><span id="more"><i class="fa fa-thumbs-up"></i> <span class="grey-link">Харесвам</span></span></span></a>
+                <a href="#" data-post_id="37148" data-post_like="dislike">
+                        <span title="Не харесвам това" class="qtip dislike"><span id="less"><i class="fa fa-thumbs-down fa-flip-horizontal"></i></span></span>
+                </a></span></span>
+									</div>
+						<div id="video-tabs" class="tabs">
+				<button class="tab-link active about" data-tab-id="video-about"><i class="fa fa-info-circle"></i> За видеото</button>
+									<button class="tab-link share" data-tab-id="video-share"><i class="fa fa-share"></i> Сподели</button>
+							</div>
+		</div>
+
+		<div  class="clear"></div>
+
+	</header>
+
+	<div  class="entry-content">
+					<div id="rating-col">
+									<div id="video-views"><span>0</span> гледания</div>									<div class="rating-bar">
+						<div class="rating-bar-meter"></div>
+					</div>
+					<div class="rating-result">
+							<div class="percentage">0%</div>
+						<div class="likes">
+							<i class="fa fa-thumbs-up"></i> <span class="likes_count">0</span>
+							<i class="fa fa-thumbs-down fa-flip-horizontal"></i> <span class="dislikes_count">0</span>
+						</div>
+					</div>
+							</div>
+				<div class="tab-content">
+						<div id="video-about" class="width70">
+					<div class="video-description">
+													<div class="desc 
+							">
+								<p>Вторият епизод на &#8222;Странни Неща&#8220; ни кара да се потопим още по-дълбоко в мистерията, обгърнала град Хокинс. След шокиращото изчезване на Уил, момчетата &#8211; Майк, Дъстин и Лукас &#8211; се борят да се справят с мъката и объркването. Те са решени да открият своя приятел, но пътеката им е изпълнена с опасности и странни събития. Момчетата се натъкват на мистериозно момиче, облечено в болнична рокля, което не говори и не помни нищо. Те я кръщават &#8222;Единадесет&#8220; и се сприятеляват с нея, осъзнавайки, че тя притежава свръхестествени способности. Момчетата, заедно с Единадесет, разширяват търсенето си на Уил. Те откриват портал към друго измерение, скрит в гората, и осъзнават, че изчезването на Уил е свързано с нещо много по-голямо отколкото са си представяли. Докато се приближават до истината, момчетата се изправят пред все по-големи опасности. Те са преследвани от зловещи същества от другото измерение и от безскрупулни агенти на правителството, които крият тайната на лаборатория &#8222;Хокинс&#8220;.<br />
+Майката на Уил, Джойс, не губи надежда и е решена да открие сина си. Тя се обръща към шерифа на града, но не среща разбиране. Отново сама, тя се бори със собствените си страхове и съмнения, решена да стигне до истината, независимо от цената.</p>
+							</div>
+											</div>
+																									<div class="tags">
+						<div class="tags-list"><a href="https://www.filmi2k.com/category/stranger-things-season-1-stranni-neshta-sezon-1/" class="label" title="Stranger Things Season 1 / Странни Неща Сезон 1"><i class="fa fa-folder-open"></i>Stranger Things Season 1 / Странни Неща Сезон 1</a> <a href="https://www.filmi2k.com/tag/stranni-neshta-s01e02/" class="label" title="Странни Неща S01E02"><i class="fa fa-tag"></i>Странни Неща S01E02</a> <a href="https://www.filmi2k.com/tag/stranger-things-s01e02/" class="label" title="Stranger Things S01E02"><i class="fa fa-tag"></i>Stranger Things S01E02</a> </div>					</div>
+							</div>
+							<div id="video-share">
+	
+			<div id="fb-root"></div>
+		<script type="text/rocketlazyloadscript">(function(d, s, id) {
+		var js, fjs = d.getElementsByTagName(s)[0];
+		if (d.getElementById(id)) return;
+		js = d.createElement(s); js.id = id;
+		js.src = 'https://connect.facebook.net/fr_FR/sdk.js#xfbml=1&version=v2.12';
+		fjs.parentNode.insertBefore(js, fjs);
+		}(document, 'script', 'facebook-jssdk'));</script>
+		<a target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=https://www.filmi2k.com/stranger-things-s01e02-stranni-neshta-s01e02/&amp;src=sdkpreparse"><i id="facebook" class="fa fa-facebook"></i></a>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	</div>
+					</div>
+	</div>
+
+	<div  class="under-video-block">
+	<section id="widget_videos_block-4" class="widget widget_videos_block"><h2 class="widget-title">Подобни филми</h2>				<a class="more-videos label" href="https://www.filmi2k.com/?filter=related												"><i class="fa fa-plus"></i> <span>Още видеа</span></a>
+	<div class="videos-list">
+			
+<article data-video-id="video_1" data-main-thumb="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" class="loop-video thumb-block video-preview-item full-width post-37154 post type-post status-publish format-video hentry category-stranger-things-season-1-stranni-neshta-sezon-1 tag-stranni-neshta-s01e04 tag-stranger-things-s01e04 post_format-post-format-video" data-post-id="37154">
+	<a href="https://www.filmi2k.com/stranger-things-s01e04-stranni-neshta-s01e04/" title="Stranger Things S01E04 / Странни Неща S01E04">
+		<div class="post-thumbnail">
+			
+			<div class="post-thumbnail-container"><img class="video-main-thumb" width="300" height="168.75" src="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" alt="Stranger Things S01E04 / Странни Неща S01E04"></div>			<div class="video-overlay"></div>
+
+			<span class="hd-video">HD</span>			<span class="views"><i class="fa fa-eye"></i> 3K</span>					</div>
+
+		<div class="rating-bar"><div class="rating-bar-meter" style="width:100%"></div><i class="fa fa-thumbs-up" aria-hidden="true"></i><span>100%</span></div>
+		<header class="entry-header">
+			<span>Stranger Things S01E04 / Странни Неща S01E04</span>
+		</header>
+	</a>
+</article>
+
+<article data-video-id="video_2" data-main-thumb="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" class="loop-video thumb-block video-preview-item full-width post-37162 post type-post status-publish format-video hentry category-stranger-things-season-1-stranni-neshta-sezon-1 tag-stranni-neshta-s01e08 tag-stranger-things-s01e08 post_format-post-format-video" data-post-id="37162">
+	<a href="https://www.filmi2k.com/stranger-things-s01e08-stranni-neshta-s01e08/" title="Stranger Things S01E08 / Странни Неща S01E08">
+		<div class="post-thumbnail">
+			
+			<div class="post-thumbnail-container"><img class="video-main-thumb" width="300" height="168.75" src="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" alt="Stranger Things S01E08 / Странни Неща S01E08"></div>			<div class="video-overlay"></div>
+
+			<span class="hd-video">HD</span>			<span class="views"><i class="fa fa-eye"></i> 3K</span>					</div>
+
+		<div class="rating-bar"><div class="rating-bar-meter" style="width:98%"></div><i class="fa fa-thumbs-up" aria-hidden="true"></i><span>98%</span></div>
+		<header class="entry-header">
+			<span>Stranger Things S01E08 / Странни Неща S01E08</span>
+		</header>
+	</a>
+</article>
+
+<article data-video-id="video_3" data-main-thumb="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" class="loop-video thumb-block video-preview-item full-width post-37158 post type-post status-publish format-video hentry category-stranger-things-season-1-stranni-neshta-sezon-1 tag-stranni-neshta-s01e06 tag-stranger-things-s01e06 post_format-post-format-video" data-post-id="37158">
+	<a href="https://www.filmi2k.com/stranger-things-s01e06-stranni-neshta-s01e06/" title="Stranger Things S01E06 / Странни Неща S01E06">
+		<div class="post-thumbnail">
+			
+			<div class="post-thumbnail-container"><img class="video-main-thumb" width="300" height="168.75" src="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" alt="Stranger Things S01E06 / Странни Неща S01E06"></div>			<div class="video-overlay"></div>
+
+			<span class="hd-video">HD</span>			<span class="views"><i class="fa fa-eye"></i> 3K</span>					</div>
+
+		<div class="rating-bar"><div class="rating-bar-meter" style="width:95%"></div><i class="fa fa-thumbs-up" aria-hidden="true"></i><span>95%</span></div>
+		<header class="entry-header">
+			<span>Stranger Things S01E06 / Странни Неща S01E06</span>
+		</header>
+	</a>
+</article>
+
+<article data-video-id="video_4" data-main-thumb="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" class="loop-video thumb-block video-preview-item full-width post-37152 post type-post status-publish format-video hentry category-stranger-things-season-1-stranni-neshta-sezon-1 tag-stranni-neshta-s01e03 tag-stranger-things-s01e03 post_format-post-format-video" data-post-id="37152">
+	<a href="https://www.filmi2k.com/stranger-things-s01e03-stranni-neshta-s01e03/" title="Stranger Things S01E03 / Странни Неща S01E03">
+		<div class="post-thumbnail">
+			
+			<div class="post-thumbnail-container"><img class="video-main-thumb" width="300" height="168.75" src="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" alt="Stranger Things S01E03 / Странни Неща S01E03"></div>			<div class="video-overlay"></div>
+
+			<span class="hd-video">HD</span>			<span class="views"><i class="fa fa-eye"></i> 3K</span>					</div>
+
+		<div class="rating-bar"><div class="rating-bar-meter" style="width:98%"></div><i class="fa fa-thumbs-up" aria-hidden="true"></i><span>98%</span></div>
+		<header class="entry-header">
+			<span>Stranger Things S01E03 / Странни Неща S01E03</span>
+		</header>
+	</a>
+</article>
+
+<article data-video-id="video_5" data-main-thumb="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" class="loop-video thumb-block video-preview-item full-width post-37160 post type-post status-publish format-video hentry category-stranger-things-season-1-stranni-neshta-sezon-1 tag-stranger-things-s01e07 tag-stranni-neshta-s01e07 post_format-post-format-video" data-post-id="37160">
+	<a href="https://www.filmi2k.com/stranger-things-s01e07-stranni-neshta-s01e07/" title="Stranger Things S01E07 / Странни Неща S01E07">
+		<div class="post-thumbnail">
+			
+			<div class="post-thumbnail-container"><img class="video-main-thumb" width="300" height="168.75" src="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" alt="Stranger Things S01E07 / Странни Неща S01E07"></div>			<div class="video-overlay"></div>
+
+			<span class="hd-video">HD</span>			<span class="views"><i class="fa fa-eye"></i> 3K</span>					</div>
+
+		<div class="rating-bar"><div class="rating-bar-meter" style="width:98%"></div><i class="fa fa-thumbs-up" aria-hidden="true"></i><span>98%</span></div>
+		<header class="entry-header">
+			<span>Stranger Things S01E07 / Странни Неща S01E07</span>
+		</header>
+	</a>
+</article>
+
+<article data-video-id="video_6" data-main-thumb="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" class="loop-video thumb-block video-preview-item full-width post-37145 post type-post status-publish format-video hentry category-stranger-things-season-1-stranni-neshta-sezon-1 tag-stranger-things-s01e01 tag-stranni-neshta-s01e01 post_format-post-format-video" data-post-id="37145">
+	<a href="https://www.filmi2k.com/stranger-things-s01e01-stranni-neshta-s01e01/" title="Stranger Things S01E01 / Странни Неща S01E01">
+		<div class="post-thumbnail">
+			
+			<div class="post-thumbnail-container"><img class="video-main-thumb" width="300" height="168.75" src="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" alt="Stranger Things S01E01 / Странни Неща S01E01"></div>			<div class="video-overlay"></div>
+
+			<span class="hd-video">HD</span>			<span class="views"><i class="fa fa-eye"></i> 10K</span>					</div>
+
+		<div class="rating-bar"><div class="rating-bar-meter" style="width:96%"></div><i class="fa fa-thumbs-up" aria-hidden="true"></i><span>96%</span></div>
+		<header class="entry-header">
+			<span>Stranger Things S01E01 / Странни Неща S01E01</span>
+		</header>
+	</a>
+</article>
+
+<article data-video-id="video_7" data-main-thumb="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" class="loop-video thumb-block video-preview-item full-width post-37156 post type-post status-publish format-video hentry category-stranger-things-season-1-stranni-neshta-sezon-1 tag-stranni-neshta-s01e05 tag-stranger-things-s01e05 post_format-post-format-video" data-post-id="37156">
+	<a href="https://www.filmi2k.com/stranger-things-s01e05-stranni-neshta-s01e05/" title="Stranger Things S01E05 / Странни Неща S01E05">
+		<div class="post-thumbnail">
+			
+			<div class="post-thumbnail-container"><img class="video-main-thumb" width="300" height="168.75" src="/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg" alt="Stranger Things S01E05 / Странни Неща S01E05"></div>			<div class="video-overlay"></div>
+
+			<span class="hd-video">HD</span>			<span class="views"><i class="fa fa-eye"></i> 3K</span>					</div>
+
+		<div class="rating-bar"><div class="rating-bar-meter" style="width:98%"></div><i class="fa fa-thumbs-up" aria-hidden="true"></i><span>98%</span></div>
+		<header class="entry-header">
+			<span>Stranger Things S01E05 / Странни Неща S01E05</span>
+		</header>
+	</a>
+</article>
+	</div>
+	<div  class="clear"></div>
+			</section>		</div>
+<div  class="clear"></div>
+
+	
+</article>
+
+		</main>
+	</div>
+
+
+
+</div>
+
+<footer  id="colophon" class="site-footer
+" role="contentinfo">
+	<div  class="row">
+							<div  class="happy-footer">
+				<script type="text/rocketlazyloadscript" data-cfasync="false" data-rocket-src="https://aarems.org/1/4b53210696da68e0809a0a8091e123a1"></script>			</div>
+							<div  class="three-columns-footer">
+				<section id="text-3" class="widget widget_text"><h2 class="widget-title">Връзки</h2>			<div class="textwidget"><p><a href="https://www.filmi2k.com/actors/">Актьори</a><br />
+<a href="https://www.filmi2k.com/svarzhete-se-s-nas/">Свържете се с нас (Contact Us)</a></p>
+</div>
+		</section><section id="text-2" class="widget widget_text"><h2 class="widget-title">Филми онлайн</h2>			<div class="textwidget"><p>Нито един от филмите не се съдържа на сървъра на сайта Filmi2k.com! Всички онлайн филми са вградени от други сайтове, сайта не съдържа никакви аудио или видео файлове<br />
+Filmi2k.com не съхранява физически видео файлове.</p>
+</div>
+		</section><section id="text-4" class="widget widget_text"><h2 class="widget-title">Най-популярни тагове</h2>			<div class="textwidget"><div class="retrotube-popular-tags" style="display:block; line-height:1.9;"><a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-bg-audio/" style="display:inline;">BG Audio</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-ot-2018/" style="display:inline;">Филми 2018</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-ot-2019/" style="display:inline;">Филми 2019</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-2017/" style="display:inline;">Филми 2017</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-dueyn-dzhonsan-skalata/" style="display:inline;">Дуейн Джонсън - Скалата</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/vin-dizel/" style="display:inline;">Вин Дизел</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-dzhejsan-stejtam/" style="display:inline;">Джейсън Стейтъм</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/top-250-imdb-filmi/" style="display:inline;">IMDb Top 250 Филми</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/mishel-rodriges/" style="display:inline;">Мишел Родригес</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/helan-miran/" style="display:inline;">Хелън Мирън</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/dakota-dzhonsan/" style="display:inline;">Дакота Джонсън</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/orlando-blum/" style="display:inline;">Орландо Блум</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/pol-uokar/" style="display:inline;">Пол Уокър</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/kris-hemsuart/" style="display:inline;">Крис Хемсуърт</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/charliyz-teron/" style="display:inline;">Чарлийз Терон</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-ot-2021/" style="display:inline;">Филми 2021</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/kejt-blanshet/" style="display:inline;">Кейт Бланшет</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/kris-prat/" style="display:inline;">Крис Прат</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-ruski/" style="display:inline;">Руски филми</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/fast-and-furious/" style="display:inline;">Fast and Furious</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/uil-smit/" style="display:inline;">Уил Смит</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/skot-adkins/" style="display:inline;">Скот Адкинс</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/ka-rt-ra-sel/" style="display:inline;">Кърт Ръсел</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-liam-nijsan/" style="display:inline;">Лиъм Нийсън</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/skot-istuud/" style="display:inline;">Скот Истууд</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-samyual-dzhaksan/" style="display:inline;">Самюъл Джаксън</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/robart-dauni-dzhuniar/" style="display:inline;">Робърт Дауни Джуниър</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/dzhaki-chan/" style="display:inline;">Джаки Чан</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-ot-2020/" style="display:inline;">Филми 2020</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/benedikt-kambarbach/" style="display:inline;">Бенедикт Къмбърбач</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-dzhoni-dep/" style="display:inline;">Джони Деп</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/after/" style="display:inline;">After</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/pitar-galahar/" style="display:inline;">Питър Галахар</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/sled/" style="display:inline;">След</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/skarlet-johanson/" style="display:inline;">Скарлет Йохансон</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/zoui-saldana/" style="display:inline;">Зоуи Салдана</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/guinet-poltrou/" style="display:inline;">Гуинет Полтроу</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/an-hatauej/" style="display:inline;">Ан Хатауей</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/rob-shnayder/" style="display:inline;">Роб Шнайдер</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/fifty-shades-freed/" style="display:inline;">Fifty Shades Freed</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/dzheymi-dornan/" style="display:inline;">Джейми Дорнан</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/petdeset-nyuansa-osvobodeni/" style="display:inline;">Петдесет нюанса освободени</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/idris-elba/" style="display:inline;">Идрис Елба</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/dzhosh-brolin/" style="display:inline;">Джош Бролин</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/dzhenifar-lorans/" style="display:inline;">Дженифър Лорънс</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/filmi-2016/" style="display:inline;">Филми 2016</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/mishel-pfajfa-r/" style="display:inline;">Мишел Пфайфър</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/the-fate-of-the-furious/" style="display:inline;">The Fate of the Furious</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/barzi-i-yarostni-8/" style="display:inline;">Бързи и яростни 8</a>, <a class="retrotube-popular-tag" href="https://www.filmi2k.com/tag/lora-ns-fishba-rn/" style="display:inline;">Лорънс Фишбърн</a></div>
+</div>
+		</section>			</div>
+		
+		<div class="clear"></div>
+
+		
+		
+			</div>
+</footer>
+</div>
+
+<a class="button" href="#" id="back-to-top" title="Back to top"><i class="fa fa-chevron-up"></i></a>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/retrotube/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<div  class="modal fade wpst-user-modal" id="wpst-user-modal" tabindex="-1" role="dialog" aria-hidden="true">
+			<div  class="modal-dialog" data-active-tab="">
+				<div  class="modal-content">
+					<div class="modal-body">
+					<a href="#" class="close" data-dismiss="modal" aria-label="Close"><i class="fa fa-remove"></i></a>
+						
+						<div class="wpst-register">	
+															<div class="alert alert-danger">Регистрацията е изключена.</div>
+													</div>
+
+						
+						<div class="wpst-login">							 
+							<h3>Вход в FILMI2K.COM</h3>
+						
+							<form id="wpst_login_form" action="https://www.filmi2k.com/" method="post">
+
+								<div class="form-field">
+									<label>Потребителско име</label>
+									<input class="form-control input-lg required" name="wpst_user_login" type="text"/>
+								</div>
+								<div class="form-field">
+									<label for="wpst_user_pass">Парола</label>
+									<input class="form-control input-lg required" name="wpst_user_pass" id="wpst_user_pass" type="password"/>
+								</div>
+								<div class="form-field lost-password">
+									<input type="hidden" name="action" value="wpst_login_member"/>
+									<button class="btn btn-theme btn-lg" data-loading-text="Зареждане..." type="submit">Вход</button> <a class="alignright" href="#wpst-reset-password">Забравена парола?</a>
+								</div>
+								<input type="hidden" id="login-security" name="login-security" value="9f0e3bd5f2" /><input type="hidden" name="_wp_http_referer" value="/stranger-things-s01e02-stranni-neshta-s01e02/" />							</form>
+							<div class="wpst-errors"></div>
+						</div>
+
+						
+						<div class="wpst-reset-password">							 
+							<h3>Нулиране на паролата</h3>
+							<p>Въведете потребителското име или имейла, който използвате в профила си. Връзка за нулиране на паролата ще ви бъде изпратена по имейл.</p>
+						
+							<form id="wpst_reset_password_form" action="https://www.filmi2k.com/" method="post">
+								<div class="form-field">
+									<label for="wpst_user_or_email">Потребителско име или имейл</label>
+									<input class="form-control input-lg required" name="wpst_user_or_email" id="wpst_user_or_email" type="text"/>
+								</div>
+								<div class="form-field">
+									<input type="hidden" name="action" value="wpst_reset_password"/>
+									<button class="btn btn-theme btn-lg" data-loading-text="Зареждане..." type="submit">Вземи нова парола</button>
+								</div>
+								<input type="hidden" id="password-security" name="password-security" value="9f0e3bd5f2" /><input type="hidden" name="_wp_http_referer" value="/stranger-things-s01e02-stranni-neshta-s01e02/" />							</form>
+							<div class="wpst-errors"></div>
+						</div>
+
+						<div class="wpst-loading">
+							<p><i class="fa fa-refresh fa-spin"></i><br>Зареждане...</p>
+						</div>
+					</div>
+					<div class="modal-footer">
+						<span class="wpst-register-footer">Нямате акаунт? <a href="#wpst-register">Регистрация</a></span>
+						<span class="wpst-login-footer">Вече имате акаунт? <a href="#wpst-login">Вход</a></span>
+					</div>				
+				</div>
+			</div>
+		</div>
+		<script id="rt-autocomplete-js-extra">
+var rtAutocompleteCfg = {"endpoint":"https://www.filmi2k.com/rt-autocomplete.php","minChars":"2","delay":"300","i18n":{"noResults":"\u041d\u044f\u043c\u0430 \u0440\u0435\u0437\u0443\u043b\u0442\u0430\u0442\u0438","searching":"\u0422\u044a\u0440\u0441\u0435\u043d\u0435..."}};
+//# sourceURL=rt-autocomplete-js-extra
+</script>
+<script data-minify="1" id="rt-autocomplete-js" src="https://www.filmi2k.com/wp-content/cache/min/1/wp-content/rt-autocomplete/autocomplete.js?ver=1796326211"></script>
+<script type="text/rocketlazyloadscript" data-minify="1" id="wpst-videojs-js" data-rocket-src="https://www.filmi2k.com/wp-content/cache/min/1/7.8.4/video.min.js?ver=1796326212"></script>
+<script type="text/rocketlazyloadscript" data-minify="1" id="wpst-videojs-quality-selector-js" data-rocket-src="https://www.filmi2k.com/wp-content/cache/min/1/@silvermine/videojs-quality-selector@1.2.4/dist/js/silvermine-videojs-quality-selector.min.js?ver=1796326212"></script>
+<script type="text/rocketlazyloadscript" data-minify="1" id="wpst-navigation-js" data-rocket-src="https://www.filmi2k.com/wp-content/cache/min/1/wp-content/themes/retrotube/assets/js/navigation.js?ver=1796326211"></script>
+<script type="text/rocketlazyloadscript" id="wpst-carousel-js" data-rocket-src="https://www.filmi2k.com/wp-content/themes/retrotube/assets/js/jquery.bxslider.min.js?ver=1763553670"></script>
+<script type="text/rocketlazyloadscript" id="wpst-touchswipe-js" data-rocket-src="https://www.filmi2k.com/wp-content/themes/retrotube/assets/js/jquery.touchSwipe.min.js?ver=1763553670"></script>
+<script type="text/rocketlazyloadscript" data-minify="1" id="wpst-lazyload-js" data-rocket-src="https://www.filmi2k.com/wp-content/cache/min/1/wp-content/themes/retrotube/assets/js/lazyload.js?ver=1796326211"></script>
+<script id="wpst-main-js-extra">
+var wpst_ajax_var = {"url":"https://www.filmi2k.com/wp-admin/admin-ajax.php","nonce":"e653365dcf","ctpl_installed":"","is_mobile":""};
+var objectL10nMain = {"readmore":"\u041f\u0440\u043e\u0447\u0435\u0442\u0438 \u043e\u0449\u0435","close":"\u0417\u0430\u0442\u0432\u043e\u0440\u0438"};
+var options = {"thumbnails_ratio":"16/9","enable_views_system":"on","enable_rating_system":"on"};
+//# sourceURL=wpst-main-js-extra
+</script>
+<script type="text/rocketlazyloadscript" data-minify="1" id="wpst-main-js" data-rocket-src="https://www.filmi2k.com/wp-content/cache/min/1/wp-content/themes/retrotube/assets/js/main.js?ver=1796326211"></script>
+<script type="text/rocketlazyloadscript" data-minify="1" id="wpst-skip-link-focus-fix-js" data-rocket-src="https://www.filmi2k.com/wp-content/cache/min/1/wp-content/themes/retrotube/assets/js/skip-link-focus-fix.js?ver=1796326211"></script>
+<script id="rt-favorites-js-extra">
+var rtFavorites = {"favoritesUrl":"https://www.filmi2k.com/moite-filmi/","i18n":{"save":"\u0417\u0430\u043f\u0430\u0437\u0438 \u0437\u0430 \u0433\u043b\u0435\u0434\u0430\u043d\u0435","saved":"\u0417\u0430\u043f\u0430\u0437\u0435\u043d\u043e \u0437\u0430 \u0433\u043b\u0435\u0434\u0430\u043d\u0435","empty":"\u041d\u044f\u043c\u0430 \u0437\u0430\u043f\u0430\u0437\u0435\u043d\u0438 \u0444\u0438\u043b\u043c\u0438.","remove":"\u041f\u0440\u0435\u043c\u0430\u0445\u043d\u0438","header":"\u041c\u043e\u0438\u0442\u0435 \u0444\u0438\u043b\u043c\u0438"},"currentPost":{"id":37148,"title":"Stranger Things S01E02 / \u0421\u0442\u0440\u0430\u043d\u043d\u0438 \u041d\u0435\u0449\u0430 S01E02","url":"https://www.filmi2k.com/stranger-things-s01e02-stranni-neshta-s01e02/","thumb":"/wp-content/uploads/2019/12/Stranger-Things-Season-1.jpg"}};
+//# sourceURL=rt-favorites-js-extra
+</script>
+<script data-minify="1" id="rt-favorites-js" src="https://www.filmi2k.com/wp-content/cache/min/1/wp-content/themes/retrotube/assets/js/favorites.js?ver=1796326211"></script>
+        <script nowprocket data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1">
+        (function () {
+            var rtaAnalyticsCfg = {"url":"\/retrotube-analytics-collector.php","fallbackUrl":"\/wp-admin\/admin-ajax.php","interval":60000,"dedupWindow":45000,"title":"Stranger Things S01E02 \/ \u0421\u0442\u0440\u0430\u043d\u043d\u0438 \u041d\u0435\u0449\u0430 S01E02","is404":false};
+            var cfg = rtaAnalyticsCfg;
+            var dedupKey = 'rta_hb_last';
+            var inFlight = false;
+            var viewSent = false;
+
+            function hasRecentPing() {
+                try {
+                    var last = parseInt(localStorage.getItem(dedupKey) || '0', 10);
+                    return (Date.now() - last) < cfg.dedupWindow;
+                } catch (e) {
+                    return false;
+                }
+            }
+
+            function markPing() {
+                try {
+                    localStorage.setItem(dedupKey, String(Date.now()));
+                } catch (e) {
+                    /* localStorage unavailable - proceed without dedup. */
+                }
+            }
+
+            function getVid() {
+                try {
+                    var m = document.cookie.match(/(?:^|; )rta_vid=([^;]+)/);
+                    if (m) {
+                        return decodeURIComponent(m[1]);
+                    }
+                } catch (e) { /* ignore */ }
+
+                var vid = '';
+                try {
+                    if (window.crypto && typeof crypto.randomUUID === 'function') {
+                        vid = crypto.randomUUID();
+                    }
+                } catch (e) { /* ignore */ }
+
+                if (!vid) {
+                    vid = 'xxxxxxxxxxxx4xxxyxxxxxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
+                        var r = Math.random() * 16 | 0;
+                        var v = c === 'x' ? r : (r & 0x3 | 0x8);
+                        return v.toString(16);
+                    });
+                }
+
+                try {
+                    document.cookie = 'rta_vid=' + encodeURIComponent(vid) + '; path=/; max-age=31536000; SameSite=Lax';
+                } catch (e) { /* ignore */ }
+
+                return vid;
+            }
+
+            function request(url, type, includeAction) {
+                var data = new URLSearchParams();
+                if (includeAction) {
+                    data.append('action', 'rta_analytics_collect');
+                }
+                data.append('type', type);
+                data.append('path', window.location.pathname || '/');
+                data.append('title', cfg.title || document.title || '');
+                data.append('n', cfg.is404 ? '1' : '0');
+                data.append('vid', getVid());
+                if (type === 'view') {
+                    data.append('ref', document.referrer || '');
+                }
+
+                return fetch(url, {
+                    method: 'POST',
+                    credentials: 'same-origin',
+                    headers: {'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'},
+                    body: data.toString(),
+                    keepalive: true
+                });
+            }
+
+            function send(type) {
+                return request(cfg.url, type, false).then(function (response) {
+                    if (response.ok) {
+                        return response;
+                    }
+                    // A 404 means the root collector has not been deployed yet. Do not
+                    // bypass its rate limit or overload protection by falling back for
+                    // any other response status.
+                    if (response.status === 404) {
+                        return request(cfg.fallbackUrl, type, true);
+                    }
+                    return response;
+                }).catch(function () {
+                    // Network-level failure: preserve collection while deployment is repaired.
+                    return request(cfg.fallbackUrl, type, true);
+                });
+            }
+
+            function sendView() {
+                if (viewSent) { return; }
+                viewSent = true;
+                markPing(); // a pageview also refreshes the online status
+                send('view').catch(function () {});
+            }
+
+            function ping() {
+                if (inFlight) { return; }
+                if (document.visibilityState === 'hidden') { return; }
+                if (hasRecentPing()) { return; }
+
+                inFlight = true;
+                markPing();
+                send('ping').catch(function () {}).finally(function () {
+                    inFlight = false;
+                });
+            }
+
+            function start() {
+                sendView();
+                window.setInterval(ping, cfg.interval);
+                document.addEventListener('visibilitychange', function () {
+                    if (document.visibilityState === 'visible') { ping(); }
+                });
+            }
+
+            // Do not count pages that the browser only prerenders in the background.
+            if (document.prerendering) {
+                document.addEventListener('prerenderingchange', start, { once: true });
+            } else {
+                start();
+            }
+        })();
+        </script>
+        <script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://www.filmi2k.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script>
+
+
+
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65a25fe8ed9d0de',t:'MTc5NjU0ODEzMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65a25fe8ed9d0de',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1796547828 -->

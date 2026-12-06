@@ -1,0 +1,61 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Filmifen handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmifen.com/filmi/ekshan/3193-inception-genezis-2010.html",
+      "title": "Inception (2010)",
+    },
+    "url": "https://vidon.to/e/FWR2B56MOD2Q",
+  },
+]
+`;
+
+exports[`Filmifen handle stranger things s01e02 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmifen.com/seriali/12980-stranger-things-season-1-episode-2.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://vidon.to/e/9ZFVMXAAS3IA",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmifen.com/seriali/12980-stranger-things-season-1-episode-2.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://iceyfile.com/video/embed/f66660d26abe8a74/640x320/Stranger_Things_-_Season_1_Episode_2.mp4",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmifen.com/seriali/12980-stranger-things-season-1-episode-2.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://bysesukior.com/e/ii6j089gqrl7",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://filmifen.com/seriali/12980-stranger-things-season-1-episode-2.html",
+      "title": "Stranger Things 1x2",
+    },
+    "url": "https://voe.sx/e/tlp66fstg9eq",
+  },
+]
+`;

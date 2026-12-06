@@ -35,7 +35,7 @@
 ## Features
 
 - 🎬 Movies and series, looked up by IMDb or TMDB id
-- 🌍 13 languages from 27 sources, plus a multi-language group
+- 🌍 14 languages from 29 sources, plus a multi-language group
 - 🧩 22 file hoster extractors, each one can be switched off per user
 - 📺 Works in **Stremio** and **Nuvio**
 - 🎚️ Per-user options: languages, excluded resolutions, disabled extractors, error display, external URLs
@@ -74,8 +74,9 @@ The page works on desktop and mobile.
 
 | Language | Sources |
 | --- | --- |
-| 🌐 Multi | 4KHDHub, Filmi9, Filmizip, HDHub4u, RgShows, VidSrc, VixSrc |
+| 🌐 Multi | 4KHDHub, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, RgShows, VidSrc, VixSrc |
 | 🇦🇱 Albanian | Kokoshka |
+| 🇧🇬 Bulgarian | Filmi2k |
 | 🇫🇷 French | Frembed, FrenchCloud, Movix |
 | 🇩🇪 German | Einschalten, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste |
 | 🇮🇳 Gujarati | HDHub4u |
