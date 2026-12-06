@@ -115,7 +115,7 @@ This fork tracks [webstreamr/webstreamr](https://github.com/webstreamr/webstream
 | **Fewer dead links** | HubCloud links pointing to deleted pixeldrain files are filtered out. |
 | **Reliable lazy extraction** | `/extract` links carry a label, so a stream is still found when re-extraction returns fewer results. Returns 404 instead of redirecting to `undefined`. |
 | **More German sources** | KinoKing (kinoking.cc) and Movie2k (movie2k.cx), for movies and series. |
-| **ToonWorld4All** | Anime and cartoon source (toonworld4all.me) for movies and series, mostly Hindi multi-audio releases. Uses its HubCloud and GDFlix links. |
+| **ToonWorld4All** | Anime and cartoon source (toonworld4all.me) for movies and series, mostly Hindi multi-audio releases. Uses its HubCloud links. |
 | **Updated domains** | Moved domains for Cuevana, 4KHDHub, Frembed, HDHub4u, StreamKiste, Kokoshka and Movix. |
 
 ## Self-hosting

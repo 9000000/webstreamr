@@ -41,8 +41,8 @@ export class ToonWorld4All extends Source {
 
   private readonly archiveUrl = 'https://archive.toonworld4all.me';
 
-  // the archive also lists Filepress, MEGA and AppDrive links, which we cannot extract
-  private readonly supportedHosts = /hubcloud|gdflix/i;
+  // the archive also lists GDFlix, Filepress, MEGA and AppDrive links, which we do not extract
+  private readonly supportedHosts = /hubcloud/i;
 
   private readonly fetcher: Fetcher;
 

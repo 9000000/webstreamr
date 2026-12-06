@@ -1,2 +1,2 @@
-<html><body><script>window.__PROPS__ = {"data":{"data":{"metadata":{"show":"Fake Toon (2024)","season":0,"episode":0},"encodes":[{"resolution":"1080p","size":"1073741824","readable":{"codec":"1080p HEVC 10bit"},"files":[{"host":"HubCloud","link":"/redirect/alive"},{"host":"GDFlix","link":"/redirect/missing"},{"host":"MEGA","link":"/redirect/mega"}]}]}}};
+<html><body><script>window.__PROPS__ = {"data":{"data":{"metadata":{"show":"Fake Toon (2024)","season":0,"episode":0},"encodes":[{"resolution":"1080p","size":"1073741824","readable":{"codec":"1080p HEVC 10bit"},"files":[{"host":"HubCloud","link":"/redirect/alive"},{"host":"HubCloud","link":"/redirect/missing"},{"host":"MEGA","link":"/redirect/mega"}]}]}}};
             </script></body></html>
