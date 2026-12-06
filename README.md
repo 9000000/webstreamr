@@ -46,14 +46,17 @@
 
 ## Quick start
 
+Build the image straight from this fork and run it:
+
 ```shell
+docker build -t webstreamr https://github.com/hjelev/webstreamr.git#main
 docker run -d --name webstreamr -p 51546:51546 \
   -e TMDB_ACCESS_TOKEN="YOUR_TOKEN" \
   -v /tmp:/tmp \
-  webstreamr/webstreamr
+  webstreamr
 ```
 
-Open `http://<your-host>:51546/configure`, pick your languages and install. To run this fork with its extra features, use the [Docker Compose setup](#docker-compose-this-fork).
+Open `http://<your-host>:51546/configure`, pick your languages and install. To update, run both commands again after `docker rm -f webstreamr`. For FlareSolverr and easier updates, use the [Docker Compose setup](#docker-compose-this-fork).
 
 ## Install page
 
