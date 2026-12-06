@@ -11,6 +11,8 @@ export class ExtractorRegistry {
   private readonly urlResultCache: Cacheable;
   private readonly lazyUrlResultCache: Cacheable;
 
+  private readonly revalidating = new Set<string>();
+
   public constructor(logger: winston.Logger, extractors: Extractor[]) {
     this.logger = logger;
     this.extractors = extractors;
@@ -64,6 +66,10 @@ export class ExtractorRegistry {
       lazyUrlResults.length && allowLazy && !extractor.viaMediaFlowProxy
       && lazyUrlResults.every(urlResult => urlResult.format !== Format.hls) // related to Android issues, e.g. https://github.com/Stremio/stremio-bugs/issues/1574 or https://github.com/Stremio/stremio-bugs/issues/1579
     ) {
+      // Lazy results can be up to a month old and hosters drop files in the meantime, which then fail with a 404 when played.
+      // Re-extract in the background so dead links are gone from the next response, fresh ones are served directly meanwhile.
+      this.revalidateInBackground(ctx, extractor, url, normalizedUrl, cacheKey, meta);
+
       // generate lazy extract urls
       return lazyUrlResults.map((urlResult, index) => {
         // use the host this request reached the add-on by, e.g. LAN address at home vs. public address for friends
@@ -77,6 +83,29 @@ export class ExtractorRegistry {
       });
     }
 
+    return await this.extractAndCache(ctx, extractor, url, normalizedUrl, cacheKey, lazyUrlResults, meta);
+  };
+
+  /* istanbul ignore next */
+  private revalidateInBackground(ctx: Context, extractor: Extractor, url: URL, normalizedUrl: URL, cacheKey: string, meta: Meta | undefined): void {
+    if (this.revalidating.has(cacheKey)) {
+      return;
+    }
+    this.revalidating.add(cacheKey);
+
+    void (async () => {
+      try {
+        const lazyUrlResults = await this.lazyUrlResultCache.get<UrlResult[]>(normalizedUrl.href) ?? [];
+        await this.extractAndCache(ctx, extractor, url, normalizedUrl, cacheKey, lazyUrlResults, meta);
+      } catch (error) {
+        this.logger.warn(`Background revalidation of ${url} failed: ${error}`, ctx);
+      } finally {
+        this.revalidating.delete(cacheKey);
+      }
+    })();
+  }
+
+  private async extractAndCache(ctx: Context, extractor: Extractor, url: URL, normalizedUrl: URL, cacheKey: string, lazyUrlResults: UrlResult[], meta: Meta | undefined): Promise<UrlResult[]> {
     this.logger.info(`Extract ${url} using ${extractor.id} extractor`, ctx);
 
     const mergedMeta: Meta = { ...meta, ...lazyUrlResults[0]?.meta };
