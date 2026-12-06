@@ -35,7 +35,7 @@
 ## Features
 
 - 🎬 Movies and series, looked up by IMDb or TMDB id
-- 🌍 14 languages from 29 sources, plus a multi-language group
+- 🌍 14 languages from 30 sources, plus a multi-language group
 - 🧩 22 file hoster extractors, each one can be switched off per user
 - 📺 Works in **Stremio** and **Nuvio**
 - 🎚️ Per-user options: languages, excluded resolutions, disabled extractors, error display, external URLs
@@ -77,20 +77,20 @@ The page works on desktop and mobile.
 
 | Language | Sources |
 | --- | --- |
-| 🌐 Multi | 4KHDHub, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, RgShows, VidSrc, VixSrc |
+| 🌐 Multi | 4KHDHub, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, RgShows, ToonWorld4All, VidSrc, VixSrc |
 | 🇦🇱 Albanian | Kokoshka |
 | 🇧🇬 Bulgarian | Filmi2k |
 | 🇫🇷 French | Frembed, FrenchCloud, Movix |
 | 🇩🇪 German | Einschalten, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste |
 | 🇮🇳 Gujarati | HDHub4u |
-| 🇮🇳 Hindi | 4KHDHub, HDHub4u |
+| 🇮🇳 Hindi | 4KHDHub, HDHub4u, ToonWorld4All |
 | 🇮🇹 Italian | Eurostreaming, MostraGuarda, VixSrc |
 | 🇮🇳 Malayalam | HDHub4u |
 | 🇮🇳 Punjabi | HDHub4u |
 | 🇪🇸 Spanish (Castilian) | CineHDPlus, Cuevana, HomeCine, VerHdLink |
 | 🇲🇽 Spanish (Latin American) | CineHDPlus, Cuevana, HomeCine, VerHdLink |
-| 🇮🇳 Tamil | 4KHDHub, HDHub4u |
-| 🇮🇳 Telugu | 4KHDHub, HDHub4u |
+| 🇮🇳 Tamil | 4KHDHub, HDHub4u, ToonWorld4All |
+| 🇮🇳 Telugu | 4KHDHub, HDHub4u, ToonWorld4All |
 
 <details>
 <summary><strong>Extractors (file hosters)</strong></summary>
@@ -115,6 +115,7 @@ This fork tracks [webstreamr/webstreamr](https://github.com/webstreamr/webstream
 | **Fewer dead links** | HubCloud links pointing to deleted pixeldrain files are filtered out. |
 | **Reliable lazy extraction** | `/extract` links carry a label, so a stream is still found when re-extraction returns fewer results. Returns 404 instead of redirecting to `undefined`. |
 | **More German sources** | KinoKing (kinoking.cc) and Movie2k (movie2k.cx), for movies and series. |
+| **ToonWorld4All** | Anime and cartoon source (toonworld4all.me) for movies and series, mostly Hindi multi-audio releases. Uses its HubCloud and GDFlix links. |
 | **Updated domains** | Moved domains for Cuevana, 4KHDHub, Frembed, HDHub4u, StreamKiste, Kokoshka and Movix. |
 
 ## Self-hosting

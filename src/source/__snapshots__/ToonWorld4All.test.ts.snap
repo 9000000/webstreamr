@@ -1,0 +1,495 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`ToonWorld4All handle bleach s05e01 with absolute episode numbering 1`] = `
+[
+  {
+    "meta": {
+      "bytes": 68879974,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 480,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 480p x264",
+    },
+    "url": "https://hubcloud.mov/drive/zsgu5916sty5be1",
+  },
+  {
+    "meta": {
+      "bytes": 68879974,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 480,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 480p x264",
+    },
+    "url": "https://gdflix.dev/file/wqs33y1l4ybgr80",
+  },
+  {
+    "meta": {
+      "bytes": 141224596,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 720p x264",
+    },
+    "url": "https://hubcloud.mov/drive/4r2h4bujo5ootnq",
+  },
+  {
+    "meta": {
+      "bytes": 141224596,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 720p x264",
+    },
+    "url": "https://gdflix.dev/file/tt45ark2f3o2c2p",
+  },
+  {
+    "meta": {
+      "bytes": 102337199,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 720p HEVC 10bit",
+    },
+    "url": "https://hubcloud.mov/drive/vfknob5elcy9v7w",
+  },
+  {
+    "meta": {
+      "bytes": 102337199,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 720p HEVC 10bit",
+    },
+    "url": "https://gdflix.dev/file/yp2u4jvt2db4fpd",
+  },
+  {
+    "meta": {
+      "bytes": 249224860,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 1080p HEVC 10bit",
+    },
+    "url": "https://hubcloud.mov/drive/3sh31vuo6s2gpg1",
+  },
+  {
+    "meta": {
+      "bytes": 249224860,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 1080p HEVC 10bit",
+    },
+    "url": "https://gdflix.dev/file/htuv9wpyckzfw80",
+  },
+  {
+    "meta": {
+      "bytes": 1197918018,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 1080p HEVC 10bit [HQ]",
+    },
+    "url": "https://hubcloud.mov/drive/kwmhmd9q6i6eald",
+  },
+  {
+    "meta": {
+      "bytes": 1197918018,
+      "countryCodes": [
+        "multi",
+        "hi",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/episode/bleach-5x92",
+      "title": "Bleach S05E92 1080p HEVC 10bit [HQ]",
+    },
+    "url": "https://gdflix.dev/file/woygi7a2pu8yjit",
+  },
+]
+`;
+
+exports[`ToonWorld4All handle classroom of the elite s04e01 1`] = `
+[
+  {
+    "meta": {
+      "bytes": 64840164,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 480,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 480p x264",
+    },
+    "url": "https://hubcloud.mov/drive/yp8qenk1l1337fg",
+  },
+  {
+    "meta": {
+      "bytes": 64840164,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 480,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 480p x264",
+    },
+    "url": "https://gdflix.dev/file/0o2i82p23dbbwz3",
+  },
+  {
+    "meta": {
+      "bytes": 121004734,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 720p x264",
+    },
+    "url": "https://hubcloud.mov/drive/kohf0rfem5sy8ro",
+  },
+  {
+    "meta": {
+      "bytes": 121004734,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 720p x264",
+    },
+    "url": "https://gdflix.dev/file/r1lf8qxe4xpuqdm",
+  },
+  {
+    "meta": {
+      "bytes": 84981964,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 720p HEVC 10bit",
+    },
+    "url": "https://hubcloud.mov/drive/xtb0pcdz3q1r1td",
+  },
+  {
+    "meta": {
+      "bytes": 84981964,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 720p HEVC 10bit",
+    },
+    "url": "https://gdflix.dev/file/drbwpaz89dil897",
+  },
+  {
+    "meta": {
+      "bytes": 614802931,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 1080p x264 [HQ]",
+    },
+    "url": "https://hubcloud.mov/drive/omm9m4sskaecypy",
+  },
+  {
+    "meta": {
+      "bytes": 614802931,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 1080p x264 [HQ]",
+    },
+    "url": "https://gdflix.dev/file/uleazuxheeyd5pw",
+  },
+  {
+    "meta": {
+      "bytes": 218324989,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 1080p HEVC 10bit",
+    },
+    "url": "https://hubcloud.mov/drive/v3vcddd2gqw6hqg",
+  },
+  {
+    "meta": {
+      "bytes": 218324989,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/episode/classroom-of-the-elite-4x1",
+      "title": "Classroom of the Elite S04E01 1080p HEVC 10bit",
+    },
+    "url": "https://gdflix.dev/file/ydyqxejmd6q2mhg",
+  },
+]
+`;
+
+exports[`ToonWorld4All handle suzume 2022 1`] = `
+[
+  {
+    "meta": {
+      "bytes": 480074020,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 480,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 480p x264",
+    },
+    "url": "https://hubcloud.mov/video/tpagxw5h1dv0yhu",
+  },
+  {
+    "meta": {
+      "bytes": 480074020,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 480,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 480p x264",
+    },
+    "url": "https://gdflix.dev/file/17entbyk5nt3n1h",
+  },
+  {
+    "meta": {
+      "bytes": 935229325,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 720p x264",
+    },
+    "url": "https://hubcloud.mov/video/3zqqwqa003nrczb",
+  },
+  {
+    "meta": {
+      "bytes": 935229325,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 720p x264",
+    },
+    "url": "https://gdflix.dev/file/4v1vlk26aglsp7x",
+  },
+  {
+    "meta": {
+      "bytes": 696240966,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 720p HEVC 10bit",
+    },
+    "url": "https://hubcloud.mov/video/s7mh9zk30mya1tg",
+  },
+  {
+    "meta": {
+      "bytes": 696240966,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 720,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 720p HEVC 10bit",
+    },
+    "url": "https://gdflix.dev/file/aguje6an7boaceh",
+  },
+  {
+    "meta": {
+      "bytes": 2014177336,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 1080p x264",
+    },
+    "url": "https://hubcloud.mov/video/vbet9i3z1if3mh9",
+  },
+  {
+    "meta": {
+      "bytes": 2014177336,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 1080p x264",
+    },
+    "url": "https://gdflix.dev/file/f0hiatsxvht0jvz",
+  },
+  {
+    "meta": {
+      "bytes": 1485981061,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 1080p HEVC 10bit",
+    },
+    "url": "https://hubcloud.mov/video/mu725odjzjzfcsm",
+  },
+  {
+    "meta": {
+      "bytes": 1485981061,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 1080p HEVC 10bit",
+    },
+    "url": "https://gdflix.dev/file/drun6o7njpfmux1",
+  },
+  {
+    "meta": {
+      "bytes": 5403272869,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 1080p HEVC 10bit [HQ]",
+    },
+    "url": "https://hubcloud.mov/video/h4tsovqi2h6mgil",
+  },
+  {
+    "meta": {
+      "bytes": 5403272869,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+        "ja",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/movie/suzume-2022",
+      "title": "Suzume (2022) 1080p HEVC 10bit [HQ]",
+    },
+    "url": "https://gdflix.dev/file/x96k9m6amqmtta7",
+  },
+]
+`;
+
+exports[`ToonWorld4All skips archive pages and redirects without data 1`] = `
+[
+  {
+    "meta": {
+      "bytes": 1073741824,
+      "countryCodes": [
+        "multi",
+        "en",
+        "hi",
+      ],
+      "height": 1080,
+      "referer": "https://archive.toonworld4all.me/movie/fake-toon-2024",
+      "title": "Fake Toon (2024) 1080p HEVC 10bit",
+    },
+    "url": "https://hubcloud.mov/drive/faketoon0001",
+  },
+]
+`;

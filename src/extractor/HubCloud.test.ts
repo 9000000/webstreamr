@@ -30,6 +30,15 @@ describe('HubCloud', () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.mov/drive/downloadalive1'))).toMatchSnapshot();
   });
 
+  test('drops expired presigned FSL links', async () => {
+    const urlResults = await extractorRegistry.handle(ctx, new URL('https://hubcloud.one/drive/presigned0001'));
+
+    expect(urlResults.map(urlResult => urlResult.url.href)).toStrictEqual([
+      'https://fsl.example.r2.dev/valid.mkv?X-Amz-Date=20990101T000000Z&X-Amz-Expires=3600',
+      'https://fsl.example.r2.dev/unsigned.mkv',
+    ]);
+  });
+
   test('keeps PixelServer link if pixeldrain file still exists', async () => {
     const urlResults = await extractorRegistry.handle(ctx, new URL('https://hubcloud.one/drive/pixelalive0001'));
 

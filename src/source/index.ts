@@ -25,6 +25,7 @@ import { Movix } from './Movix';
 import { RgShows } from './RgShows';
 import { Source } from './Source';
 import { StreamKiste } from './StreamKiste';
+import { ToonWorld4All } from './ToonWorld4All';
 import { VerHdLink } from './VerHdLink';
 import { Vidrock } from './Vidrock';
 import { VidSrc } from './VidSrc';
@@ -48,6 +49,7 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new Filmi9(fetcher),
     new Filmifen(fetcher),
     new Filmizip(fetcher),
+    new ToonWorld4All(fetcher),
     // AL
     new Kokoshka(fetcher),
     // ES / MX
