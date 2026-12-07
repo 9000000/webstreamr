@@ -13,8 +13,8 @@ const STYLESHEET = `
   --border-strong: rgb(255 255 255 / 18%);
   --text: #f4f4f8;
   --muted: rgb(244 244 248 / 62%);
-  --accent: #a78bfa;
-  --accent-2: #ec4899;
+  --accent: #34d399;
+  --accent-2: #10b981;
   --danger: #f87171;
   --radius: 18px;
   color-scheme: dark;
@@ -27,10 +27,10 @@ const STYLESHEET = `
 html {
   background-color: var(--bg);
   background-image:
-    radial-gradient(ellipse 60% 50% at 15% 10%, rgb(138 90 171 / 55%) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 50% at 15% 10%, rgb(16 120 87 / 55%) 0%, transparent 70%),
     radial-gradient(ellipse 55% 45% at 85% 20%, rgb(56 189 248 / 35%) 0%, transparent 70%),
-    radial-gradient(ellipse 70% 55% at 50% 100%, rgb(236 72 153 / 30%) 0%, transparent 70%),
-    linear-gradient(160deg, #0b0b14 0%, #12101f 50%, #0a1220 100%);
+    radial-gradient(ellipse 70% 55% at 50% 100%, rgb(16 185 129 / 30%) 0%, transparent 70%),
+    linear-gradient(160deg, #0b0b14 0%, #0f1a15 50%, #0a1220 100%);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -104,8 +104,8 @@ a:hover {
   height: 64px;
   flex-shrink: 0;
   border-radius: 16px;
-  background: linear-gradient(135deg, #8b5cf6 0%, #d946ef 55%, #ec4899 100%);
-  box-shadow: 0 8px 24px rgb(217 70 239 / 35%);
+  background: linear-gradient(135deg, #065f46 0%, #047857 55%, #15803d 100%);
+  box-shadow: 0 8px 24px rgb(16 185 129 / 35%);
 }
 
 .logo-tile img {
@@ -132,8 +132,8 @@ a:hover {
   font-size: 12px;
   font-weight: 600;
   color: var(--accent);
-  background: rgb(167 139 250 / 14%);
-  border: 1px solid rgb(167 139 250 / 30%);
+  background: rgb(52 211 153 / 14%);
+  border: 1px solid rgb(52 211 153 / 30%);
 }
 
 .intro {
@@ -181,13 +181,13 @@ a:hover {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #8b5cf6 0%, #d946ef 55%, #ec4899 100%);
-  box-shadow: 0 10px 30px rgb(217 70 239 / 35%);
+  background: linear-gradient(135deg, #065f46 0%, #047857 55%, #15803d 100%);
+  box-shadow: 0 10px 30px rgb(16 185 129 / 35%);
 }
 
 .btn-primary:hover {
   transform: translateY(-1px);
-  box-shadow: 0 14px 34px rgb(217 70 239 / 45%);
+  box-shadow: 0 14px 34px rgb(16 185 129 / 45%);
 }
 
 .btn-secondary {
@@ -378,8 +378,8 @@ details.supported[open] summary::before {
 }
 
 .lang input:checked + .lang-body {
-  background: rgb(167 139 250 / 14%);
-  border-color: rgb(167 139 250 / 60%);
+  background: rgb(52 211 153 / 14%);
+  border-color: rgb(52 211 153 / 60%);
 }
 
 .lang input:focus-visible + .lang-body {
@@ -431,8 +431,8 @@ details.supported[open] summary::before {
   content: '';
   width: 5px;
   height: 10px;
-  border-right: 2px solid #1a1030;
-  border-bottom: 2px solid #1a1030;
+  border-right: 2px solid #052e1f;
+  border-bottom: 2px solid #052e1f;
   transform: translateY(-1px) rotate(45deg);
 }
 
@@ -467,7 +467,7 @@ details.supported[open] summary::before {
 .field select:focus {
   outline: none;
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgb(167 139 250 / 25%);
+  box-shadow: 0 0 0 3px rgb(52 211 153 / 25%);
 }
 
 /* Switches */
@@ -519,7 +519,7 @@ details.supported[open] summary::before {
 }
 
 .switch:checked {
-  background: linear-gradient(135deg, #8b5cf6, #d946ef);
+  background: linear-gradient(135deg, #065f46, #047857);
 }
 
 .switch:checked::after {
@@ -584,7 +584,7 @@ details.supported[open] summary::before {
   transform: translate(-50%, 20px);
   padding: 10px 18px;
   border-radius: 999px;
-  background: #1f1b2e;
+  background: #1b2621;
   border: 1px solid var(--border-strong);
   font-size: 14px;
   opacity: 0;
