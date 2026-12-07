@@ -17,6 +17,7 @@ import { LuluStream } from './LuluStream';
 import { Mixdrop } from './Mixdrop';
 import { MyCima } from './MyCima';
 import { PixelDrain } from './PixelDrain';
+import { RapidVid } from './RapidVid';
 import { RgShows } from './RgShows';
 import { SaveFiles } from './SaveFiles';
 import { StreamEmbed } from './StreamEmbed';
@@ -59,6 +60,7 @@ export const createExtractors = (fetcher: Fetcher): Extractor[] => {
     new Mixdrop(fetcher),
     new MyCima(fetcher),
     new PixelDrain(fetcher),
+    new RapidVid(fetcher),
     new RgShows(fetcher),
     new SaveFiles(fetcher),
     new StreamEmbed(fetcher),

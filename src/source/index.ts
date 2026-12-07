@@ -14,6 +14,7 @@ import { FilmpalastTO } from './FilmpalastTO';
 import { FourKHDHub } from './FourKHDHub';
 import { Frembed } from './Frembed';
 import { FrenchCloud } from './FrenchCloud';
+import { FullHDFilmizlesene } from './FullHDFilmizlesene';
 import { HDHub4u } from './HDHub4u';
 import { HomeCine } from './HomeCine';
 import { KinoGer } from './KinoGer';
@@ -61,6 +62,8 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new TamilYogi(fetcher),
     // AR
     new MyCima(fetcher),
+    // TR
+    new FullHDFilmizlesene(fetcher),
     // AL
     new Kokoshka(fetcher),
     // ES / MX

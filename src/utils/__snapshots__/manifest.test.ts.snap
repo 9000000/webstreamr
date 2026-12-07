@@ -95,6 +95,11 @@ exports[`buildManifest default manifest 1`] = `
       "type": "checkbox",
     },
     {
+      "key": "tr",
+      "title": "Turkish 🇹🇷 (FullHDFilmizlesene)",
+      "type": "checkbox",
+    },
+    {
       "key": "showErrors",
       "title": "Show errors",
       "type": "checkbox",
@@ -169,9 +174,9 @@ exports[`buildManifest default manifest 1`] = `
   ],
   "description": "Provides HTTP URLs from streaming websites. Configure add-on for additional languages. Add MediaFlow proxy for more URLs.
 
-Supported languages: Albanian, Arabic, Bulgarian, Bengali, German, Castilian Spanish, French, Gujarati, Hindi, Italian, Kannada, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu
+Supported languages: Albanian, Arabic, Bulgarian, Bengali, German, Castilian Spanish, French, Gujarati, Hindi, Italian, Kannada, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu, Turkish
 
-Supported sources: 4KHDHub, AllMovieLand, AnimeSalt, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Filmpalast, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MalluMV, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, MyCima, RgShows, StreamKiste, TamilYogi, VerHdLink, Vidrock, VidSrc, VixSrc
+Supported sources: 4KHDHub, AllMovieLand, AnimeSalt, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Filmpalast, Frembed, FrenchCloud, FullHDFilmizlesene, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MalluMV, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, MyCima, RgShows, StreamKiste, TamilYogi, VerHdLink, Vidrock, VidSrc, VixSrc
 
 Supported extractors: ",
   "id": "webstreamr",

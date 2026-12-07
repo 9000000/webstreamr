@@ -1,0 +1,46 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`FullHDFilmizlesene handle Avatar: Fire and Ash 2025 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "tr",
+      ],
+      "referer": "https://www.fullhdfilmizlesene.now/",
+      "title": "Avatar: Fire and Ash (2025)",
+    },
+    "url": "https://s.rapidvid.org/vod/v1xfeb67085",
+  },
+]
+`;
+
+exports[`FullHDFilmizlesene handle Inception 2010 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "tr",
+      ],
+      "referer": "https://www.fullhdfilmizlesene.now/",
+      "title": "Inception (2010)",
+    },
+    "url": "https://rapidvid.org/vx/v1x407eb1ed",
+  },
+]
+`;
+
+exports[`FullHDFilmizlesene handle Oppenheimer 2023 without original title 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "tr",
+      ],
+      "referer": "https://www.fullhdfilmizlesene.now/",
+      "title": "Oppenheimer (2023)",
+    },
+    "url": "https://rapidvid.org/vod/v1x717f8dc5",
+  },
+]
+`;

@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`RapidVid encoded file page 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "RapidVid",
+    "meta": {
+      "extractorId": "rapidvid",
+      "height": 1080,
+      "referer": "https://www.fullhdfilmizlesene.now/",
+    },
+    "requestHeaders": {
+      "Referer": "https://rapidvid.org/",
+    },
+    "ttl": 900000,
+    "url": "https://s25.cdnimgs9087.shop/mi/G3OjMJ5bMJygMKVhZwNlZl5PoUIlLKxhZGN4ZUNhESIOGNd0zxL2EhnJ1apmxjBQphp2uipNs0xi25vr1",
+  },
+]
+`;
+
+exports[`RapidVid player config page 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "RapidVid",
+    "meta": {
+      "extractorId": "rapidvid",
+      "height": 800,
+      "referer": "https://www.fullhdfilmizlesene.now/",
+    },
+    "requestHeaders": {
+      "Referer": "https://rapidvid.org/",
+    },
+    "ttl": 900000,
+    "url": "https://s26.cdnimg1399.shop/me/FJ5wMKO0nJ9hYwVjZGNhExuRYxWfqIWurF54ZwL0YxEIDHjhEzyfoJWioNd0zxL2EhnJ1aZGZ5BF5mnT9js0xi26vr1",
+  },
+]
+`;

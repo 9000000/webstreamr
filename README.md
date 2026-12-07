@@ -35,8 +35,8 @@
 ## Features
 
 - 🎬 Movies and series, looked up by IMDb or TMDB id
-- 🌍 16 languages from 35 sources, plus a multi-language group
-- 🧩 32 file hoster extractors, each one can be switched off per user
+- 🌍 17 languages from 36 sources, plus a multi-language group
+- 🧩 33 file hoster extractors, each one can be switched off per user
 - 📺 Works in **Stremio** and **Nuvio**
 - 🎚️ Per-user options: languages, excluded resolutions, disabled extractors, error display, external URLs
 - 🛡️ Optional [MediaFlow Proxy](#mediaflow-proxy) for IP-locked hosters and [FlareSolverr](#flaresolverr_endpoint) for Cloudflare-protected sites
@@ -94,11 +94,12 @@ The page works on desktop and mobile.
 | 🇲🇽 Spanish (Latin American) | CineHDPlus, Cuevana, Embed69, HomeCine, VerHdLink |
 | 🇮🇳 Tamil | 4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MalluMV, MoviesDrive, TamilYogi |
 | 🇮🇳 Telugu | 4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MalluMV, MoviesDrive |
+| 🇹🇷 Turkish | FullHDFilmizlesene |
 
 <details>
 <summary><strong>Extractors (file hosters)</strong></summary>
 
-AbStream, AllMovieLand, DoodStream, Dropload, Fastream, FileLions, FileMoon, FirePlayer, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, MyCima, PixelDrain, RgShows, SaveFiles, StreamEmbed, Streamtape, StreamWish, SuperVideo, Uqload, Vidara, Vidmoly, Vidora, Vidrock, Vidsonic, VidSrc, VixSrc, VOE, YouTube
+AbStream, AllMovieLand, DoodStream, Dropload, Fastream, FileLions, FileMoon, FirePlayer, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, MyCima, PixelDrain, RapidVid, RgShows, SaveFiles, StreamEmbed, Streamtape, StreamWish, SuperVideo, Uqload, Vidara, Vidmoly, Vidora, Vidrock, Vidsonic, VidSrc, VixSrc, VOE, YouTube
 
 </details>
 
@@ -124,6 +125,7 @@ This fork is based on [webstreamr/webstreamr](https://github.com/webstreamr/webs
 | **MalluMV** | Malayalam, Tamil, Telugu, Kannada and Hindi movies (mallumv.study), matched by title and year. Files play from PixelDrain directly or through HubCloud. Series are skipped, the site only offers whole seasons as one file. |
 | **HubCloud `/video/` links** | HubCloud pages in the newer `/video/` format are extracted too, and "4K" in a file name counts as 2160p. |
 | **MyCima** | Arabic source (mycima.house) for movies and series, matched by title, year, season and episode. MyCima's own player serves plain MP4 files that play without MediaFlow Proxy; FileMoon, VidHide and Mixdrop embeds are passed on for MFP users. Most titles keep their original audio with burned-in Arabic subtitles, so stream titles say "Arabic subs" or "Arabic dub". |
+| **FullHDFilmizlesene** | Turkish movie source (fullhdfilmizlesene.now), matched by original title and year. Streams come from RapidVid as 1080p HLS, usually with Turkish and original audio tracks. |
 | **Vidmoly** | Extractor for vidmoly embeds, which play directly as HLS without MediaFlow Proxy. |
 | **Updated domains** | Moved domains for Cuevana, 4KHDHub, Frembed, HDHub4u, StreamKiste, Kokoshka and Movix. |
 
