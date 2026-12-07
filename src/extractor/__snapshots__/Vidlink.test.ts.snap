@@ -1,0 +1,141 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Vidlink breaking bad s01e01 1`] = `
+[
+  {
+    "format": "mp4",
+    "label": "Vidlink mwVault",
+    "meta": {
+      "bytes": 134884311,
+      "extractorId": "vidlink",
+      "height": 360,
+    },
+    "ttl": 3600000,
+    "url": "https://bcdn.hakunaymatata.com/resource/h265/40d9215d7a1197e7f7322196e0fb4948.mp4?sign=e2dc00fe25818e8759b4787f03c6da00&t=1796615552",
+  },
+  {
+    "format": "mp4",
+    "label": "Vidlink mwVault",
+    "meta": {
+      "bytes": 157656281,
+      "extractorId": "vidlink",
+      "height": 480,
+    },
+    "ttl": 3600000,
+    "url": "https://bcdn.hakunaymatata.com/resource/h265/bf2bc2a402a6ce9825052dc9a135e11b.mp4?sign=af4f93b6cff80048e7a72202f214477a&t=1796644798",
+  },
+  {
+    "format": "mp4",
+    "label": "Vidlink mwVault",
+    "meta": {
+      "bytes": 373257264,
+      "extractorId": "vidlink",
+      "height": 720,
+    },
+    "ttl": 3600000,
+    "url": "https://bcdn.hakunaymatata.com/resource/h265/922af3a734c80256cda7351b48c06265.mp4?sign=e700e8556cedb24e342c8a8b77a52f8d&t=1796644982",
+  },
+  {
+    "format": "mp4",
+    "label": "Vidlink mwVault",
+    "meta": {
+      "bytes": 749466133,
+      "extractorId": "vidlink",
+      "height": 1080,
+    },
+    "ttl": 3600000,
+    "url": "https://bcdn.hakunaymatata.com/resource/h265/821136a95a22298e0cba9b3fad4a453e.mp4?sign=174e7d246c78c73147a1fa6ad775f6d8&t=1796645865",
+  },
+]
+`;
+
+exports[`Vidlink hls playlist 1`] = `
+[
+  {
+    "format": "mp4",
+    "label": "Vidlink storm",
+    "meta": {
+      "extractorId": "vidlink",
+      "height": 720,
+    },
+    "requestHeaders": {
+      "referer": "https://example.com/",
+    },
+    "ttl": 3600000,
+    "url": "https://cdn.example.com/mp4/900001/720.mp4",
+  },
+  {
+    "format": "hls",
+    "label": "Vidlink storm",
+    "meta": {
+      "extractorId": "vidlink",
+      "height": 1080,
+    },
+    "ttl": 3600000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9jZG4uZXhhbXBsZS5jb20vaGxzLzkwMDAwMS9wbGF5bGlzdC5tM3U4IiwiaCI6eyJyZWZlcmVyIjoiaHR0cHM6Ly9leGFtcGxlLmNvbS8ifX0/vQbn4A3K0JMIZu1W6HSuS74NfR_5SHlC/playlist.m3u8",
+  },
+]
+`;
+
+exports[`Vidlink hls playlist without headers 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "Vidlink storm",
+    "meta": {
+      "extractorId": "vidlink",
+    },
+    "ttl": 3600000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9jZG4uZXhhbXBsZS5jb20vaGxzLzkwMDAwMy9wbGF5bGlzdC5tM3U4IiwiaCI6e319/RcX04lJerZo_A4qDg0xGNnG7vym8v0cE/playlist.m3u8",
+  },
+]
+`;
+
+exports[`Vidlink inception 1`] = `
+[
+  {
+    "format": "mp4",
+    "label": "Vidlink mwVault",
+    "meta": {
+      "bytes": 777303372,
+      "extractorId": "vidlink",
+      "height": 360,
+    },
+    "ttl": 3600000,
+    "url": "https://bcdn.hakunaymatata.com/bt/63ee0f898b116dda97c96443b1fc839d.mp4?sign=5b872b99435a0f0fe3f75c016f6888f1&t=1796551577",
+  },
+  {
+    "format": "mp4",
+    "label": "Vidlink mwVault",
+    "meta": {
+      "bytes": 888312785,
+      "extractorId": "vidlink",
+      "height": 480,
+    },
+    "ttl": 3600000,
+    "url": "https://bcdn.hakunaymatata.com/resource/a58dd00af907b9b8cc3b5c04b1a422c9.mp4?sign=ca640b28bd6a27fe23e292901befcfb9&t=1796551201",
+  },
+  {
+    "format": "mp4",
+    "label": "Vidlink mwVault",
+    "meta": {
+      "bytes": 2414667149,
+      "extractorId": "vidlink",
+      "height": 1080,
+    },
+    "ttl": 3600000,
+    "url": "https://bcdn.hakunaymatata.com/tran-audio/20250609/1342d59d48fb22675d2b3dd4ed2ce8a5.mp4?sign=5b5ff33a77ffcdaee56c8ca804ea4b06&t=1796551728",
+  },
+  {
+    "format": "mp4",
+    "label": "Vidlink mwVault",
+    "meta": {
+      "bytes": 9204270701,
+      "extractorId": "vidlink",
+      "height": 2160,
+    },
+    "ttl": 3600000,
+    "url": "https://bcdn.hakunaymatata.com/atlantic_4k/23cf3175d733ed5cd0126ac38c7ea129.mp4?sign=49ebf993359a357066e01b0a4ed70812&t=1796551577",
+  },
+]
+`;

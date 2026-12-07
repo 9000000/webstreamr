@@ -1,0 +1,4 @@
+#EXTM3U
+#EXTINF:6.0,
+seg0.ts
+#EXT-X-ENDLIST

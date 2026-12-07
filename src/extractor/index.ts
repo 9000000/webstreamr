@@ -27,6 +27,7 @@ import { StreamWish } from './StreamWish';
 import { SuperVideo } from './SuperVideo';
 import { Uqload } from './Uqload';
 import { Vidara } from './Vidara';
+import { Vidlink } from './Vidlink';
 import { Vidmoly } from './Vidmoly';
 import { Vidnest } from './Vidnest';
 import { Vidora } from './Vidora';
@@ -72,6 +73,7 @@ export const createExtractors = (fetcher: Fetcher): Extractor[] => {
     new SuperVideo(fetcher),
     new Uqload(fetcher),
     new Vidara(fetcher),
+    new Vidlink(fetcher),
     new Vidmoly(fetcher),
     new Vidnest(fetcher),
     new Vidora(fetcher),

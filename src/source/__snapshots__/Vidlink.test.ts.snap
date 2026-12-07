@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Vidlink handle breaking bad s01e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Breaking Bad S01E01",
+    },
+    "url": "https://vidlink.pro/tv/1396/1/1",
+  },
+]
+`;
+
+exports[`Vidlink handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Inception (2010)",
+    },
+    "url": "https://vidlink.pro/movie/27205",
+  },
+]
+`;

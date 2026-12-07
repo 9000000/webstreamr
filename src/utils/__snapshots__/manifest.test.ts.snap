@@ -11,7 +11,7 @@ exports[`buildManifest default manifest 1`] = `
   "config": [
     {
       "key": "multi",
-      "title": "Multi 🌐 (4KHDHub, AllMovieLand, AniZone, AnimeSalt, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, MoviesDrive, RgShows, VidSrc, Vidnest, Vidrock, VixSrc)",
+      "title": "Multi 🌐 (4KHDHub, AllMovieLand, AniZone, AnimeSalt, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, MoviesDrive, RgShows, VidSrc, Vidlink, Vidnest, Vidrock, VixSrc)",
       "type": "checkbox",
     },
     {
@@ -186,7 +186,7 @@ exports[`buildManifest default manifest 1`] = `
 
 Supported languages: Albanian, Arabic, Bulgarian, Bengali, German, English, Castilian Spanish, French, Gujarati, Hindi, Italian, Japanese, Kannada, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu, Turkish
 
-Supported sources: 4KHDHub, AllMovieLand, AnimeSalt, AniZone, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Filmpalast, Frembed, FrenchCloud, FullHDFilmizlesene, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MalluMV, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, MyCima, RgShows, StreamKiste, TamilYogi, VerHdLink, Vidnest, Vidrock, VidSrc, VixSrc
+Supported sources: 4KHDHub, AllMovieLand, AnimeSalt, AniZone, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Filmpalast, Frembed, FrenchCloud, FullHDFilmizlesene, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MalluMV, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, MyCima, RgShows, StreamKiste, TamilYogi, VerHdLink, Vidlink, Vidnest, Vidrock, VidSrc, VixSrc
 
 Supported extractors: ",
   "id": "webstreamr",
