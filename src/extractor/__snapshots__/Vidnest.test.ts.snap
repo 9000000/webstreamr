@@ -1,0 +1,69 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Vidnest drops dead playlists 1`] = `[]`;
+
+exports[`Vidnest ophim inception 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "Vidnest ophim",
+    "meta": {
+      "extractorId": "vidnest",
+      "height": 480,
+    },
+    "ttl": 10800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tNWYtY2YuZWFybi05LndvcmtlcnMuZGV2L2hscy9leUpvSWpwN0lrTnZiMnRwWlNJNklrVmtaMlV0UTJGamFHVXRRMjl2YTJsbFBYVnliSEJ5WldacGVEMWhTRkl3WTBoTk5reDVPWHBaYlU1clltcGpkV0ZIUm5Ka1Z6Vm9aVmN4YUdSSFJqQlpVelZxWWpJd2RtSkhPVE5NZWxFMFRVaEJkazFVYXpWT1ZFMHpUVlJKZG1ScVJYWk5WRUUwVDFSQk1FNVRPRHB6YVdkdVBUVTRZbU00WmpreFltSmpOakUyTUdJMFlUQTVOMlE0T0dReE56Y3lObVZrT25ROU1UYzVOalkzTmpRME1TSXNJbEpsWm1WeVpYSWlPaUpvZEhSd2N6b3ZMMkZ3YVRZdVlXOXVaWEp2YjIwdVkyOXRMeUlzSWxWelpYSXRRV2RsYm5RaU9pSmpiMjB1WTI5dGJYVnVhWFI1TG05dVpYSnZiMjB2TlRBd01qQXdPRGdnS0V4cGJuVjRPeUJWT3lCQmJtUnliMmxrSURFek95QmxibDlWVXpzZ1VtVmtiV2s3SUVKMWFXeGtMMVJSTTBFdU1qTXdPVEF4TGpBd01Uc2dRM0p2Ym1WMEx6RTBOUzR3TGpjMU9ESXVNQ2tpTENKNExXMWlMWFJ2YTJWdUlqb2lSV1JuWlMxRFlXTm9aUzFEYjI5cmFXVTlkWEpzY0hKbFptbDRQV0ZJVWpCalNFMDJUSGs1ZWxsdFRtdGlhbU4xWVVkR2NtUlhOV2hsVnpGb1pFZEdNRmxUTldwaU1qQjJZa2M1TTB4NlVUUk5TRUYyVFZSck5VNVVUVE5OVkVsMlpHcEZkazFVUVRSUFZFRXdUbE00T25OcFoyNDlOVGhpWXpobU9URmlZbU0yTVRZd1lqUmhNRGszWkRnNFpERTNOekkyWldRNmREMHhOemsyTmpjMk5EUXhJbjBzSW5VaU9pSm9kSFJ3Y3pvdkwzTmlZMlJ1Tnk1b1lXdDFibUY1YldGMFlYUmhMbU52YlM5c2IzY3ZORGd3Y0M4eE9UazFNemN4TWk5Mk1TOHhNRGc1TURRMUwybHVaR1Y0TG0xd1pDSjkvbWFzdGVyLm0zdTgiLCJoIjp7fX0/-y_JhQuswp3H5URNPrxq962FhOY3lnsf/playlist.m3u8",
+  },
+]
+`;
+
+exports[`Vidnest primesrc breaking bad s01e01 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "Vidnest primesrc",
+    "meta": {
+      "extractorId": "vidnest",
+      "height": 720,
+    },
+    "ttl": 10800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly93ZWItdXRpbHMuZWFybi0xNi53b3JrZXJzLmRldi9obHMvZXlKMUlqb2lhSFIwY0hNNkx5OTFaMk10WTJSdUxXTmhZMmhwYm1jdGJqTmxjakJ3ZG5KcmVHMXpiVzluZG5SbExtTnNiM1ZrZDJsdVpHOTNMWEp2ZFhSbExtTnZiUzlsYm1kcGJtVXZhR3h6TWkxakx6QXhMekUzTURnNEwzZHhhblpwYURacmVIVnRiMThzYml3dWRYSnNjMlYwTDIxaGMzUmxjaTV0TTNVNFAzUTliRmRhY25kdVFURklNVVZtVldKWFExRmxZMmxPUTFCNk5rUlBUM040WXpabE9GWnVRemhPTlhwT1p5WnpQVEUzT1RZMk56azRNVGNtWlQweE5EUXdNQ1ptUFRnMU5EUXlOelUxSm01dlpHVTlVak4yYm5wWVlsQkxhMFZIUWs0MGIyRnpkSFJFWVU1VVRHeHlNMU5UTjFCUk15OXpNbXRtSzBkTE5EMG1hVDB4TnpJdU5qZ21jM0E5TWpVd01DWmhjMjQ5TVRNek16VW1jVDF1Sm5KeFBXWlNNVGxITURkcVZFZFhZa1J1UVZORVVqRnZhVVJVTkRBMmNqaEVhelV3VlZZNFptbElPVFVpTENKd0lqb3hMQ0oySWpvaWFIUjBjSE02THk5MmIyVXVjM2d2WlM5M2NXcDJhV2cyYTNoMWJXOGlmUS9tYXN0ZXIubTN1OCIsImgiOnt9fQ/ZenXU_A5hIOXvoKK5RTrBRyY5P1Dnd4B/playlist.m3u8",
+  },
+]
+`;
+
+exports[`Vidnest vidzee inception mkv 1`] = `
+[
+  {
+    "format": "unknown",
+    "label": "Vidnest vidzee",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "vidnest",
+    },
+    "requestHeaders": {
+      "Referer": "https://s3.streamflixserver.site/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
+    },
+    "ttl": 10800000,
+    "url": "https://s3.streamflixserver.site/movies/2010/inception.mkv",
+  },
+]
+`;
+
+exports[`Vidnest yflix inception 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "Vidnest yflix",
+    "meta": {
+      "extractorId": "vidnest",
+      "height": 536,
+    },
+    "ttl": 10800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9wd2Nsb3VkLmFuaW1hbmdhLmZ1bi9obHMvYUhSMGNITTZMeTlvWjNCc1lYbGpaRzR1WTI5dEwzTjBjbVZoYlM5RWRHOXlSWEJTTUdWbmR6TTJZbk4yU0RoR1NtTm5MMnRxYUdocGRXRm9hWFZvWjJsb1pHWXZNVGM1TmpjeU16UXhPUzgyTVRBNU1qa3lOeTl0WVhOMFpYSXViVE4xT0EvbWFzdGVyLm0zdTgiLCJoIjp7IkFjY2VwdCI6ImFwcGxpY2F0aW9uL3ZuZC5hcHBsZS5tcGVndXJsLGFwcGxpY2F0aW9uL3gtbXBlZ1VSTCwqLyoiLCJDb25uZWN0aW9uIjoia2VlcC1hbGl2ZSIsIlJlZmVyZXIiOiJodHRwczovL3B3Y2xvdWQuYW5pbWFuZ2EuZnVuLyIsIlVzZXItQWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTM3LjAuMC4wIFNhZmFyaS81MzcuMzYifX0/plkU_U44oh4hnXBd_pg-iNRKx0sbCMWM/playlist.m3u8",
+  },
+]
+`;

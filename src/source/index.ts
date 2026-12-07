@@ -33,6 +33,7 @@ import { Source } from './Source';
 import { StreamKiste } from './StreamKiste';
 import { TamilYogi } from './TamilYogi';
 import { VerHdLink } from './VerHdLink';
+import { Vidnest } from './Vidnest';
 import { Vidrock } from './Vidrock';
 import { VidSrc } from './VidSrc';
 import { VixSrc } from './VixSrc';
@@ -51,6 +52,7 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new VidSrc(),
     new RgShows(fetcher),
     new Vidrock(fetcher),
+    new Vidnest(fetcher),
     new Filmi2k(fetcher),
     new Filmi9(fetcher),
     new Filmifen(fetcher),

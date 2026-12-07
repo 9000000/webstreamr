@@ -27,6 +27,7 @@ import { SuperVideo } from './SuperVideo';
 import { Uqload } from './Uqload';
 import { Vidara } from './Vidara';
 import { Vidmoly } from './Vidmoly';
+import { Vidnest } from './Vidnest';
 import { Vidora } from './Vidora';
 import { Vidrock } from './Vidrock';
 import { Vidsonic } from './Vidsonic';
@@ -70,6 +71,7 @@ export const createExtractors = (fetcher: Fetcher): Extractor[] => {
     new Uqload(fetcher),
     new Vidara(fetcher),
     new Vidmoly(fetcher),
+    new Vidnest(fetcher),
     new Vidora(fetcher),
     new Vidrock(fetcher),
     new Vidsonic(fetcher),

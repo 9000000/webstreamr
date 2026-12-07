@@ -1,0 +1,119 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Vidnest handle breaking bad s01e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Breaking Bad S01E01",
+    },
+    "url": "https://promox.vidnest.fun/yflix/tv/1396/1/1",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Breaking Bad S01E01",
+    },
+    "url": "https://promox.vidnest.fun/rogflix/tv/1396/1/1",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Breaking Bad S01E01",
+    },
+    "url": "https://promox.vidnest.fun/vidzee/tv/1396/1/1",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Breaking Bad S01E01",
+    },
+    "url": "https://promox.vidnest.fun/flixhq/tv/1396/1/1",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Breaking Bad S01E01",
+    },
+    "url": "https://promox.vidnest.fun/ophim/tv/1396/1/1",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Breaking Bad S01E01",
+    },
+    "url": "https://promox.vidnest.fun/primesrc/tv/1396/1/1",
+  },
+]
+`;
+
+exports[`Vidnest handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Inception (2010)",
+    },
+    "url": "https://promox.vidnest.fun/yflix/movie/27205",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Inception (2010)",
+    },
+    "url": "https://promox.vidnest.fun/rogflix/movie/27205",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Inception (2010)",
+    },
+    "url": "https://promox.vidnest.fun/vidzee/movie/27205",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Inception (2010)",
+    },
+    "url": "https://promox.vidnest.fun/flixhq/movie/27205",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Inception (2010)",
+    },
+    "url": "https://promox.vidnest.fun/ophim/movie/27205",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "title": "Inception (2010)",
+    },
+    "url": "https://promox.vidnest.fun/primesrc/movie/27205",
+  },
+]
+`;

@@ -183,9 +183,16 @@ export class HlsProxyController {
 
   private toSegment(data: Buffer, upstreamContentType: unknown): Segment {
     const stripped = stripHlsSegmentDisguise(data);
-    const isTransportStream = stripped[0] === 0x47;
+    if (stripped[0] === 0x47) {
+      return { data: stripped, contentType: 'video/mp2t' };
+    }
 
-    return { data: stripped, contentType: isTransportStream ? 'video/mp2t' : `${upstreamContentType ?? 'application/octet-stream'}` };
+    // fragmented MP4 segments start with a box like "moof", hosters serve them as images too
+    if (['moof', 'ftyp', 'styp', 'sidx'].includes(stripped.subarray(4, 8).toString('latin1'))) {
+      return { data: stripped, contentType: 'video/mp4' };
+    }
+
+    return { data: stripped, contentType: `${upstreamContentType ?? 'application/octet-stream'}` };
   }
 
   private sendSegment(res: Response, segment: Segment) {
