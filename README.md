@@ -35,8 +35,8 @@
 ## Features
 
 - 🎬 Movies and series, looked up by IMDb or TMDB id
-- 🌍 14 languages from 30 sources, plus a multi-language group
-- 🧩 22 file hoster extractors, each one can be switched off per user
+- 🌍 13 languages from 32 sources, plus a multi-language group
+- 🧩 29 file hoster extractors, each one can be switched off per user
 - 📺 Works in **Stremio** and **Nuvio**
 - 🎚️ Per-user options: languages, excluded resolutions, disabled extractors, error display, external URLs
 - 🛡️ Optional [MediaFlow Proxy](#mediaflow-proxy) for IP-locked hosters and [FlareSolverr](#flaresolverr_endpoint) for Cloudflare-protected sites
@@ -56,7 +56,7 @@ docker run -d --name webstreamr -p 51546:51546 \
   webstreamr
 ```
 
-Open `http://<your-host>:51546/configure`, pick your languages and install. To update, run both commands again after `docker rm -f webstreamr`. For FlareSolverr and easier updates, use the [Docker Compose setup](#docker-compose-this-fork).
+Open `http://<your-host>:51546/configure`, pick your languages and install. To update, run both commands again after `docker rm -f webstreamr`. For FlareSolverr and easier updates, use the [Docker Compose setup](#docker-compose).
 
 ## Install page
 
@@ -77,25 +77,25 @@ The page works on desktop and mobile.
 
 | Language | Sources |
 | --- | --- |
-| 🌐 Multi | 4KHDHub, AnimeSalt, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, RgShows, VidSrc, VixSrc |
+| 🌐 Multi | 4KHDHub, AnimeSalt, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, MoviesDrive, RgShows, Vidrock, VidSrc, VixSrc |
 | 🇦🇱 Albanian | Kokoshka |
 | 🇧🇬 Bulgarian | Filmi2k |
 | 🇫🇷 French | Frembed, FrenchCloud, Movix |
-| 🇩🇪 German | Einschalten, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste |
+| 🇩🇪 German | Einschalten, Filmpalast, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste |
 | 🇮🇳 Gujarati | HDHub4u |
-| 🇮🇳 Hindi | 4KHDHub, AnimeSalt, HDHub4u, TamilYogi |
+| 🇮🇳 Hindi | 4KHDHub, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi |
 | 🇮🇹 Italian | Eurostreaming, MostraGuarda, VixSrc |
 | 🇮🇳 Malayalam | HDHub4u |
 | 🇮🇳 Punjabi | HDHub4u |
-| 🇪🇸 Spanish (Castilian) | CineHDPlus, Cuevana, HomeCine, VerHdLink |
-| 🇲🇽 Spanish (Latin American) | CineHDPlus, Cuevana, HomeCine, VerHdLink |
-| 🇮🇳 Tamil | 4KHDHub, AnimeSalt, HDHub4u, TamilYogi |
-| 🇮🇳 Telugu | 4KHDHub, AnimeSalt, HDHub4u |
+| 🇪🇸 Spanish (Castilian) | CineHDPlus, Cuevana, Embed69, HomeCine, VerHdLink |
+| 🇲🇽 Spanish (Latin American) | CineHDPlus, Cuevana, Embed69, HomeCine, VerHdLink |
+| 🇮🇳 Tamil | 4KHDHub, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi |
+| 🇮🇳 Telugu | 4KHDHub, AnimeSalt, HDHub4u, MoviesDrive |
 
 <details>
 <summary><strong>Extractors (file hosters)</strong></summary>
 
-AbStream, DoodStream, Dropload, Fastream, FileLions, FileMoon, FirePlayer, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, RgShows, SaveFiles, StreamEmbed, Streamtape, SuperVideo, Uqload, Vidora, VidSrc, VixSrc, VOE, YouTube
+AbStream, DoodStream, Dropload, Fastream, FileLions, FileMoon, FirePlayer, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, RgShows, SaveFiles, StreamEmbed, Streamtape, StreamWish, SuperVideo, Uqload, Vidara, Vidmoly, Vidora, Vidrock, Vidsonic, VidSrc, VixSrc, VOE, YouTube
 
 </details>
 
@@ -103,7 +103,7 @@ Sources that are offline or behind a hard Cloudflare block can be turned off wit
 
 ## What's new in this fork
 
-This fork tracks [webstreamr/webstreamr](https://github.com/webstreamr/webstreamr) and adds:
+This fork is based on [webstreamr/webstreamr](https://github.com/webstreamr/webstreamr) and adds:
 
 | Change | Details |
 | --- | --- |
@@ -122,9 +122,9 @@ This fork tracks [webstreamr/webstreamr](https://github.com/webstreamr/webstream
 
 ## Self-hosting
 
-### Docker Compose (this fork)
+### Docker Compose
 
-Builds the image straight from this repository and runs FlareSolverr next to it:
+Builds the image from this repository and runs FlareSolverr next to it:
 
 ```yaml
 name: webstreamr
@@ -161,23 +161,6 @@ docker compose up -d --build
 ```
 
 Then open `http://<your-host>:51546/configure`.
-
-### Docker (upstream image)
-
-```shell
-docker run \
-  --detach=true \
-  --name webstreamr \
-  --rm \
-  --pull always \
-  --publish 51546:51546 \
-  --env TMDB_ACCESS_TOKEN="YOUR_TOKEN" \
-  --volume /tmp:/tmp \
-  webstreamr/webstreamr
-```
-
-> [!NOTE]
-> The `webstreamr/webstreamr` image is built from upstream and does not include the changes of this fork.
 
 ## How caching works
 
@@ -282,10 +265,10 @@ Port of the node web server. Default: `51546`
 
 #### `PROXY_CONFIG`
 
-Proxies to use per domain. Supports minimatch. E.g. `dood.to:http://USERNAME:PASSWORD@IP:PORT,*:socks5://172.17.0.1:1080` uses an HTTP proxy for dood.to and a SOCKS5 proxy for all other domains.
+Proxies to use per domain. Supports minimatch. E.g. `example.com:http://USERNAME:PASSWORD@IP:PORT,*:socks5://172.17.0.1:1080` uses an HTTP proxy for example.com and a SOCKS5 proxy for all other domains.
 
 Some hosters are picky about IPs. A residential IP works best.
-Otherwise use a VPN / proxy like Cloudflare WARP. DoodStream does not work with WARP; free Webshare proxies seem to work with it.
+Otherwise use a VPN / proxy like Cloudflare WARP.
 
 ## MediaFlow Proxy
 
@@ -295,7 +278,7 @@ It is needed because some hosters IP-lock streams, and the add-on does not run o
 
 These hosters only work with MediaFlow Proxy:
 
-`Fastream` · `FileLions` · `FileMoon` · `LuluStream` · `Mixdrop` · `Streamtape` · `VOE`
+`DoodStream` · `Fastream` · `FileLions` · `FileMoon` · `LuluStream` · `Mixdrop` · `Streamtape` · `Uqload` · `VOE`
 
 MediaFlow Proxy can be self-hosted or bought as a bundle from [ElfHosted](https://docs.elfhosted.com/app/mediaflow-proxy/).
 
