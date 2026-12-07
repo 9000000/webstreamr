@@ -26,6 +26,7 @@ import { MostraGuarda } from './MostraGuarda';
 import { Movie2k } from './Movie2k';
 import { MoviesDrive } from './MoviesDrive';
 import { Movix } from './Movix';
+import { MyCima } from './MyCima';
 import { RgShows } from './RgShows';
 import { Source } from './Source';
 import { StreamKiste } from './StreamKiste';
@@ -58,6 +59,8 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new AllMovieLand(fetcher),
     new MalluMV(fetcher),
     new TamilYogi(fetcher),
+    // AR
+    new MyCima(fetcher),
     // AL
     new Kokoshka(fetcher),
     // ES / MX

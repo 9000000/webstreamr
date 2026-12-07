@@ -1,0 +1,86 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`MyCima handle Avatar: Fire and Ash 2025 dubbed and subtitled 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ar",
+      ],
+      "referer": "https://mycima.house/",
+      "title": "Avatar: Fire and Ash (2025) · Arabic dub",
+    },
+    "url": "https://mycima-my.com/?edn_player=kwjYmKfFKaVJ",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ar",
+      ],
+      "referer": "https://mycima.house/",
+      "title": "Avatar: Fire and Ash (2025) · Arabic dub",
+    },
+    "url": "https://vidhideplus.com/embed/x2khs80sbjsi",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ar",
+      ],
+      "referer": "https://mycima.house/",
+      "title": "Avatar: Fire and Ash (2025) · Arabic dub",
+    },
+    "url": "https://filemoon.sx/e/1peebyd1aoau",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ar",
+      ],
+      "referer": "https://mycima.house/",
+      "title": "Avatar: Fire and Ash (2025) · Arabic subs",
+    },
+    "url": "https://mycima-my.com/?edn_player=JKZpHIXE9j24",
+  },
+]
+`;
+
+exports[`MyCima handle Oppenheimer 2023 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ar",
+      ],
+      "referer": "https://mycima.house/",
+      "title": "Oppenheimer (2023) · Arabic subs",
+    },
+    "url": "https://filemoon.sx/e/m8idl4007gau",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ar",
+      ],
+      "referer": "https://mycima.house/",
+      "title": "Oppenheimer (2023) · Arabic subs",
+    },
+    "url": "https://mxdrop.to/e/pjmnjnevflp9xrhttps://mxdrop.to",
+  },
+]
+`;
+
+exports[`MyCima handle Squid Game s2e1 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ar",
+      ],
+      "referer": "https://mycima.house/",
+      "title": "Squid Game S02E01 · Arabic subs",
+    },
+    "url": "https://filemoon.sx/e/kdxzvmmlcd5r",
+  },
+]
+`;
