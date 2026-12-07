@@ -32,8 +32,8 @@ describe('Movix', () => {
   });
 
   test.each([
-    ['movie', new TmdbId(999001, undefined, undefined), 'Unknown (2020)'],
-    ['series', new TmdbId(999002, 1, 1), 'Unknown S01E01'],
+    ['movie' as const, new TmdbId(999001, undefined, undefined), 'Unknown (2020)'],
+    ['series' as const, new TmdbId(999002, 1, 1), 'Unknown S01E01'],
   ])('%s without tmdb_details', async (type, tmdbId, title) => {
     const playerLinks = { player_links: [{ decoded_url: 'https://example.com/video' }] };
     const fetcher = {
