@@ -1,0 +1,135 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`TamilYogi handle Fifties Professionals s1e3 with "Epi" server names 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/tvshows/fifties-professionals-2026-season-01-tamil-dubbed/",
+      "title": "Fifties Professionals 2026 Season 01 (Tamil Dubbed) S01E03",
+    },
+    "url": "https://vidmoly.org/embed-6rmiqddbzt22.html",
+  },
+]
+`;
+
+exports[`TamilYogi handle Hope 2026 listed on two pages 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/movies/hope-2026-2/",
+      "title": "Hope (2026)",
+    },
+    "url": "https://player.abyssplayer.com/UoSsTDC7d",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/movies/hope-2026-2/",
+      "title": "Hope (2026)",
+    },
+    "url": "https://vidara.so/e/bJCWkUt8E49xf",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/movies/hope-2026-2/",
+      "title": "Hope (2026)",
+    },
+    "url": "https://vidmoly.org/embed-r4u9jz1jojzx.html",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/movies/hope-2026-2/",
+      "title": "Hope (2026)",
+    },
+    "url": "https://morencius.com/embed/7hbacpj7abuu",
+  },
+]
+`;
+
+exports[`TamilYogi handle Invictus 2009 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/movies/invictus-2009/",
+      "title": "Invictus (2009)",
+    },
+    "url": "https://player.abyssplayer.com/2QhfhsRhT",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/movies/invictus-2009/",
+      "title": "Invictus (2009)",
+    },
+    "url": "https://vidara.so/e/WeOj0WYlMchg0",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/movies/invictus-2009/",
+      "title": "Invictus (2009)",
+    },
+    "url": "https://vidmoly.org/embed-trq1jyseattf.html",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/movies/invictus-2009/",
+      "title": "Invictus (2009)",
+    },
+    "url": "https://morencius.com/embed/e6joyj40x08z",
+  },
+]
+`;
+
+exports[`TamilYogi handle Jujutsu Kaisen s1e2 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/tvshows/jujutsu-kaisen/",
+      "title": "JUJUTSU KAISEN S01E02",
+    },
+    "url": "https://vidmoly.org/embed-ko1ww2zhkl90.html",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "referer": "https://tamilyogi.futbol/tvshows/jujutsu-kaisen/",
+      "title": "JUJUTSU KAISEN S01E02",
+    },
+    "url": "https://morencius.com/embed/jnvwprjq5rzy",
+  },
+]
+`;
+
+exports[`TamilYogi handle non-existent Jujutsu Kaisen episode gracefully 1`] = `[]`;
+
+exports[`TamilYogi handle non-existent movie gracefully 1`] = `[]`;

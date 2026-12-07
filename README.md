@@ -83,13 +83,13 @@ The page works on desktop and mobile.
 | 🇫🇷 French | Frembed, FrenchCloud, Movix |
 | 🇩🇪 German | Einschalten, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste |
 | 🇮🇳 Gujarati | HDHub4u |
-| 🇮🇳 Hindi | 4KHDHub, AnimeSalt, HDHub4u |
+| 🇮🇳 Hindi | 4KHDHub, AnimeSalt, HDHub4u, TamilYogi |
 | 🇮🇹 Italian | Eurostreaming, MostraGuarda, VixSrc |
 | 🇮🇳 Malayalam | HDHub4u |
 | 🇮🇳 Punjabi | HDHub4u |
 | 🇪🇸 Spanish (Castilian) | CineHDPlus, Cuevana, HomeCine, VerHdLink |
 | 🇲🇽 Spanish (Latin American) | CineHDPlus, Cuevana, HomeCine, VerHdLink |
-| 🇮🇳 Tamil | 4KHDHub, AnimeSalt, HDHub4u |
+| 🇮🇳 Tamil | 4KHDHub, AnimeSalt, HDHub4u, TamilYogi |
 | 🇮🇳 Telugu | 4KHDHub, AnimeSalt, HDHub4u |
 
 <details>
@@ -116,6 +116,8 @@ This fork tracks [webstreamr/webstreamr](https://github.com/webstreamr/webstream
 | **Reliable lazy extraction** | `/extract` links carry a label, so a stream is still found when re-extraction returns fewer results. Returns 404 instead of redirecting to `undefined`. |
 | **More German sources** | KinoKing (kinoking.cc) and Movie2k (movie2k.cx), for movies and series. |
 | **AnimeSalt** | Anime and cartoon source (animesalt.cx) for movies and series. Its FirePlayer streams carry Hindi, Tamil, Telugu, English and Japanese audio tracks in one HLS stream, up to 1080p. |
+| **TamilYogi** | Tamil and Tamil-dubbed source (tamilyogi.futbol) for movies and series. Movies are matched by the TMDB ID on the page; streams play through the Vidara, Vidmoly and FileLions (earnvids) extractors. |
+| **Vidmoly** | Extractor for vidmoly embeds, which play directly as HLS without MediaFlow Proxy. |
 | **Updated domains** | Moved domains for Cuevana, 4KHDHub, Frembed, HDHub4u, StreamKiste, Kokoshka and Movix. |
 
 ## Self-hosting

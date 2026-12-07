@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Vidmoly handle deleted file gracefully 1`] = `[]`;
+
+exports[`Vidmoly vidmoly.org /w/ link is normalized to the embed page 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "Vidmoly",
+    "meta": {
+      "extractorId": "vidmoly",
+      "height": 800,
+      "title": "Invictus (2009) Tamil",
+    },
+    "requestHeaders": {
+      "Referer": "https://vidmoly.org/",
+    },
+    "ttl": 10800000,
+    "url": "https://prx-1351-ant-20.vmget.online/hls2/01/03125/trq1jyseattf_n/master.m3u8?t=xdhIu7ex5ymEIAWKWINqThCFdJE11g8R0mgNNTgHAUI=&s=1796671285&e=43200&v=&srv=s-box-h-11&i=0.4&sp=0&asn=38924",
+  },
+]
+`;
+
+exports[`Vidmoly vidmoly.org embed 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "Vidmoly",
+    "meta": {
+      "extractorId": "vidmoly",
+      "height": 800,
+      "title": "Invictus (2009) Tamil",
+    },
+    "requestHeaders": {
+      "Referer": "https://vidmoly.org/",
+    },
+    "ttl": 10800000,
+    "url": "https://prx-1351-ant-20.vmget.online/hls2/01/03125/trq1jyseattf_n/master.m3u8?t=xdhIu7ex5ymEIAWKWINqThCFdJE11g8R0mgNNTgHAUI=&s=1796671285&e=43200&v=&srv=s-box-h-11&i=0.4&sp=0&asn=38924",
+  },
+]
+`;
+
+exports[`Vidmoly vidmoly.org with an unknown path is passed through 1`] = `[]`;

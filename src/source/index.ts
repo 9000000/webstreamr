@@ -27,6 +27,7 @@ import { Movix } from './Movix';
 import { RgShows } from './RgShows';
 import { Source } from './Source';
 import { StreamKiste } from './StreamKiste';
+import { TamilYogi } from './TamilYogi';
 import { VerHdLink } from './VerHdLink';
 import { Vidrock } from './Vidrock';
 import { VidSrc } from './VidSrc';
@@ -51,6 +52,8 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new Filmifen(fetcher),
     new Filmizip(fetcher),
     new AnimeSalt(fetcher),
+    // IN
+    new TamilYogi(fetcher),
     // AL
     new Kokoshka(fetcher),
     // ES / MX
