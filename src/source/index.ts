@@ -17,6 +17,7 @@ import { Frembed } from './Frembed';
 import { FrenchCloud } from './FrenchCloud';
 import { FullHDFilmizlesene } from './FullHDFilmizlesene';
 import { HDHub4u } from './HDHub4u';
+import { HiAnime } from './HiAnime';
 import { HomeCine } from './HomeCine';
 import { KinoGer } from './KinoGer';
 import { KinoKing } from './KinoKing';
@@ -62,6 +63,7 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new Filmizip(fetcher),
     new AnimeSalt(fetcher),
     new AniZone(fetcher),
+    new HiAnime(fetcher),
     // IN
     new AllMovieLand(fetcher),
     new MalluMV(fetcher),

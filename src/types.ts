@@ -100,6 +100,12 @@ export enum Format {
   unknown = 'unknown',
 }
 
+export interface SubtitleResult {
+  url: URL;
+  // ISO 639-2 code, e.g. eng
+  lang: string;
+}
+
 export interface InternalUrlResult {
   url: URL;
   format: Format;
@@ -111,6 +117,7 @@ export interface InternalUrlResult {
   ttl?: number;
   meta?: Meta;
   requestHeaders?: Record<string, string>;
+  subtitles?: SubtitleResult[];
 }
 
 export interface UrlResult {
@@ -124,4 +131,5 @@ export interface UrlResult {
   meta?: Meta;
   notWebReady?: boolean;
   requestHeaders?: Record<string, string>;
+  subtitles?: SubtitleResult[];
 }

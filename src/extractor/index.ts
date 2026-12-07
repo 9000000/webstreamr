@@ -15,6 +15,7 @@ import { HubCloud } from './HubCloud';
 import { HubDrive } from './HubDrive';
 import { KinoGer } from './KinoGer';
 import { LuluStream } from './LuluStream';
+import { MegaPlay } from './MegaPlay';
 import { Mixdrop } from './Mixdrop';
 import { MyCima } from './MyCima';
 import { PixelDrain } from './PixelDrain';
@@ -61,6 +62,7 @@ export const createExtractors = (fetcher: Fetcher): Extractor[] => {
     new HubDrive(fetcher, hubCloud),
     new KinoGer(fetcher),
     new LuluStream(fetcher),
+    new MegaPlay(fetcher),
     new Mixdrop(fetcher),
     new MyCima(fetcher),
     new PixelDrain(fetcher),

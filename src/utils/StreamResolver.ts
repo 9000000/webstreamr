@@ -245,6 +245,9 @@ export class StreamResolver {
           ...this.buildUrl(urlResult),
           name: this.buildName(ctx, urlResult),
           title: this.buildTitle(ctx, urlResult),
+          ...(urlResult.subtitles?.length && {
+            subtitles: urlResult.subtitles.map((subtitle, index) => ({ id: `${subtitle.lang}-${index}`, url: subtitle.url.href, lang: subtitle.lang })),
+          }),
           behaviorHints: {
             bingeGroup: `webstreamr-${urlResult.meta?.sourceId}-${urlResult.meta?.extractorId}-${urlResult.meta?.countryCodes?.join('_')}`,
             ...(urlResult.format !== Format.mp4 && { notWebReady: true }),

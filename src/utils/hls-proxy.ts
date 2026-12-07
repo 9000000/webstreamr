@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import { envGet } from './env';
 
-export type HlsProxyKind = 'playlist' | 'segment';
+export type HlsProxyKind = 'playlist' | 'segment' | 'subtitle';
 
 export interface HlsProxyTarget {
   url: URL;
@@ -41,6 +41,8 @@ const sign = (token: string): string => {
   return crypto.createHmac('sha256', secret).update(token).digest('base64url').substring(0, 32);
 };
 
+const HLS_PROXY_FILE_NAMES: Record<HlsProxyKind, string> = { playlist: 'playlist.m3u8', segment: 'segment.ts', subtitle: 'subtitle.vtt' };
+
 /**
  * Builds a URL pointing to the add-on's own HLS relay. Only URLs signed by this instance are relayed,
  * so the relay cannot be abused as an open proxy.
@@ -50,7 +52,7 @@ const sign = (token: string): string => {
 export const createHlsProxyUrl = (hostUrl: URL, kind: HlsProxyKind, url: URL, headers: Record<string, string>): URL => {
   const token = Buffer.from(JSON.stringify({ u: url.href, h: headers })).toString('base64url');
 
-  return new URL(`/hls/${token}/${sign(token)}/${kind === 'playlist' ? 'playlist.m3u8' : 'segment.ts'}`, envGet('HLS_PROXY_URL') ?? hostUrl);
+  return new URL(`/hls/${token}/${sign(token)}/${HLS_PROXY_FILE_NAMES[kind]}`, envGet('HLS_PROXY_URL') ?? hostUrl);
 };
 
 export const parseHlsProxyToken = (token: string, signature: string): HlsProxyTarget | undefined => {

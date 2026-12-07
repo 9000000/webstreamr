@@ -1,0 +1,91 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`MegaPlay frieren episode 1 dub 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "MegaPlay",
+    "meta": {
+      "extractorId": "megaplay",
+      "height": 1080,
+    },
+    "subtitles": [
+      {
+        "lang": "eng",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9oYzZrcC5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iNmFlMmU0NDkzZDlmMjcyZWFlZjhjYTQyOTFkNWQ3My9zdWJ0aXRsZXMvZW5nLTIudnR0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly9tZWdhcGxheS5idXp6LyJ9fQ/ItyDIuGTeGE4JQ_njAZ9s5FZgXq_1RZS/subtitle.vtt",
+      },
+    ],
+    "ttl": 10800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9mZXRjaDEubmV4YWJsb29tLnRvcC9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iNmFlMmU0NDkzZDlmMjcyZWFlZjhjYTQyOTFkNWQ3My9tYXN0ZXIubTN1OCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vbWVnYXBsYXkuYnV6ei8ifX0/hUSGreWfs6HYKbW1hI_2-uT_hInrqSFn/playlist.m3u8",
+  },
+]
+`;
+
+exports[`MegaPlay frieren episode 1 with subtitles 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "MegaPlay",
+    "meta": {
+      "extractorId": "megaplay",
+      "height": 1080,
+      "title": "Sousou no Frieren - Episode 1",
+    },
+    "subtitles": [
+      {
+        "lang": "ara",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tam1mZi5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9zdWJ0aXRsZXMvYXJhLTYudnR0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly9tZWdhcGxheS5idXp6LyJ9fQ/sWV6-5SefuyNJBvKYYPYyBKUhOQG73b8/subtitle.vtt",
+      },
+      {
+        "lang": "eng",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tam1mZi5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9zdWJ0aXRsZXMvZW5nLTIudnR0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly9tZWdhcGxheS5idXp6LyJ9fQ/UOHndZlB1D5WQp4CLtyiVh-6y2VWq9Bn/subtitle.vtt",
+      },
+      {
+        "lang": "fre",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tam1mZi5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9zdWJ0aXRsZXMvZnJlLTcudnR0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly9tZWdhcGxheS5idXp6LyJ9fQ/ZxwawHfMrvDPPH3kYTrrSGF1nRxu9v3J/subtitle.vtt",
+      },
+      {
+        "lang": "ger",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tam1mZi5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9zdWJ0aXRsZXMvZ2VyLTgudnR0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly9tZWdhcGxheS5idXp6LyJ9fQ/Zx1T84b9M0M3_vmUxYVU0YZqu_hsz9io/subtitle.vtt",
+      },
+      {
+        "lang": "ita",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tam1mZi5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9zdWJ0aXRsZXMvaXRhLTkudnR0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly9tZWdhcGxheS5idXp6LyJ9fQ/_LGrjYjX3T3y3Si2QHMplKu13I6YOT3W/subtitle.vtt",
+      },
+      {
+        "lang": "por",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tam1mZi5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9zdWJ0aXRsZXMvcG9yLTMudnR0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly9tZWdhcGxheS5idXp6LyJ9fQ/NI2BpltDgilthEpM9Y4Jg6_jon5v5cOk/subtitle.vtt",
+      },
+      {
+        "lang": "rus",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tam1mZi5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9zdWJ0aXRsZXMvcnVzLTEwLnZ0dCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vbWVnYXBsYXkuYnV6ei8ifX0/hC0a3BLR5bybtmjw_m60na26nFfqONwq/subtitle.vtt",
+      },
+      {
+        "lang": "spa",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tam1mZi5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9zdWJ0aXRsZXMvc3BhLTUudnR0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly9tZWdhcGxheS5idXp6LyJ9fQ/i-zOn-DIpwA0sWAGmCKlspplyXf4oE-9/subtitle.vtt",
+      },
+      {
+        "lang": "spa",
+        "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9tam1mZi5teXN1YnNwbGF5LmNvbS9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9zdWJ0aXRsZXMvc3BhLTQudnR0IiwiaCI6eyJSZWZlcmVyIjoiaHR0cHM6Ly9tZWdhcGxheS5idXp6LyJ9fQ/CMsrnp_ntLJiqZa4-9UtF8froeDEIyit/subtitle.vtt",
+      },
+    ],
+    "ttl": 10800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9mZXRjaDEubmV4YWJsb29tLnRvcC9hbmltZS9iYjZkMmJhYmQ3Nzk3ZDk0ZDhmNGE4NjAwYmM5YjQ0ZS9iN2Q1MWZiN2U4MzhlZTliNjBkY2RiMzRiOTUzYmMwNy9tYXN0ZXIubTN1OCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vbWVnYXBsYXkuYnV6ei8ifX0/pdsBHnwlc08sfyVKx40jB39xF6jrrTHo/playlist.m3u8",
+  },
+]
+`;
+
+exports[`MegaPlay your name without subtitle tracks 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "MegaPlay",
+    "meta": {
+      "extractorId": "megaplay",
+      "height": 1080,
+    },
+    "ttl": 10800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9mZXRjaDEubmV4YWJsb29tLnRvcC9hbmltZS9kM2Q5NDQ2ODAyYTQ0MjU5NzU1ZDM4ZTZkMTYzZTgyMC80NDA2ODY2MWFmZTdlMTBmYWI3OGU3MTc4MzdmNzJkZS9tYXN0ZXIubTN1OCIsImgiOnsiUmVmZXJlciI6Imh0dHBzOi8vbWVnYXBsYXkuYnV6ei8ifX0/WAu7JHSDkH638-uwia3br9Ffz5vQ3rTw/playlist.m3u8",
+  },
+]
+`;

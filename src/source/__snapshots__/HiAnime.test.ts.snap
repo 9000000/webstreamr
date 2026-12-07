@@ -1,0 +1,70 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`HiAnime handle frieren s01e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ja",
+      ],
+      "title": "Sousou no Frieren - Episode 1 · Japanese, subtitles",
+    },
+    "url": "https://megaplay.buzz/stream/ani/154587/1/sub",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "title": "Sousou no Frieren - Episode 1 · English dub",
+    },
+    "url": "https://megaplay.buzz/stream/ani/154587/1/dub",
+  },
+]
+`;
+
+exports[`HiAnime handle frieren s01e29 from the sequel entry 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ja",
+      ],
+      "title": "Sousou no Frieren 2nd Season - Episode 1 · Japanese, subtitles",
+    },
+    "url": "https://megaplay.buzz/stream/ani/182255/1/sub",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "title": "Sousou no Frieren 2nd Season - Episode 1 · English dub",
+    },
+    "url": "https://megaplay.buzz/stream/ani/182255/1/dub",
+  },
+]
+`;
+
+exports[`HiAnime handle your name 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ja",
+      ],
+      "title": "Kimi no Na wa. · Japanese, subtitles",
+    },
+    "url": "https://megaplay.buzz/stream/ani/21519/1/sub",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "title": "Kimi no Na wa. · English dub",
+    },
+    "url": "https://megaplay.buzz/stream/ani/21519/1/dub",
+  },
+]
+`;

@@ -34,6 +34,10 @@ describe('createHlsProxyUrl / parseHlsProxyToken', () => {
     expect(createHlsProxyUrl(hostUrl, 'segment', new URL('https://cdn.example/seg1'), {}).pathname).toMatch(/\/segment\.ts$/);
   });
 
+  test('uses subtitle path for subtitles', () => {
+    expect(createHlsProxyUrl(hostUrl, 'subtitle', new URL('https://cdn.example/eng.vtt'), {}).pathname).toMatch(/\/subtitle\.vtt$/);
+  });
+
   test('rejects tampered tokens and signatures', () => {
     const proxyUrl = createHlsProxyUrl(hostUrl, 'playlist', new URL('https://cdn.example/master.m3u8'), headers);
     const [, , token, signature] = proxyUrl.pathname.split('/') as string[];

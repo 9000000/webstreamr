@@ -67,6 +67,7 @@ export class HlsProxyController {
 
     this.router.get('/hls/:token/:signature/playlist.m3u8', this.playlist.bind(this));
     this.router.get('/hls/:token/:signature/segment.ts', this.segment.bind(this));
+    this.router.get('/hls/:token/:signature/subtitle.vtt', this.subtitle.bind(this));
   }
 
   private async playlist(req: Request, res: Response) {
@@ -91,6 +92,27 @@ export class HlsProxyController {
     res.setHeader('Content-Type', 'application/vnd.apple.mpegurl');
     res.setHeader('Cache-Control', 'no-cache');
     res.send(rewriteHlsPlaylist(content, playlistUrl, ctx.hostUrl, target.headers));
+  };
+
+  /** Subtitle files of hosters which need headers that players cannot send, e.g. a Referer. */
+  private async subtitle(req: Request, res: Response) {
+    const target = parseHlsProxyToken(req.params['token'] as string, req.params['signature'] as string);
+    if (!target) {
+      res.status(403).send('Invalid signature');
+      return;
+    }
+
+    const ctx = contextFromRequestAndResponse(req, res);
+
+    const response = await this.fetchWithRetry(ctx, target.url, target.headers, 'text', this.abortOnClose(res).signal);
+    if (!response) {
+      res.status(502).send('Upstream unavailable');
+      return;
+    }
+
+    res.setHeader('Content-Type', 'text/vtt; charset=utf-8');
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.send(response.data as string);
   };
 
   private async segment(req: Request, res: Response) {

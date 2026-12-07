@@ -148,6 +148,49 @@ describe('resolve', () => {
     expect(streams.streams.map(stream => stream.url)).toStrictEqual(['https://fast.example.com/', 'https://slow.example.com/']);
   });
 
+  test('passes subtitles on', async () => {
+    class MockSource extends Source {
+      public readonly id = 'mocksource';
+
+      public readonly label = 'MockSource';
+
+      public readonly contentTypes: ContentType[] = ['movie'];
+
+      public readonly countryCodes: CountryCode[] = [CountryCode.de];
+
+      public readonly baseUrl = 'https://example.com';
+
+      public readonly handleInternal = async (): Promise<SourceResult[]> => {
+        return [{ url: new URL('https://example.com'), meta: { countryCodes: [CountryCode.de] } }];
+      };
+    }
+
+    class MockExtractor extends Extractor {
+      public readonly id = 'mockextractor';
+
+      public readonly label = 'MockExtractor';
+
+      public readonly supports = (): boolean => true;
+
+      protected readonly extractInternal = async (): Promise<UrlResult[]> =>
+        [
+          {
+            url: new URL('https://subs.example.com/video.m3u8'),
+            format: Format.hls,
+            label: 'subs',
+            ttl: 1,
+            meta: { countryCodes: [CountryCode.de] },
+            subtitles: [{ url: new URL('https://subs.example.com/eng.vtt'), lang: 'eng' }],
+          },
+        ];
+    }
+
+    const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new MockExtractor(fetcher)]));
+
+    const streams = await streamResolver.resolve(ctx, [new MockSource()], 'movie', new ImdbId('tt123456789', undefined, undefined));
+    expect(streams.streams[0]?.subtitles).toStrictEqual([{ id: 'eng-0', url: 'https://subs.example.com/eng.vtt', lang: 'eng' }]);
+  });
+
   test('adds error info', async () => {
     class MockSource extends Source {
       public readonly id = 'mocksource';
