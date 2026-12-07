@@ -830,7 +830,7 @@ export function landingTemplate(manifest: CustomManifest) {
 
       <div class="notice">
         HTTP streams have limitations. For a better experience, use a Debrid service and WebStreamr as fallback.
-        <a href="https://torbox.app/subscription?referral=f22eb00d-27ce-4e20-85fc-68da3d018b99" target="_blank" rel="noopener"><strong>TorBox</strong></a> is working very well.
+        <a href="https://torbox.app/subscription?referral=3c97fcae-1f83-45c3-95e1-f7880bb18294" target="_blank" rel="noopener"><strong>TorBox</strong></a> is working very well.
       </div>
 
       ${supportedGroups ? `<details class="supported"><summary>Supported languages, sources &amp; extractors</summary>${supportedGroups}</details>` : ''}

@@ -17,7 +17,7 @@
 
 > [!TIP]
 > HTTP streams have limitations. For the best experience, use a Debrid service with WebStreamr as fallback.
-> [TorBox](https://torbox.app/subscription?referral=f22eb00d-27ce-4e20-85fc-68da3d018b99) is working very well.
+> [TorBox](https://torbox.app/subscription?referral=3c97fcae-1f83-45c3-95e1-f7880bb18294) is working very well.
 
 ## Contents
 
