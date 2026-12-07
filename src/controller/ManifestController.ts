@@ -1,8 +1,7 @@
 import { Request, Response, Router } from 'express';
 import { Extractor } from '../extractor';
 import { Source } from '../source';
-import { Config } from '../types';
-import { buildManifest, getDefaultConfig } from '../utils';
+import { buildManifest, parseConfigParam } from '../utils';
 
 export class ManifestController {
   public readonly router: Router;
@@ -21,7 +20,11 @@ export class ManifestController {
   }
 
   private getManifest(req: Request, res: Response) {
-    const config: Config = JSON.parse(req.params['config'] as string || JSON.stringify(getDefaultConfig()));
+    const config = parseConfigParam(req.params['config'] as string | undefined);
+    if (!config) {
+      res.status(400).send('Invalid config');
+      return;
+    }
 
     const manifest = buildManifest(this.sources, this.extractors, config);
 

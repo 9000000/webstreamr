@@ -109,7 +109,7 @@ export class Fetcher {
     return (await this.queuedFetch(ctx, url, { ...requestConfig, method: 'HEAD' })).headers;
   };
 
-  public async getFinalRedirectUrl(ctx: Context, url: URL, requestConfig?: CustomRequestConfig, maxCount?: number, count?: number): Promise<URL> {
+  public async getFinalRedirectUrl(ctx: Context, url: URL, requestConfig?: CustomRequestConfig, maxCount = 10, count?: number): Promise<URL> {
     const newRequestConfig = { ...requestConfig, method: 'HEAD', maxRedirects: 0 };
 
     if (count && maxCount && count >= maxCount) {
@@ -118,7 +118,12 @@ export class Fetcher {
 
     const response = await this.queuedFetch(ctx, url, newRequestConfig);
     if (response.status >= 300 && response.status < 400) {
-      return await this.getFinalRedirectUrl(ctx, new URL(response.headers['location']), newRequestConfig, maxCount, (count ?? 0) + 1);
+      const location = response.headers['location'];
+      if (!location) {
+        return url;
+      }
+
+      return await this.getFinalRedirectUrl(ctx, new URL(location, url.href), newRequestConfig, maxCount, (count ?? 0) + 1);
     }
 
     return url;
@@ -133,7 +138,12 @@ export class Fetcher {
       ...requestConfig,
     };
 
-    return JSON.parse(await this.text(ctx, url, jsonRequestConfig));
+    const text = await this.text(ctx, url, jsonRequestConfig);
+    try {
+      return JSON.parse(text);
+    } catch {
+      throw new Error(`Invalid JSON response from ${url.href}`);
+    }
   }
 
   protected async fetchWithTimeout(ctx: Context, url: URL, requestConfig?: CustomRequestConfig, tryCount = 0): Promise<AxiosResponse> {
@@ -300,14 +310,14 @@ export class Fetcher {
         throw new BlockedError(url, BlockedReason.flaresolverr_failed, {});
       }
 
-      challengeResult.solution.cookies.forEach((cookie) => {
+      await Promise.all(challengeResult.solution.cookies.map(async (cookie) => {
         if (!cookie.name.startsWith('cf_') && !cookie.name.startsWith('__cf') && !cookie.name.startsWith('__ddg')) {
           return;
         }
 
-        this.cookieJar.setCookie(
+        await this.cookieJar.setCookie(
           new Cookie({
-            domain: cookie.domain.replace(/^.+/, ''),
+            domain: cookie.domain.replace(/^\./, ''),
             expires: new Date(cookie.expiry * 1000),
             httpOnly: cookie.httpOnly,
             key: cookie.name,
@@ -318,7 +328,7 @@ export class Fetcher {
           }),
           url.href,
         );
-      });
+      }));
 
       this.hostUserAgentMap.set(url.host, challengeResult.solution.userAgent);
 
@@ -347,7 +357,7 @@ export class Fetcher {
         await this.rateLimitedCache.set<true>(url.host, true, retryAfter * 1000);
       }
 
-      throw new TooManyRequestsError(url, retryAfter);
+      throw new TooManyRequestsError(url, isNaN(retryAfter) ? 0 : retryAfter);
     }
 
     throw new HttpError(url, response.status, response.statusText, response.headers);

@@ -27,9 +27,19 @@ export class ExtractController {
       return;
     }
 
-    const ctx = contextFromRequestAndResponse(req, res);
+    let ctx;
+    try {
+      ctx = contextFromRequestAndResponse(req, res);
+    } catch {
+      res.status(400).send('Invalid config');
+      return;
+    }
 
     const index = parseInt(req.query['index'] as string);
+    if (isNaN(index)) {
+      res.status(400).send('Invalid index');
+      return;
+    }
     const label = typeof req.query['label'] === 'string' ? req.query['label'] : undefined;
 
     let url: URL;

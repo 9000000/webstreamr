@@ -1,3 +1,4 @@
+import { NotFoundError } from '../error';
 import { Context, CountryCode, Format, InternalUrlResult, Meta } from '../types';
 import { CustomRequestConfig, guessHeightFromPlaylist, hasMultiEnabled, iso639FromCountryCode } from '../utils';
 import { Extractor } from './Extractor';
@@ -18,9 +19,12 @@ export class VixSrc extends Extractor {
 
     const html = await this.fetcher.text(ctx, url);
 
-    const tokenMatch = html.match(/['"]token['"]: ?['"](.*?)['"]/) as string[];
-    const expiresMatch = html.match(/['"]expires['"]: ?['"](.*?)['"]/) as string[];
-    const urlMatch = html.match(/url: ?['"](.*?)['"]/) as string[];
+    const tokenMatch = html.match(/['"]token['"]: ?['"](.*?)['"]/);
+    const expiresMatch = html.match(/['"]expires['"]: ?['"](.*?)['"]/);
+    const urlMatch = html.match(/url: ?['"](.*?)['"]/);
+    if (!tokenMatch || !expiresMatch || !urlMatch) {
+      throw new NotFoundError();
+    }
 
     const baseUrl = new URL(`${urlMatch[1]}`);
     const playlistUrl = new URL(`${baseUrl.origin}${baseUrl.pathname}.m3u8?${baseUrl.searchParams}`);

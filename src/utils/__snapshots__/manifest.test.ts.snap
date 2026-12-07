@@ -26,7 +26,7 @@ exports[`buildManifest default manifest 1`] = `
     },
     {
       "key": "de",
-      "title": "German 🇩🇪 (Einschalten, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste)",
+      "title": "German 🇩🇪 (Einschalten, Filmpalast, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste)",
       "type": "checkbox",
     },
     {
@@ -156,7 +156,7 @@ exports[`buildManifest default manifest 1`] = `
 
 Supported languages: Albanian, Bulgarian, German, Castilian Spanish, French, Gujarati, Hindi, Italian, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu
 
-Supported sources: 4KHDHub, AnimeSalt, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, RgShows, StreamKiste, VerHdLink, Vidrock, VidSrc, VixSrc
+Supported sources: 4KHDHub, AnimeSalt, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Filmpalast, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, RgShows, StreamKiste, VerHdLink, Vidrock, VidSrc, VixSrc
 
 Supported extractors: ",
   "id": "webstreamr",

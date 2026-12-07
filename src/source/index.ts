@@ -9,6 +9,7 @@ import { Filmi2k } from './Filmi2k';
 import { Filmi9 } from './Filmi9';
 import { Filmifen } from './Filmifen';
 import { Filmizip } from './Filmizip';
+import { FilmpalastTO } from './FilmpalastTO';
 import { FourKHDHub } from './FourKHDHub';
 import { Frembed } from './Frembed';
 import { FrenchCloud } from './FrenchCloud';
@@ -60,6 +61,7 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new VerHdLink(fetcher),
     // DE
     new Einschalten(fetcher),
+    new FilmpalastTO(fetcher),
     new KinoGer(fetcher),
     new KinoKing(fetcher),
     new MegaKino(fetcher),

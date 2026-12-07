@@ -22,7 +22,12 @@ export class StreamEmbed extends Extractor {
       throw new NotFoundError();
     }
 
-    const video = JSON.parse((html.match(/video ?= ?(.*);/) as string[])[1] as string);
+    const videoMatch = html.match(/video ?= ?(.*);/);
+    if (!videoMatch) {
+      throw new NotFoundError();
+    }
+
+    const video = JSON.parse(videoMatch[1] as string) as { uid: string; md5: string; id: string; status: string; quality?: string; title: string };
 
     return [
       {
@@ -30,10 +35,18 @@ export class StreamEmbed extends Extractor {
         format: Format.hls,
         meta: {
           ...meta,
-          height: parseInt(JSON.parse(video.quality)[0]),
+          height: this.parseHeight(video.quality),
           title: decodeURIComponent(video.title),
         },
       },
     ];
   };
+
+  private parseHeight(quality: string | undefined): number | undefined {
+    try {
+      return parseInt((JSON.parse(quality ?? '[]') as string[])[0] ?? '') || undefined;
+    } catch {
+      return undefined;
+    }
+  }
 }

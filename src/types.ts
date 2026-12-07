@@ -105,6 +105,8 @@ export interface InternalUrlResult {
   ytId?: string;
   error?: unknown;
   label?: string;
+  // shorter cache lifetime for this result, e.g. when its URL carries an expiring token
+  ttl?: number;
   meta?: Meta;
   requestHeaders?: Record<string, string>;
 }

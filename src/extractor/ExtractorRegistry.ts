@@ -118,7 +118,7 @@ export class ExtractorRegistry {
       return urlResults;
     }
 
-    const ttl = urlResults.length ? extractor.ttl : 43200000; // 12h
+    const ttl = urlResults.length ? Math.min(...urlResults.map(urlResult => urlResult.ttl)) : 43200000; // 12h
 
     await this.urlResultCache.set<UrlResult[]>(cacheKey, urlResults, ttl);
 
