@@ -1,0 +1,20 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_audio",NAME="Hindi",DEFAULT=NO,LANGUAGE="hi",CHANNELS="2",URI="audio/0_hi/playlist.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_audio",NAME="Tamil",DEFAULT=NO,LANGUAGE="ta",CHANNELS="2",URI="audio/1_ta/playlist.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_audio",NAME="English (US)",DEFAULT=NO,LANGUAGE="en",CHANNELS="2",URI="audio/2_en/playlist.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_audio",NAME="Japanese",DEFAULT=YES,LANGUAGE="ja",CHANNELS="2",URI="audio/3_ja/playlist.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_audio",NAME="German",DEFAULT=NO,LANGUAGE="de",CHANNELS="2",URI="audio/4_de/playlist.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_audio",NAME="Spanish (Latin America)",DEFAULT=NO,LANGUAGE="es-419",CHANNELS="2",URI="audio/5_es-419/playlist.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_audio",NAME="Spanish (European)",DEFAULT=NO,LANGUAGE="es",CHANNELS="2",URI="audio/6_es/playlist.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_audio",NAME="French",DEFAULT=NO,LANGUAGE="fr",CHANNELS="2",URI="audio/7_fr/playlist.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_audio",NAME="Portuguese (Brazil)",DEFAULT=NO,LANGUAGE="pt-BR",CHANNELS="2",URI="audio/8_pt-BR/playlist.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=946000,RESOLUTION=640x360,CODECS="avc1.64001e,mp4a.40.2",AUDIO="group_audio"
+video/360/playlist.m3u8
+
+#EXT-X-STREAM-INF:BANDWIDTH=2376000,RESOLUTION=1280x720,CODECS="avc1.64001f,mp4a.40.2",AUDIO="group_audio"
+video/720/playlist.m3u8
+
+#EXT-X-STREAM-INF:BANDWIDTH=3476000,RESOLUTION=1920x1080,CODECS="avc1.640032,mp4a.40.2",AUDIO="group_audio"
+video/1080/playlist.m3u8
+

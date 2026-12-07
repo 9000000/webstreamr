@@ -1,0 +1,84 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`getAnimeMapping falls back to tmdb names 1`] = `
+{
+  "anidbId": undefined,
+  "anilistId": undefined,
+  "episode": 5,
+  "episodeOffset": 0,
+  "episodes": undefined,
+  "format": undefined,
+  "kitsuId": undefined,
+  "malId": undefined,
+  "titles": [
+    "Breaking Bad",
+  ],
+  "year": 2008,
+}
+`;
+
+exports[`getAnimeMapping first entry of a season 1`] = `
+{
+  "anidbId": 17617,
+  "anilistId": 154587,
+  "episode": 1,
+  "episodeOffset": 0,
+  "episodes": 28,
+  "format": "TV",
+  "kitsuId": 46474,
+  "malId": 52991,
+  "titles": [
+    "Sousou no Frieren",
+    "Frieren: Beyond Journey’s End",
+    "葬送のフリーレン",
+    "Frieren at the Funeral",
+    "장송의 프리렌",
+    "Frieren - Oltre la Fine del Viaggio",
+    "คำอธิษฐานในวันที่จากลา Frieren",
+    "Frieren e a Jornada para o Além",
+    "Frieren – Nach dem Ende der Reise",
+    "葬送的芙莉蓮",
+    "Frieren: Más allá del final del viaje",
+    "Frieren en el funeral",
+    "Sōsō no Furīren",
+    "Frieren. U kresu drogi",
+    "Frieren - Pháp sư tiễn táng",
+    "Фрирен, провожающая в последний путь",
+    "فريرن: ما وراء نهاية الرحلة",
+    "Frieren: Tras finalizar el viaje",
+  ],
+  "year": 2023,
+}
+`;
+
+exports[`getAnimeMapping movie 1`] = `
+{
+  "anidbId": 11829,
+  "anilistId": 21519,
+  "episode": undefined,
+  "episodeOffset": 0,
+  "episodes": 1,
+  "format": "MOVIE",
+  "kitsuId": 11614,
+  "malId": 32281,
+  "titles": [
+    "Kimi no Na wa.",
+    "Your Name.",
+    "君の名は。",
+    "Your Name. - Gestern, heute und für immer",
+    "Mi a Neved?",
+    "你的名字。",
+    "너의 이름은.",
+    "Tu nombre",
+    "Твоё имя",
+    "หลับตาฝันถึงชื่อเธอ",
+    "Il tuo nome",
+    "השם שלך.",
+    "Twoje imię",
+    "Tên cậu là gì",
+    "Tvoje meno.",
+    "Tvoje jméno.",
+  ],
+  "year": 2016,
+}
+`;

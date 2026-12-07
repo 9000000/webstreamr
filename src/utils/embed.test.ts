@@ -1,5 +1,5 @@
 import { unpack } from 'unpacker';
-import { extractUrlFromPacked } from './embed';
+import { extractUrlFromPacked, parseJsonParseLiteral } from './embed';
 
 jest.mock('unpacker', () => ({
   unpack: jest.fn(),
@@ -24,5 +24,16 @@ describe('extractUrlFromPacked', () => {
     (unpack as jest.Mock).mockReturnValue('{sources:[{file:"https://streaming.test/something.mp4"}');
 
     expect(extractUrlFromPacked('eval(function(p,a,c,k,e,d){...}))', [/sources:\[{file:"(.*?)"/]).href).toBe('https://streaming.test/something.mp4');
+  });
+});
+
+describe('parseJsonParseLiteral', () => {
+  test('returns undefined without match', () => {
+    expect(parseJsonParseLiteral('items: []', 'items: ')).toBeUndefined();
+  });
+
+  test('unescapes the string literal', () => {
+    const html = String.raw`x-data="{ items: JSON.parse('[{\u0022url\u0022:\u0022http:\\\/\\\/a.test\u0022,\u0022t\u0022:\u0022It\'s \\u00e9\u0022}]'), next: null }"`;
+    expect(parseJsonParseLiteral(html, 'items: ')).toStrictEqual([{ url: 'http://a.test', t: 'It\'s é' }]);
   });
 });

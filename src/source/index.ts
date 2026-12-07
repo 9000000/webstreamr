@@ -1,6 +1,7 @@
 import { envGet, Fetcher } from '../utils';
 import { AllMovieLand } from './AllMovieLand';
 import { AnimeSalt } from './AnimeSalt';
+import { AniZone } from './AniZone';
 import { CineHDPlus } from './CineHDPlus';
 import { Cuevana } from './Cuevana';
 import { Einschalten } from './Einschalten';
@@ -58,6 +59,7 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new Filmifen(fetcher),
     new Filmizip(fetcher),
     new AnimeSalt(fetcher),
+    new AniZone(fetcher),
     // IN
     new AllMovieLand(fetcher),
     new MalluMV(fetcher),

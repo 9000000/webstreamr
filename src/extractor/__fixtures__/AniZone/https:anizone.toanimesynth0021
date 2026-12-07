@@ -1,0 +1,1 @@
+<div x-data="vidstackPlayer(JSON.parse('{\u0022src\u0022:\u0022https:\\\/\\\/cdn.anizone.test\\\/synth002\\\/master.m3u8\u0022}'))"></div>

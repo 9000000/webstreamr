@@ -21,3 +21,23 @@ export const extractUrlFromPacked = (html: string, linkRegExps: RegExp[]): URL =
 
   throw new Error(`Could not find a stream link in embed`);
 };
+
+/**
+ * Finds `<prefix>JSON.parse('...')` in a page, e.g. Laravel data embedded via `@js()` into Alpine components, and returns the parsed data.
+ * The argument is a single-quoted JavaScript string literal which has to be unescaped before it is valid JSON.
+ */
+export const parseJsonParseLiteral = (html: string, prefix: string): unknown => {
+  const start = html.indexOf(`${prefix}JSON.parse('`);
+  if (start === -1) {
+    return undefined;
+  }
+
+  const literalMatch = html.slice(start + prefix.length + 12).match(/^(?:[^'\\]|\\.)*/) as RegExpMatchArray;
+
+  const json = literalMatch[0].replace(
+    /\\(u[0-9a-fA-F]{4}|.)/g,
+    (_match, escaped: string) => escaped.length === 5 ? String.fromCharCode(parseInt(escaped.slice(1), 16)) : escaped,
+  );
+
+  return JSON.parse(json);
+};

@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`AniZone frieren episode 1 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "AniZone",
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "hi",
+        "ta",
+        "en",
+        "ja",
+        "de",
+        "mx",
+        "es",
+        "fr",
+        "pt",
+      ],
+      "extractorId": "anizone",
+      "height": 1080,
+      "referer": "https://anizone.to/",
+      "title": "Sousou no Frieren - Episode 1
+💬 Site softsubs: AR, DE, EN, ES-419, ES, FR, IT, PT-BR, RU",
+    },
+    "ttl": 43200000,
+    "url": "https://seiryuu.vid-cdn.xyz/a7305a5d-5bc8-4944-843a-f8675561b940/master.m3u8",
+  },
+]
+`;
+
+exports[`AniZone your name 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "AniZone",
+    "meta": {
+      "countryCodes": [
+        "multi",
+        "ja",
+        "en",
+      ],
+      "extractorId": "anizone",
+      "height": 1080,
+      "referer": "https://anizone.to/",
+      "title": "Kimi no Na wa.
+💬 Site softsubs: EN, ES, DE, NL, DA, SV, NO",
+    },
+    "ttl": 43200000,
+    "url": "https://seiryuu.vid-cdn.xyz/11d9b0a1-7c42-4dc3-b3da-11907e9af29c/master.m3u8",
+  },
+]
+`;

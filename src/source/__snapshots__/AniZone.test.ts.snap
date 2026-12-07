@@ -1,0 +1,61 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`AniZone handle frieren s01e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://anizone.to/",
+      "title": "Sousou no Frieren - Episode 1",
+    },
+    "url": "https://anizone.to/anime/mdkytdqp/1",
+  },
+]
+`;
+
+exports[`AniZone handle frieren s01e29 from the sequel entry 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://anizone.to/",
+      "title": "Sousou no Frieren (2026) - Episode 1",
+    },
+    "url": "https://anizone.to/anime/y25twzsk/1",
+  },
+]
+`;
+
+exports[`AniZone handle jujutsu kaisen s02e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://anizone.to/",
+      "title": "Jujutsu Kaisen (2023) - Episode 1",
+    },
+    "url": "https://anizone.to/anime/ax3jnzca/1",
+  },
+]
+`;
+
+exports[`AniZone handle your name 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://anizone.to/",
+      "title": "Kimi no Na wa.",
+    },
+    "url": "https://anizone.to/anime/seljkval/1",
+  },
+]
+`;

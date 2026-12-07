@@ -1,6 +1,7 @@
 import { envGet, Fetcher } from '../utils';
 import { AbStream } from './AbStream';
 import { AllMovieLand } from './AllMovieLand';
+import { AniZone } from './AniZone';
 import { DoodStream } from './DoodStream';
 import { Dropload } from './Dropload';
 import { ExternalUrl } from './ExternalUrl';
@@ -47,6 +48,7 @@ export const createExtractors = (fetcher: Fetcher): Extractor[] => {
   return [
     new AbStream(fetcher),
     new AllMovieLand(fetcher),
+    new AniZone(fetcher),
     new DoodStream(fetcher),
     new Dropload(fetcher),
     new Fastream(fetcher),

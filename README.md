@@ -35,8 +35,8 @@
 ## Features
 
 - 🎬 Movies and series, looked up by IMDb or TMDB id
-- 🌍 17 languages from 37 sources, plus a multi-language group
-- 🧩 34 file hoster extractors, each one can be switched off per user
+- 🌍 17 languages from 38 sources, plus a multi-language group
+- 🧩 35 file hoster extractors, each one can be switched off per user
 - 📺 Works in **Stremio** and **Nuvio**
 - 🎚️ Per-user options: languages, excluded resolutions, disabled extractors, error display, external URLs
 - 🛡️ Optional [MediaFlow Proxy](#mediaflow-proxy) for IP-locked hosters and [FlareSolverr](#flaresolverr_endpoint) for Cloudflare-protected sites
@@ -77,7 +77,7 @@ The page works on desktop and mobile.
 
 | Language | Sources |
 | --- | --- |
-| 🌐 Multi | 4KHDHub, AllMovieLand, AnimeSalt, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, MoviesDrive, RgShows, Vidnest, Vidrock, VidSrc, VixSrc |
+| 🌐 Multi | 4KHDHub, AllMovieLand, AnimeSalt, AniZone, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, MoviesDrive, RgShows, Vidnest, Vidrock, VidSrc, VixSrc |
 | 🇦🇱 Albanian | Kokoshka |
 | 🇸🇦 Arabic | MyCima |
 | 🇮🇳 Bengali | AllMovieLand |
@@ -99,7 +99,7 @@ The page works on desktop and mobile.
 <details>
 <summary><strong>Extractors (file hosters)</strong></summary>
 
-AbStream, AllMovieLand, DoodStream, Dropload, Fastream, FileLions, FileMoon, FirePlayer, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, MyCima, PixelDrain, RapidVid, RgShows, SaveFiles, StreamEmbed, Streamtape, StreamWish, SuperVideo, Uqload, Vidara, Vidmoly, Vidnest, Vidora, Vidrock, Vidsonic, VidSrc, VixSrc, VOE, YouTube
+AbStream, AllMovieLand, AniZone, DoodStream, Dropload, Fastream, FileLions, FileMoon, FirePlayer, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, MyCima, PixelDrain, RapidVid, RgShows, SaveFiles, StreamEmbed, Streamtape, StreamWish, SuperVideo, Uqload, Vidara, Vidmoly, Vidnest, Vidora, Vidrock, Vidsonic, VidSrc, VixSrc, VOE, YouTube
 
 </details>
 
@@ -127,6 +127,7 @@ This fork is based on [webstreamr/webstreamr](https://github.com/webstreamr/webs
 | **MyCima** | Arabic source (mycima.house) for movies and series, matched by title, year, season and episode. MyCima's own player serves plain MP4 files that play without MediaFlow Proxy; FileMoon, VidHide and Mixdrop embeds are passed on for MFP users. Most titles keep their original audio with burned-in Arabic subtitles, so stream titles say "Arabic subs" or "Arabic dub". |
 | **FullHDFilmizlesene** | Turkish movie source (fullhdfilmizlesene.now), matched by original title and year. Streams come from RapidVid as 1080p HLS, usually with Turkish and original audio tracks. |
 | **Vidnest** | Multi-language fallback source (vidnest.fun) for movies and series by TMDB ID, like Vidrock. Its API responses are AES-GCM encrypted and decrypted locally, without a third-party service. HLS streams are relayed through the add-on; the relay now also labels fragmented-MP4 segments disguised as images as video. |
+| **AniZone** | Anime source (anizone.to) for movies and series. TMDB/IMDb IDs are mapped to AniList/MyAnimeList entries (via arm.haglund.dev and AniList), so TMDB seasons that hold several anime seasons are split correctly, e.g. Frieren S01E29 is episode 1 of the second season. Streams are 1080p multi-audio HLS (Japanese plus dubs such as English, German, French, Spanish, Portuguese, Hindi, Tamil). The softsub languages AniZone offers are listed in the stream title; they are separate .ass files on the site and are not passed on to Stremio yet. |
 | **Vidmoly** | Extractor for vidmoly embeds, which play directly as HLS without MediaFlow Proxy. |
 | **Updated domains** | Moved domains for Cuevana, 4KHDHub, Frembed, HDHub4u, StreamKiste, Kokoshka and Movix. |
 
