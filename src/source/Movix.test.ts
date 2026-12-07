@@ -1,5 +1,5 @@
 import { createTestContext } from '../test';
-import { FetcherMock, TmdbId } from '../utils';
+import { Fetcher, FetcherMock, TmdbId } from '../utils';
 import { Movix } from './Movix';
 
 const ctx = createTestContext({ fr: 'on' });
@@ -29,5 +29,24 @@ describe('Movix', () => {
   test('handle battle royal', async () => {
     const streams = await source.handle(ctx, 'movie', new TmdbId(3176, undefined, undefined));
     expect(streams).toMatchSnapshot();
+  });
+
+  test.each([
+    ['movie', new TmdbId(999001, undefined, undefined), 'Unknown (2020)'],
+    ['series', new TmdbId(999002, 1, 1), 'Unknown S01E01'],
+  ])('%s without tmdb_details', async (type, tmdbId, title) => {
+    const playerLinks = { player_links: [{ decoded_url: 'https://example.com/video' }] };
+    const fetcher = {
+      json: async (_ctx: unknown, url: URL) => {
+        if (url.host.includes('themoviedb')) {
+          return { title: 'X', original_title: 'X', release_date: '2020-01-01', name: 'X', original_name: 'X', first_air_date: '2020-01-01' };
+        }
+
+        return tmdbId.season ? { current_episode: playerLinks } : playerLinks;
+      },
+    } as unknown as Fetcher;
+
+    const [result] = await new Movix(fetcher).handle(ctx, type, tmdbId);
+    expect(result?.meta?.title).toBe(title);
   });
 });

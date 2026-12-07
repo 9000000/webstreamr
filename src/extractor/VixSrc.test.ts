@@ -1,6 +1,6 @@
 import winston from 'winston';
 import { createTestContext } from '../test';
-import { FetcherMock } from '../utils';
+import { Fetcher, FetcherMock } from '../utils';
 import { ExtractorRegistry } from './ExtractorRegistry';
 import { VixSrc } from './VixSrc';
 
@@ -26,5 +26,11 @@ describe('VixSrc', () => {
     const ctx = createTestContext({ de: 'on' });
 
     expect(await extractorRegistry.handle(ctx, new URL('https://vixsrc.to/tv/42009/4/3'))).toMatchSnapshot();
+  });
+
+  test('page without token', async () => {
+    const fetcher = { text: async () => '<html></html>' } as unknown as Fetcher;
+
+    expect(await new VixSrc(fetcher).extract(ctx, new URL('https://vixsrc.to/movie/1'), {})).toStrictEqual([]);
   });
 });

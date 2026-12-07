@@ -1,6 +1,6 @@
 import winston from 'winston';
 import { createTestContext } from '../test';
-import { FetcherMock } from '../utils';
+import { Fetcher, FetcherMock } from '../utils';
 import { ExtractorRegistry } from './ExtractorRegistry';
 import { KinoGer } from './KinoGer';
 
@@ -24,5 +24,11 @@ describe('KinoGer', () => {
 
   test('kinoger.p2pplay.pro', async () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://kinoger.p2pplay.pro/#k53k9'))).toMatchSnapshot();
+  });
+
+  test('undecryptable response', async () => {
+    const fetcher = { text: async () => 'deadbeef0' } as unknown as Fetcher;
+
+    expect(await new KinoGer(fetcher).extract(ctx, new URL('https://kinoger.re/api/v1/video?id=bad'), {})).toStrictEqual([]);
   });
 });

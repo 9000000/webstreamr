@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { contextFromRequestAndResponse } from './context';
+import { contextFromRequestAndResponse, InvalidConfigError } from './context';
 
 describe('contextFromRequest', () => {
   test('with config and ip', () => {
@@ -33,5 +33,12 @@ describe('contextFromRequest', () => {
     };
 
     expect(contextFromRequestAndResponse(req as unknown as Request, res as unknown as Response)).toMatchSnapshot();
+  });
+
+  test('with malformed config', () => {
+    const req = { protocol: 'https', host: 'localhost', headers: {}, params: { config: 'not json' } };
+    const res = { getHeader: () => undefined };
+
+    expect(() => contextFromRequestAndResponse(req as unknown as Request, res as unknown as Response)).toThrow(InvalidConfigError);
   });
 });

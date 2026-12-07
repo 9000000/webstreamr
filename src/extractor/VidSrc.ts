@@ -20,7 +20,7 @@ export class VidSrc extends Extractor {
   }
 
   public supports(_ctx: Context, url: URL): boolean {
-    return null !== url.host.match(/vidsrc|vsrc/);
+    return null !== url.host.match(/vidsrc|vsrc|vsembed/);
   }
 
   protected async extractInternal(ctx: Context, url: URL, meta: Meta): Promise<InternalUrlResult[]> {
@@ -51,9 +51,19 @@ export class VidSrc extends Extractor {
       throw error;
     }
 
-    const $ = cheerio.load(html.replace('<!--', '').replace('-->', '')); // server HTML is commented-out
+    const $ = cheerio.load(html.replace(/<!--/g, '').replace(/-->/g, '')); // server HTML is commented-out
 
-    const iframeUrl = new URL(($('#player_iframe').attr('src') as string).replace(/^\/\//, 'https://'));
+    // dead mirrors serve a parked "domain for sale" page without the player
+    const iframeSrc = $('#player_iframe').attr('src');
+    if (!iframeSrc) {
+      if (domains.length) {
+        return this.extractUsingRandomDomain(ctx, url, meta, domains);
+      }
+
+      throw new NotFoundError();
+    }
+
+    const iframeUrl = new URL(iframeSrc.replace(/^\/\//, 'https://'));
     const title = $('title').text().trim();
 
     return Promise.all(

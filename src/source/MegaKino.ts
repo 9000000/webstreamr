@@ -15,7 +15,7 @@ export class MegaKino extends Source {
 
   public readonly countryCodes: CountryCode[] = [CountryCode.de];
 
-  public readonly baseUrl = 'https://megakino1.to';
+  public readonly baseUrl = 'https://megakino31.com';
 
   private readonly fetcher: Fetcher;
 
@@ -35,7 +35,11 @@ export class MegaKino extends Source {
 
     const tokenResponse = await this.fetcher.fetch(ctx, new URL('/?yg=token', await this.getBaseUrl(ctx)), { method: 'HEAD' });
 
-    const cookie = Cookie.parse((tokenResponse.headers['set-cookie'] as string[])[0] as string) as Cookie;
+    const setCookie = tokenResponse.headers['set-cookie']?.[0];
+    const cookie = setCookie ? Cookie.parse(setCookie) : undefined;
+    if (!cookie) {
+      return [];
+    }
 
     const pageUrl = await this.fetchPageUrl(ctx, imdbId, cookie);
     if (!pageUrl) {
