@@ -1,4 +1,5 @@
 import { envGet, Fetcher } from '../utils';
+import { AllMovieLand } from './AllMovieLand';
 import { AnimeSalt } from './AnimeSalt';
 import { CineHDPlus } from './CineHDPlus';
 import { Cuevana } from './Cuevana';
@@ -53,6 +54,7 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new Filmizip(fetcher),
     new AnimeSalt(fetcher),
     // IN
+    new AllMovieLand(fetcher),
     new TamilYogi(fetcher),
     // AL
     new Kokoshka(fetcher),

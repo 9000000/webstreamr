@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`AllMovieLand handle breaking bad s01e01 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://allmovieland.art/",
+      "title": "Breaking Bad S01E01",
+    },
+    "url": "https://luxki440das.com/play/tt0903747?s=1&e=1",
+  },
+]
+`;
+
+exports[`AllMovieLand handle inception 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "multi",
+      ],
+      "referer": "https://allmovieland.art/",
+      "title": "Inception (2010)",
+    },
+    "url": "https://luxki440das.com/play/tt1375666",
+  },
+]
+`;

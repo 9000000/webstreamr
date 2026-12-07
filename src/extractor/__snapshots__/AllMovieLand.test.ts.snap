@@ -1,0 +1,97 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`AllMovieLand handle breaking bad s01e01 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "AllMovieLand Hindi",
+    "meta": {
+      "countryCodes": [
+        "hi",
+      ],
+      "extractorId": "allmovieland",
+      "height": 1080,
+      "referer": "https://allmovieland.art/",
+    },
+    "ttl": 1800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pLWFyY2gtNDAwLnF1c2tlNDUxdnViLmNvbS9zdHJlYW0yL2ktYXJjaC00MDAvYWVhMTM1NTJmZDRkNzk1NmFmMTc4ZTZiMTFmMDIxNDcvTUpUTXNwMVJzaEdUeWduTU5SVVIyTjJNU2xuV1haRWRNTkRaelFXZTVNRFp6TW1kWkpUTzFSMlJXVkhaRGxqZWtoa1NzbDFWd1luV3R4MmNpaFZUMnBGVkpkbldFVmtNT3BtU3BsbGVDcFdXWFZGTWExbVNxbGxhSmRuV0VwRWFhZFVSNjEwUkd0bVdYVlVQOjE3OTY2Nzk3ODQ6MjAzLjAuMTEzLjc6N2JhYmU4NTExZWZjYTFlMjNjYzI4YTk2ZDE3ODNmZDVjMjY5MzRjM2Q2Yjk4ZGM5MDlkZjZhYjgwZWRkODJiNDo9PXdUVVZWZFBSMFkxNVVhMGdYVDZOV1AvaW5kZXgubTN1OCIsImgiOnsiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMzEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsIlJlZmVyZXIiOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbS8iLCJPcmlnaW4iOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbSJ9fQ/KwTethX-ftpQEQFYWVeEKxt4wnjpEFMX/playlist.m3u8",
+  },
+  {
+    "format": "hls",
+    "label": "AllMovieLand English",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "allmovieland",
+      "height": 1080,
+      "referer": "https://allmovieland.art/",
+    },
+    "ttl": 1800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pLWFyY2gtNDAwLnF1c2tlNDUxdnViLmNvbS9zdHJlYW0yL2ktYXJjaC00MDAvYWVhMTM1NTJmZDRkNzk1NmFmMTc4ZTZiMTFmMDIxNDcvTUpUTXNwMVJzaEdUeWduTU5SVVIyTjJNU2xuV1haRWRNTkRaelFXZTVNRFp6TW1kWkpUTzFSMlJXVkhaRGxqZWtoa1NzbDFWd1luV3R4MmNpaFZUMjVVYlpOaldxdFdOUFJWUTU1a2FWVmpUdDFrTU4xV1M2NWthR3htV1Vsa01OUjBZMTQwUkZCVFdxZFdQOjE3OTY2Nzk3ODQ6MjAzLjAuMTEzLjc6ZGM3ZjExYmNhN2MzYTI4ZDhiMDZhMDg0ZmI2NzI3ZGYwZGY3N2ExYjA0MGVhMWNhYjYwZjI1MTE2ZDY5YzUwNTo9PXdUVVZWZFBSMFkxNVVhMGdYVDZOV1AvaW5kZXgubTN1OCIsImgiOnsiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMzEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsIlJlZmVyZXIiOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbS8iLCJPcmlnaW4iOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbSJ9fQ/jXAQDQB9MKwjP6XGQu_9JnRIEMjsuIbR/playlist.m3u8",
+  },
+]
+`;
+
+exports[`AllMovieLand handle inception 1`] = `
+[
+  {
+    "format": "hls",
+    "label": "AllMovieLand Hindi",
+    "meta": {
+      "countryCodes": [
+        "hi",
+      ],
+      "extractorId": "allmovieland",
+      "height": 800,
+      "referer": "https://allmovieland.art/",
+    },
+    "ttl": 1800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pLWFyY2gtNDAwLnF1c2tlNDUxdnViLmNvbS9zdHJlYW0yL2ktYXJjaC00MDAvYWVhMTM1NTJmZDRkNzk1NmFmMTc4ZTZiMTFmMDIxNDcvTUpUTXNwMVJzaEdUeWduTU5SVVIyTjJNU2xuV1haRWRNTkRaelFXZTVNRFp6TW1kWkpUTzFSMlJXVkhaRGxqZWtoa1NzbDFWd1luV3R4MmNpaFZUMjVrYVpKVFR5azFNWlJsV3E1RVZaQmpXcWgyYU9SMWE0NUVWblJUVFhsRU5hcDJZNTUwUkZWelRYVlVQOjE3OTY2Nzk3ODM6MjAzLjAuMTEzLjc6YjU0ZWVmY2Q4YTM0YTNjZTBhNzhmZTc2MGFjZDI1MjFjMDMyZDQ4YTdiNDllZDVjMjU4OTUxODlhMTczNTExOTo9PXdUVVZWZFBSMFkxNVVhMGdYVDZOV1AvaW5kZXgubTN1OCIsImgiOnsiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMzEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsIlJlZmVyZXIiOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbS8iLCJPcmlnaW4iOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbSJ9fQ/5O2qMIbFreo8C6PKnNr8SQ1RgQezeaWe/playlist.m3u8",
+  },
+  {
+    "format": "hls",
+    "label": "AllMovieLand English",
+    "meta": {
+      "countryCodes": [
+        "en",
+      ],
+      "extractorId": "allmovieland",
+      "height": 800,
+      "referer": "https://allmovieland.art/",
+    },
+    "ttl": 1800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pLWFyY2gtNDAwLnF1c2tlNDUxdnViLmNvbS9zdHJlYW0yL2ktYXJjaC00MDAvYWVhMTM1NTJmZDRkNzk1NmFmMTc4ZTZiMTFmMDIxNDcvTUpUTXNwMVJzaEdUeWduTU5SVVIyTjJNU2xuV1haRWRNTkRaelFXZTVNRFp6TW1kWkpUTzFSMlJXVkhaRGxqZWtoa1NzbDFWd1luV3R4MmNpaFZUMnAxUlJkWFdxTkdlT1IxWndvRlJLaFdUVWxFZVoxV1IxMEVSSkJUVFhGMWROcDJZeDBrYVdwV1dYRlZQOjE3OTY2Nzk3ODM6MjAzLjAuMTEzLjc6NDMzZjNlMWIxOWJmMzc5MGVjZWQ5MDRiMDc1NTM5MGIzNjQ4MWQ0ZWY3YWRkZGEzNmI0ZDkwMmM2NGQ1MDUwYzo9PXdUVVZWZFBSMFkxNVVhMGdYVDZOV1AvaW5kZXgubTN1OCIsImgiOnsiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMzEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsIlJlZmVyZXIiOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbS8iLCJPcmlnaW4iOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbSJ9fQ/YOZI-0uGqV7Z7dYtz4Y6dGiRtPDUOk13/playlist.m3u8",
+  },
+  {
+    "format": "hls",
+    "label": "AllMovieLand Tamil",
+    "meta": {
+      "countryCodes": [
+        "ta",
+      ],
+      "extractorId": "allmovieland",
+      "height": 800,
+      "referer": "https://allmovieland.art/",
+    },
+    "ttl": 1800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pLWFyY2gtNDAwLnF1c2tlNDUxdnViLmNvbS9zdHJlYW0yL2ktYXJjaC00MDAvYWVhMTM1NTJmZDRkNzk1NmFmMTc4ZTZiMTFmMDIxNDcvTUpUTXNwMVJzaEdUeWduTU5SVVIyTjJNU2xuV1haRWRNTkRaelFXZTVNRFp6TW1kWkpUTzFSMlJXVkhaRGxqZWtoa1NzbDFWd1luV3R4MmNpaFZUMmxsYVZWalQ2MVVNWnAyWTM1a2FqVnpURUYxTU9SVVQ2OTBST2htV1hwRmFPUlZUNTEwVlNobVRYVlZQOjE3OTY2Nzk3ODM6MjAzLjAuMTEzLjc6MzZkN2RkOGUwMDFjZWMxMmEwMTE2ZTJmODM5ZjdlMjlhYjlhMmNlN2UzMWRmMTIyY2VjY2EyYmYzM2ViMWFjOTo9PXdUVVZWZFBSMFkxNVVhMGdYVDZOV1AvaW5kZXgubTN1OCIsImgiOnsiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMzEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsIlJlZmVyZXIiOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbS8iLCJPcmlnaW4iOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbSJ9fQ/83dn7r6IEvhkjiRAnfveUYGrHR0LxRia/playlist.m3u8",
+  },
+  {
+    "format": "hls",
+    "label": "AllMovieLand Telugu",
+    "meta": {
+      "countryCodes": [
+        "te",
+      ],
+      "extractorId": "allmovieland",
+      "height": 800,
+      "referer": "https://allmovieland.art/",
+    },
+    "ttl": 1800000,
+    "url": "http://localhost/hls/eyJ1IjoiaHR0cHM6Ly9pLWFyY2gtNDAwLnF1c2tlNDUxdnViLmNvbS9zdHJlYW0yL2ktYXJjaC00MDAvYWVhMTM1NTJmZDRkNzk1NmFmMTc4ZTZiMTFmMDIxNDcvTUpUTXNwMVJzaEdUeWduTU5SVVIyTjJNU2xuV1haRWRNTkRaelFXZTVNRFp6TW1kWkpUTzFSMlJXVkhaRGxqZWtoa1NzbDFWd1luV3R4MmNpaFZUMjFrZUd0V1c2SkZhT2RVVHc0MFZKaG5XdEZGTlBSbFNxMWthQmxuV1hWVWVPUlVVem9sYUZWVFRVdFdQOjE3OTY2Nzk3ODM6MjAzLjAuMTEzLjc6NzA2OGMyZDI0ODNlMDE4MGNiMTU4YWZjYzliODg5MDI5OWVkZmQ3NWU0Y2E1YTY0OTkzYTFjNmViMGM3YzQ5MDo9PXdUVVZWZFBSMFkxNVVhMGdYVDZOV1AvaW5kZXgubTN1OCIsImgiOnsiVXNlci1BZ2VudCI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMzEuMC4wLjAgU2FmYXJpLzUzNy4zNiIsIlJlZmVyZXIiOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbS8iLCJPcmlnaW4iOiJodHRwczovL2x1eGtpNDQwZGFzLmNvbSJ9fQ/RF0y_NASxn4-DCE7RjZS7-Aoaq_E0Jiq/playlist.m3u8",
+  },
+]
+`;
+
+exports[`AllMovieLand handle unknown title 1`] = `[]`;

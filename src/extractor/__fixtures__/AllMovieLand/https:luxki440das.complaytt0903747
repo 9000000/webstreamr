@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+	<head>
+		<style>html {height: 100%; overflow: hidden;} body {height: 100%; margin: 0; padding: 0; overflow: hidden; background:#000; background-color:#000;}</style>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">	 </head>
+	<body>
+	<div id='player-tt0903747' style="width: 100%!important; height: 100%!important;"></div>
+	<!-- Yandex.Metrika counter -->
+	<script type="text/javascript" >
+	   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+	   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+	   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+	   ym(87966403, "init", {
+	        clickmap:true,
+	        trackLinks:true,
+	        accurateTrackBounce:true
+	   });
+	</script>
+	
+	
+	<!-- /Yandex.Metrika counter -->
+	
+		<script src="/player/js/hls.js?v=1"></script>
+		<script src="https://cdn.jsdelivr.net/npm/hls.js@0.14.17"></script>
+		<script src="https://cdn.jsdelivr.net/npm/p2p-media-loader-core@latest/build/p2p-media-loader-core.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/p2p-media-loader-hlsjs@0.6.2/build/p2p-media-loader-hlsjs.min.js"></script>
+	
+	
+	<div class="ad adblock rek banner" id="adv"></div>
+	<script src="/player/js/adblock.js"></script>
+	<script src="/playerjs/js/playerjs.obf.js?v=1?=1796676184"></script>
+	<script>
+	  var pl = new HDVBPlayer({"file":"\/playlist\/djuxg8MAxPeZlzMt$3ZwUyinIJ9fCod07LoXHwCgK6yrUQOPlkuhnUuL16gT-mhGGlgRivwAQqWBzlr0bN9uBM3OG9GUBVusz4S684fe$BLGm-chrSLnVw0uVNYU$oGpaoSwlI$unaW-Xu8PsuF7U5Zv4WwHJfUbC6qSleJQfHU!.txt","id":"player-tt0903747","cuid":"tt0903747","key":"eSRnEZjnGnX8f4tzXgrl+zIKhcyfQKUqF7urmiAW4zw06aU$VIYWnNiInEtFfDGK","movie":"tt0903747","host":"1xcinema.net","masterId":"1500","masterHash":"e81123189dd4d684ec8b1ac2d2ece1ab","userIp":"203.0.113.7","poster":"","href":"quske451vub.com","p2p":true,"rek":{"preroll":["https:\/\/cvt-s2.agl002.online\/v\/_jMvM2I1MjE2YjQtYmVhNSWWYT_jL-I4ZjItN-NiYmZjZ-NlMjVi.xml"],"midroll":[{"time":"3%","url":"https:\/\/cvt-s2.agl002.online\/v\/_jMvNjk3O-FmN-UtNGY4MyWWMTczLTgxY-ItNGVjY-IyMjBhY-M3.xml"}],"pausebanner":{"class":"604c7625","key":"8b665394-f37b-4375-a801-6aaa9babb5b7","script":"https:\/\/cvt-s2.agl002.online\/o\/s\/a941312e99999aac85c8d55346033a2f.js","show":true},"endtag":{"class":"604c7625","key":"2174fead-70ec-439d-a235-75ae872c1daa","script":"https:\/\/cvt-s2.agl002.online\/o\/s\/a941312e99999aac85c8d55346033a2f.js","conf":{"show_time":30,"skip_time":15,"movie_et":null,"banner_show":true,"banner_time":600}},"starttag":[],"pushbanner":[]},"autoplay":0,"domain":null,"kp":"tt0903747"});
+	  
+	</script>
+
+	<script src="https://cdn.jsdelivr.net/npm/disable-devtool"></script>
+	<script>
+
+    document.addEventListener('contextmenu', function(e) {
+      e.preventDefault();
+      return false;
+    });
+
+    document.addEventListener('keydown', function(e) {
+
+      if (e.key === 'F12') {
+        e.preventDefault();
+        return false;
+      }
+
+      if (e.ctrlKey && e.shiftKey && e.key === 'I') {
+        e.preventDefault();
+        return false;
+      }
+
+      if (e.ctrlKey && e.shiftKey && e.key === 'J') {
+        e.preventDefault();
+        return false;
+      }
+
+      if (e.ctrlKey && e.shiftKey && e.key === 'C') {
+        e.preventDefault();
+        return false;
+      }
+
+      if (e.ctrlKey && (e.key === 'u' || e.key === 'U')) {
+        e.preventDefault();
+        return false;
+      }
+
+    });
+
+    setInterval(function() {
+      console.clear();
+    }, 100);
+
+    (function() {
+      var noop = function() {};
+      console.log   = noop;
+      console.warn  = noop;
+      console.error = noop;
+      console.info  = noop;
+      console.debug = noop;
+      console.table = noop;
+      console.dir   = noop;
+    })();
+
+    (function detectDevTools() {
+      var check = function() {
+				
+				debugger;
+      };
+      setInterval(check, 100);
+    })();
+
+
+
+	</script>
+	</body> 
+</html>

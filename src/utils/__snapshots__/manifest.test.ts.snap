@@ -11,7 +11,7 @@ exports[`buildManifest default manifest 1`] = `
   "config": [
     {
       "key": "multi",
-      "title": "Multi 🌐 (4KHDHub, AnimeSalt, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, MoviesDrive, RgShows, VidSrc, Vidrock, VixSrc)",
+      "title": "Multi 🌐 (4KHDHub, AllMovieLand, AnimeSalt, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, MoviesDrive, RgShows, VidSrc, Vidrock, VixSrc)",
       "type": "checkbox",
     },
     {
@@ -22,6 +22,11 @@ exports[`buildManifest default manifest 1`] = `
     {
       "key": "bg",
       "title": "Bulgarian 🇧🇬 (Filmi2k)",
+      "type": "checkbox",
+    },
+    {
+      "key": "bl",
+      "title": "Bengali 🇮🇳 (AllMovieLand)",
       "type": "checkbox",
     },
     {
@@ -46,7 +51,7 @@ exports[`buildManifest default manifest 1`] = `
     },
     {
       "key": "hi",
-      "title": "Hindi 🇮🇳 (4KHDHub, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi)",
+      "title": "Hindi 🇮🇳 (4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi)",
       "type": "checkbox",
     },
     {
@@ -71,12 +76,12 @@ exports[`buildManifest default manifest 1`] = `
     },
     {
       "key": "ta",
-      "title": "Tamil 🇮🇳 (4KHDHub, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi)",
+      "title": "Tamil 🇮🇳 (4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi)",
       "type": "checkbox",
     },
     {
       "key": "te",
-      "title": "Telugu 🇮🇳 (4KHDHub, AnimeSalt, HDHub4u, MoviesDrive)",
+      "title": "Telugu 🇮🇳 (4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MoviesDrive)",
       "type": "checkbox",
     },
     {
@@ -154,9 +159,9 @@ exports[`buildManifest default manifest 1`] = `
   ],
   "description": "Provides HTTP URLs from streaming websites. Configure add-on for additional languages. Add MediaFlow proxy for more URLs.
 
-Supported languages: Albanian, Bulgarian, German, Castilian Spanish, French, Gujarati, Hindi, Italian, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu
+Supported languages: Albanian, Bulgarian, Bengali, German, Castilian Spanish, French, Gujarati, Hindi, Italian, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu
 
-Supported sources: 4KHDHub, AnimeSalt, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Filmpalast, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, RgShows, StreamKiste, TamilYogi, VerHdLink, Vidrock, VidSrc, VixSrc
+Supported sources: 4KHDHub, AllMovieLand, AnimeSalt, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Filmpalast, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, RgShows, StreamKiste, TamilYogi, VerHdLink, Vidrock, VidSrc, VixSrc
 
 Supported extractors: ",
   "id": "webstreamr",

@@ -35,8 +35,8 @@
 ## Features
 
 - 🎬 Movies and series, looked up by IMDb or TMDB id
-- 🌍 13 languages from 32 sources, plus a multi-language group
-- 🧩 29 file hoster extractors, each one can be switched off per user
+- 🌍 14 languages from 33 sources, plus a multi-language group
+- 🧩 30 file hoster extractors, each one can be switched off per user
 - 📺 Works in **Stremio** and **Nuvio**
 - 🎚️ Per-user options: languages, excluded resolutions, disabled extractors, error display, external URLs
 - 🛡️ Optional [MediaFlow Proxy](#mediaflow-proxy) for IP-locked hosters and [FlareSolverr](#flaresolverr_endpoint) for Cloudflare-protected sites
@@ -77,25 +77,26 @@ The page works on desktop and mobile.
 
 | Language | Sources |
 | --- | --- |
-| 🌐 Multi | 4KHDHub, AnimeSalt, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, MoviesDrive, RgShows, Vidrock, VidSrc, VixSrc |
+| 🌐 Multi | 4KHDHub, AllMovieLand, AnimeSalt, Filmi2k, Filmi9, Filmifen, Filmizip, HDHub4u, MoviesDrive, RgShows, Vidrock, VidSrc, VixSrc |
 | 🇦🇱 Albanian | Kokoshka |
+| 🇮🇳 Bengali | AllMovieLand |
 | 🇧🇬 Bulgarian | Filmi2k |
 | 🇫🇷 French | Frembed, FrenchCloud, Movix |
 | 🇩🇪 German | Einschalten, Filmpalast, KinoGer, KinoKing, MegaKino, MeineCloud, Movie2k, StreamKiste |
 | 🇮🇳 Gujarati | HDHub4u |
-| 🇮🇳 Hindi | 4KHDHub, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi |
+| 🇮🇳 Hindi | 4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi |
 | 🇮🇹 Italian | Eurostreaming, MostraGuarda, VixSrc |
 | 🇮🇳 Malayalam | HDHub4u |
 | 🇮🇳 Punjabi | HDHub4u |
 | 🇪🇸 Spanish (Castilian) | CineHDPlus, Cuevana, Embed69, HomeCine, VerHdLink |
 | 🇲🇽 Spanish (Latin American) | CineHDPlus, Cuevana, Embed69, HomeCine, VerHdLink |
-| 🇮🇳 Tamil | 4KHDHub, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi |
-| 🇮🇳 Telugu | 4KHDHub, AnimeSalt, HDHub4u, MoviesDrive |
+| 🇮🇳 Tamil | 4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi |
+| 🇮🇳 Telugu | 4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MoviesDrive |
 
 <details>
 <summary><strong>Extractors (file hosters)</strong></summary>
 
-AbStream, DoodStream, Dropload, Fastream, FileLions, FileMoon, FirePlayer, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, RgShows, SaveFiles, StreamEmbed, Streamtape, StreamWish, SuperVideo, Uqload, Vidara, Vidmoly, Vidora, Vidrock, Vidsonic, VidSrc, VixSrc, VOE, YouTube
+AbStream, AllMovieLand, DoodStream, Dropload, Fastream, FileLions, FileMoon, FirePlayer, Fsst, HubCloud, HubDrive, KinoGer, LuluStream, Mixdrop, RgShows, SaveFiles, StreamEmbed, Streamtape, StreamWish, SuperVideo, Uqload, Vidara, Vidmoly, Vidora, Vidrock, Vidsonic, VidSrc, VixSrc, VOE, YouTube
 
 </details>
 
@@ -117,6 +118,7 @@ This fork is based on [webstreamr/webstreamr](https://github.com/webstreamr/webs
 | **More German sources** | KinoKing (kinoking.cc) and Movie2k (movie2k.cx), for movies and series. |
 | **AnimeSalt** | Anime and cartoon source (animesalt.cx) for movies and series. Its FirePlayer streams carry Hindi, Tamil, Telugu, English and Japanese audio tracks in one HLS stream, up to 1080p. |
 | **TamilYogi** | Tamil and Tamil-dubbed source (tamilyogi.futbol) for movies and series. Movies are matched by the TMDB ID on the page; streams play through the Vidara, Vidmoly and FileLions (earnvids) extractors. |
+| **AllMovieLand** | Indian source (allmovieland.art) for movies and series, matched by IMDb ID. Every audio language (Hindi, English, Tamil, Telugu, ...) is its own HLS stream. Its stream tokens are bound to the requesting IP, so they are relayed through the add-on. |
 | **Vidmoly** | Extractor for vidmoly embeds, which play directly as HLS without MediaFlow Proxy. |
 | **Updated domains** | Moved domains for Cuevana, 4KHDHub, Frembed, HDHub4u, StreamKiste, Kokoshka and Movix. |
 
