@@ -29,7 +29,8 @@ export class SuperVideo extends Extractor {
       return await this.extractInternal(ctx, new URL(`/e${url.pathname}`, url.origin), meta);
     }
 
-    if (/The file was deleted|The file expired|Video is processing/.test(html)) {
+    // removed files redirect to the generic homepage instead of showing a message
+    if (/The file was deleted|The file expired|Video is processing|<title>SuperVideo v2 /.test(html)) {
       throw new NotFoundError();
     }
 

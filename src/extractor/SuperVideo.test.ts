@@ -26,6 +26,10 @@ describe('SuperVideo', () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://supervideo.cc/ndf5shmy9lpt'))).toMatchSnapshot();
   });
 
+  test('removed file showing the homepage', async () => {
+    expect(await extractorRegistry.handle(ctx, new URL('https://supervideo.cc/e/j6cy8xunhtk6'))).toStrictEqual([]);
+  });
+
   test('processing video', async () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://supervideo.cc/3h1qqoqtldo8'))).toMatchSnapshot();
   });
