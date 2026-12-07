@@ -600,7 +600,7 @@ details.supported[open] summary::before {
 
 @media (max-width: 900px) {
   .page {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     padding: 20px 16px 110px;
     gap: 20px;
   }
@@ -615,7 +615,7 @@ details.supported[open] summary::before {
   }
 
   .lang-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .mobile-bar {

@@ -6,9 +6,9 @@
 
 **Stremio & Nuvio add-on that provides HTTP streams from streaming websites.**
 
-[![Version](https://img.shields.io/github/package-json/v/hjelev/webstreamr?color=8b5cf6&label=version)](https://github.com/hjelev/webstreamr/blob/main/package.json)
+[![Version](https://img.shields.io/github/package-json/v/hjelev/webstreamr?color=10b981&label=version)](https://github.com/hjelev/webstreamr/blob/main/package.json)
 [![Tests](https://github.com/hjelev/webstreamr/actions/workflows/tests.yml/badge.svg)](https://github.com/hjelev/webstreamr/actions/workflows/tests.yml)
-[![License](https://img.shields.io/github/license/hjelev/webstreamr?color=ec4899)](LICENSE.txt)
+[![License](https://img.shields.io/github/license/hjelev/webstreamr?color=047857)](LICENSE.txt)
 [![Upstream](https://img.shields.io/badge/fork%20of-webstreamr%2Fwebstreamr-555)](https://github.com/webstreamr/webstreamr)
 
 </div>
