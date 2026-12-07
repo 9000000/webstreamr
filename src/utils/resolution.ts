@@ -24,8 +24,11 @@ export const getClosestResolution = (height: number | undefined) => {
 };
 
 export const findHeight = (value: string): number | undefined => {
+  // releases often name UHD only as "4K", e.g. "TRUE WEB-DL - 4K SDR - HEVC"
+  const normalizedValue = value.toLowerCase().replace(/\b4k\b/, '2160p');
+
   /* istanbul ignore next */
-  const height = parseInt(RESOLUTIONS.find(res => value.toLowerCase().includes(res))?.replace('p', '') ?? '', 10);
+  const height = parseInt(RESOLUTIONS.find(res => normalizedValue.includes(res))?.replace('p', '') ?? '', 10);
 
   /* istanbul ignore next */
   return isNaN(height) ? undefined : height;

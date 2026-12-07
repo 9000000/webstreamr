@@ -24,7 +24,8 @@ export class HubCloud extends Extractor {
     const headers = { Referer: meta.referer ?? url.href };
 
     const redirectHtml = await this.fetcher.text(ctx, url, { headers });
-    const redirectUrlMatch = redirectHtml.match(/var url ?= ?'(.*?)'/) as string[];
+    // "/drive/" pages redirect via script, "/video/" pages link the same links page directly
+    const redirectUrlMatch = (redirectHtml.match(/var url ?= ?'(.*?)'/) ?? redirectHtml.match(/href="(https?:\/\/[^"]+\/hubcloud\.php\?[^"]+)"/)) as string[];
 
     const linksHtml = await this.fetcher.text(ctx, new URL(redirectUrlMatch[1] as string), { headers: { Referer: url.href } });
     const $ = cheerio.load(linksHtml);

@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`PixelDrain drishyam 3 1`] = `
+[
+  {
+    "format": "unknown",
+    "label": "PixelDrain",
+    "meta": {
+      "bytes": 2719461074,
+      "countryCodes": [
+        "ml",
+      ],
+      "extractorId": "pixeldrain",
+      "height": 1080,
+      "title": "www.MalluMv.Cyou -.Drishyam 3 2026 Malayalam TRUE WEB-DL - 1080p - AVC - DD+5.1 - 640Kbps & AAC - 2.5GB - ESub.mkv",
+    },
+    "requestHeaders": {
+      "Referer": "https://pixeldrain.dev/u/hrjwHi57",
+    },
+    "ttl": 43200000,
+    "url": "https://pixeldrain.dev/api/file/hrjwHi57?download=",
+  },
+]
+`;

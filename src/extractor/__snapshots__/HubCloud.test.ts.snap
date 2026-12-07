@@ -63,6 +63,26 @@ exports[`HubCloud handle dexter original sin 2024 s01e01 1`] = `
 ]
 `;
 
+exports[`HubCloud handle drishyam 3 2026 video link 1`] = `
+[
+  {
+    "format": "unknown",
+    "label": "HubCloud (Download)",
+    "meta": {
+      "bytes": 20884278476,
+      "countryCodes": [],
+      "extractorId": "hubcloud_download",
+      "extractorPriority": 0,
+      "height": 2160,
+      "title": "www.MalluMv.Cyou -.Drishyam 3 (2026) TRUE WEB-DL - 4K SDR - HEVC - [Mal + Tam + Tel + Kan] - (DD+5.1 - 640Kbps & AAC) - 19.5GB - ESub.mkv",
+      "unreliable": true,
+    },
+    "ttl": 3600000,
+    "url": "https://videos.faceebook.workers.dev/877c2ccaad5fae6a75e846dd3ae97d9b99a2310b9105d2b5d831f10b99c816cd0b312b9bd9f8c4c31441f7dfb411f076::4e76fed0dce8fe88611cde02377a0b49/1398023283/www.MalluMv.Cyou%20-.Drishyam%203%20(2026)%20TRUE%20WEB-DL%20-%204K%20SDR%20-%20HEVC%20-%20[Mal%20+%20Tam%20+%20Tel%20+%20Kan]%20-%20(DD+5.1%20-%20640Kbps%20&%20AAC)%20-%2019.5GB%20-%20ESub.mkv",
+  },
+]
+`;
+
 exports[`HubCloud handle goat 2026 1`] = `
 [
   {

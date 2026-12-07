@@ -1,0 +1,132 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`MalluMV handle Drishyam 3 2026 1`] = `
+[
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+        "ta",
+        "te",
+        "kn",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) TRUE WEB-DL - 4K SDR - HEVC - [Mal + Tam + Tel + Kan] - (DD+5.1 - 640Kbps & AAC) - 19.5GB - ESub",
+    },
+    "url": "https://hubcloud.mov/video/xxsyh_emsyty_5u",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+        "ta",
+        "te",
+        "kn",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) TRUE WEB-DL - 1080p - AVC - [Mal + Tam + Tel + Kan] - (DD+5.1 - 640Kbps & AAC) - 10GB - ESub",
+    },
+    "url": "https://hubcloud.mov/video/iiyfd5ng8pppwvu",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam TRUE WEB-DL - 1080p - AVC - (DD+5.1 - 640Kbps & AAC) - 2.5GB - ESub",
+    },
+    "url": "https://pixeldrain.dev/u/hrjwHi57",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam TRUE WEB-DL - 1080p - AVC - (DD+5.1 - 640Kbps & AAC) - 2.5GB - ESub",
+    },
+    "url": "https://hubcloud.mov/video/78cj_6jgg5puhj8",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam HQ HDRip - x264 - AAC - 700MB - ESub",
+    },
+    "url": "https://pixeldrain.dev/u/Ugz9Ymkc",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam HQ HDRip - x264 - AAC - 700MB - ESub",
+    },
+    "url": "https://hubcloud.mov/video/f81080brw9b761h",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam HQ HDRip - x264 - AAC - 400MB - ESub",
+    },
+    "url": "https://pixeldrain.dev/u/xQvo72U7",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam HQ HDRip - x264 - AAC - 400MB - ESub",
+    },
+    "url": "https://hubcloud.mov/video/nt0lyt6m9_dmdw_",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam HQ HDRip - 1080p - HEVC - x265 - (DD+5.1 - 192Kbps & AAC) - 1.6GB - ESub",
+    },
+    "url": "https://pixeldrain.dev/u/Aza995ZY",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam HQ HDRip - 1080p - HEVC - x265 - (DD+5.1 - 192Kbps & AAC) - 1.6GB - ESub",
+    },
+    "url": "https://hubcloud.mov/video/qu1evvnag0s7abd",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam HQ HDRip - 720p - HEVC - x265 - (DD+5.1 - 192Kbps & AAC) - 1GB - ESub",
+    },
+    "url": "https://pixeldrain.dev/u/9FdmFtha",
+  },
+  {
+    "meta": {
+      "countryCodes": [
+        "ml",
+      ],
+      "referer": "https://mallumv.study/",
+      "title": "Drishyam 3 (2026) Malayalam HQ HDRip - 720p - HEVC - x265 - (DD+5.1 - 192Kbps & AAC) - 1GB - ESub",
+    },
+    "url": "https://hubcloud.mov/video/kk0kond8nmco1ay",
+  },
+]
+`;

@@ -51,7 +51,7 @@ exports[`buildManifest default manifest 1`] = `
     },
     {
       "key": "hi",
-      "title": "Hindi 🇮🇳 (4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi)",
+      "title": "Hindi 🇮🇳 (4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MalluMV, MoviesDrive, TamilYogi)",
       "type": "checkbox",
     },
     {
@@ -60,8 +60,13 @@ exports[`buildManifest default manifest 1`] = `
       "type": "checkbox",
     },
     {
+      "key": "kn",
+      "title": "Kannada 🇮🇳 (MalluMV)",
+      "type": "checkbox",
+    },
+    {
       "key": "ml",
-      "title": "Malayalam 🇮🇳 (HDHub4u)",
+      "title": "Malayalam 🇮🇳 (HDHub4u, MalluMV)",
       "type": "checkbox",
     },
     {
@@ -76,12 +81,12 @@ exports[`buildManifest default manifest 1`] = `
     },
     {
       "key": "ta",
-      "title": "Tamil 🇮🇳 (4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MoviesDrive, TamilYogi)",
+      "title": "Tamil 🇮🇳 (4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MalluMV, MoviesDrive, TamilYogi)",
       "type": "checkbox",
     },
     {
       "key": "te",
-      "title": "Telugu 🇮🇳 (4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MoviesDrive)",
+      "title": "Telugu 🇮🇳 (4KHDHub, AllMovieLand, AnimeSalt, HDHub4u, MalluMV, MoviesDrive)",
       "type": "checkbox",
     },
     {
@@ -159,9 +164,9 @@ exports[`buildManifest default manifest 1`] = `
   ],
   "description": "Provides HTTP URLs from streaming websites. Configure add-on for additional languages. Add MediaFlow proxy for more URLs.
 
-Supported languages: Albanian, Bulgarian, Bengali, German, Castilian Spanish, French, Gujarati, Hindi, Italian, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu
+Supported languages: Albanian, Bulgarian, Bengali, German, Castilian Spanish, French, Gujarati, Hindi, Italian, Kannada, Malayalam, Latin American Spanish, Punjabi, Tamil, Telugu
 
-Supported sources: 4KHDHub, AllMovieLand, AnimeSalt, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Filmpalast, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, RgShows, StreamKiste, TamilYogi, VerHdLink, Vidrock, VidSrc, VixSrc
+Supported sources: 4KHDHub, AllMovieLand, AnimeSalt, CineHDPlus, Cuevana, Einschalten, Embed69, Eurostreaming, Filmi2k, Filmi9, Filmifen, Filmizip, Filmpalast, Frembed, FrenchCloud, HDHub4u, HomeCine, KinoGer, KinoKing, Kokoshka, MalluMV, MegaKino, MeineCloud, MostraGuarda, Movie2k, MoviesDrive, Movix, RgShows, StreamKiste, TamilYogi, VerHdLink, Vidrock, VidSrc, VixSrc
 
 Supported extractors: ",
   "id": "webstreamr",

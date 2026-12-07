@@ -19,6 +19,7 @@ import { HomeCine } from './HomeCine';
 import { KinoGer } from './KinoGer';
 import { KinoKing } from './KinoKing';
 import { Kokoshka } from './Kokoshka';
+import { MalluMV } from './MalluMV';
 import { MegaKino } from './MegaKino';
 import { MeineCloud } from './MeineCloud';
 import { MostraGuarda } from './MostraGuarda';
@@ -55,6 +56,7 @@ export const createSources = (fetcher: Fetcher): Source[] => {
     new AnimeSalt(fetcher),
     // IN
     new AllMovieLand(fetcher),
+    new MalluMV(fetcher),
     new TamilYogi(fetcher),
     // AL
     new Kokoshka(fetcher),

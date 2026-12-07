@@ -22,6 +22,10 @@ describe('HubCloud', () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.one/drive/nknlofk8snfnknh'))).toMatchSnapshot();
   });
 
+  test('handle drishyam 3 2026 video link', async () => {
+    expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.mov/video/xxsyh_emsyty_5u'))).toMatchSnapshot();
+  });
+
   test('drops dead direct download links and never uses 10Gbps links', async () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.mov/drive/mqoipvlqbm9rfrm'))).toStrictEqual([]);
   });
