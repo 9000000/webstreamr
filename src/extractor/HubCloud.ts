@@ -14,7 +14,7 @@ export class HubCloud extends Extractor {
   // "10Gbps" links are not used: they resolve to Google download URLs which ignore Range requests and do not play in Stremio.
   public override readonly ttl: number = 3600000; // 1h
 
-  public override readonly cacheVersion = 6;
+  public override readonly cacheVersion = 7;
 
   public supports(_ctx: Context, url: URL): boolean {
     return null !== url.host.match(/hubcloud/);
@@ -106,58 +106,61 @@ export class HubCloud extends Extractor {
         }),
     );
 
+    const fslUrls = $('a')
+      .filter((_i, el) => {
+        const text = $(el).text();
+
+        return text.includes('FSL') && !text.includes('FSLv2');
+      })
+      .map((_i, el) => new URL($(el).attr('href') as string))
+      .toArray()
+      .filter(url => !this.isExpiredPresignedUrl(url));
+
+    const fslv2Urls = $('a')
+      .filter((_i, el) => $(el).text().includes('FSLv2'))
+      .map((_i, el) => new URL($(el).attr('href') as string))
+      .toArray()
+      .filter(url => !this.isExpiredPresignedUrl(url));
+
+    // the same file sits on R2 buckets of very different speed, some are throttled to ~2 Mbps and buffer constantly
+    const probeSpeed = async (url: URL): Promise<Meta> => await this.fetcher.isSlowDownload(ctx, url) ? { slow: true } : {};
+    const [fslSpeedMeta, fslv2SpeedMeta] = await Promise.all([
+      Promise.all(fslUrls.map(probeSpeed)),
+      Promise.all(fslv2Urls.map(probeSpeed)),
+    ]);
+
     return [
-      ...$('a')
-        .filter((_i, el) => {
-          const text = $(el).text();
-
-          return text.includes('FSL') && !text.includes('FSLv2');
-        })
-        .map((_i, el) => new URL($(el).attr('href') as string))
-        .toArray()
-        .filter(url => !this.isExpiredPresignedUrl(url))
-        .map((url) => {
-          return {
-            url,
-            format: Format.unknown,
-            label: `${this.label} (FSL)`,
-            meta: {
-              ...meta,
-              bytes: bytes.parse($('#size').text()) as number,
-              extractorId: `${this.id}_fsl`,
-              countryCodes,
-              height,
-              title,
-              // FSL buckets are often throttled to a few hundred KB/s, prefer FSLv2 of the same file
-              extractorPriority: -1,
-            },
-          };
-        }),
-      ...$('a')
-        .filter((_i, el) => {
-          const text = $(el).text();
-
-          return text.includes('FSLv2');
-        })
-        .map((_i, el) => new URL($(el).attr('href') as string))
-        .toArray()
-        .filter(url => !this.isExpiredPresignedUrl(url))
-        .map((url) => {
-          return {
-            url,
-            format: Format.unknown,
-            label: `${this.label} (FSLv2)`,
-            meta: {
-              ...meta,
-              bytes: bytes.parse($('#size').text()) as number,
-              extractorId: `${this.id}_fslv2`,
-              extractorPriority: 0,
-              countryCodes,
-              height,
-              title,
-            },
-          };
-        }),
+      ...fslUrls.map((url, index): InternalUrlResult => ({
+        url,
+        format: Format.unknown,
+        label: `${this.label} (FSL)`,
+        meta: {
+          ...meta,
+          bytes: bytes.parse($('#size').text()) as number,
+          extractorId: `${this.id}_fsl`,
+          countryCodes,
+          height,
+          title,
+          // FSL buckets are often throttled to a few hundred KB/s, prefer FSLv2 of the same file
+          extractorPriority: -1,
+          ...fslSpeedMeta[index],
+        },
+      })),
+      ...fslv2Urls.map((url, index): InternalUrlResult => ({
+        url,
+        format: Format.unknown,
+        label: `${this.label} (FSLv2)`,
+        meta: {
+          ...meta,
+          bytes: bytes.parse($('#size').text()) as number,
+          extractorId: `${this.id}_fslv2`,
+          extractorPriority: 0,
+          countryCodes,
+          height,
+          title,
+          ...fslv2SpeedMeta[index],
+        },
+      })),
       ...downloadUrlResults.filter(urlResult => urlResult !== undefined),
       ...pixelServerUrlResults.filter(urlResult => urlResult !== undefined),
     ];

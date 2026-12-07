@@ -77,6 +77,7 @@ exports[`HubCloud handle goat 2026 1`] = `
       "extractorId": "hubcloud_fsl",
       "extractorPriority": -1,
       "height": 2160,
+      "slow": true,
       "title": "Goat (2026) 2160p 10bit HDR10+ DV iTunes WEB-DL HEVC x265 [Hindi AMZN DDP 5.1 640kbps + English DDP Atmos 5.1] ESub-(BYNDR-4kHdHub).mkv",
     },
     "ttl": 3600000,

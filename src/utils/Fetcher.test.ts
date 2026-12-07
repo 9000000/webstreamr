@@ -1,4 +1,4 @@
-import { AxiosInstance, AxiosRequestConfig } from 'axios';
+import { AxiosError, AxiosInstance, AxiosRequestConfig, CanceledError } from 'axios';
 import winston from 'winston';
 import { BlockedError } from '../error';
 import { createTestContext } from '../test';
@@ -74,5 +74,47 @@ describe('Fetcher FlareSolverr', () => {
     await expect(fetcher.fetch(ctx, new URL('https://cf.example/api'), { method: 'POST', data: { a: 1 } })).rejects.toBeInstanceOf(BlockedError);
 
     expect(flareSolverrBodies).toHaveLength(0);
+  });
+});
+
+describe('Fetcher isSlowDownload', () => {
+  const url = new URL('https://bucket.example/file.mkv');
+
+  test('requests the first megabyte and reports a fast download', async () => {
+    const request = jest.fn(async () => ({ status: 206, statusText: 'Partial Content', headers: {}, data: Buffer.alloc(16) }));
+    const fetcher = new Fetcher({ request } as unknown as AxiosInstance, logger);
+
+    expect(await fetcher.isSlowDownload(ctx, url, { headers: { Referer: 'https://hubcloud.example/' } })).toBe(false);
+    expect(request).toHaveBeenCalledWith(expect.objectContaining({
+      headers: expect.objectContaining({ Range: 'bytes=0-1048575', Referer: 'https://hubcloud.example/' }),
+      maxContentLength: 2097152,
+      responseType: 'arraybuffer',
+      signal: expect.any(AbortSignal),
+    }));
+  });
+
+  test('reports a slow download when the probe is cut off', async () => {
+    const request = jest.fn(async () => {
+      throw new CanceledError();
+    });
+    const fetcher = new Fetcher({ request } as unknown as AxiosInstance, logger);
+
+    expect(await fetcher.isSlowDownload(ctx, url)).toBe(true);
+  });
+
+  test('reports a slow download on timeouts', async () => {
+    const request = jest.fn(async () => {
+      throw new AxiosError('timeout', 'ECONNABORTED');
+    });
+    const fetcher = new Fetcher({ request } as unknown as AxiosInstance, logger);
+
+    expect(await fetcher.isSlowDownload(ctx, url)).toBe(true);
+  });
+
+  test('leaves other errors to playback', async () => {
+    const request = jest.fn(async () => ({ status: 403, statusText: 'Forbidden', headers: {}, data: '' }));
+    const fetcher = new Fetcher({ request } as unknown as AxiosInstance, logger);
+
+    expect(await fetcher.isSlowDownload(ctx, url)).toBe(false);
   });
 });

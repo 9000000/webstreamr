@@ -204,6 +204,11 @@ export class StreamResolver {
         return a.meta?.unreliable ? 1 : -1;
       }
 
+      const slowComparison = Number(!!a.meta?.slow) - Number(!!b.meta?.slow);
+      if (slowComparison !== 0) {
+        return slowComparison;
+      }
+
       const heightComparison = (b.meta?.height ?? 0) - (a.meta?.height ?? 0);
       if (heightComparison !== 0) {
         return heightComparison;
@@ -348,6 +353,10 @@ export class StreamResolver {
 
     if (urlResult.meta?.unreliable) {
       titleLines.push('⚠️ May fail when the hoster download quota is exceeded');
+    }
+
+    if (urlResult.meta?.slow) {
+      titleLines.push('🐢 Slow hoster, may buffer');
     }
 
     if (urlResult.error) {

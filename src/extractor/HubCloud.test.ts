@@ -55,4 +55,13 @@ describe('HubCloud', () => {
   test('handle goat 2026', async () => {
     expect(await extractorRegistry.handle(ctx, new URL('https://hubcloud.foo/drive/p94k4dccjwxjcx4'))).toMatchSnapshot();
   });
+
+  test('marks links on throttled servers as slow', async () => {
+    const urlResults = await extractorRegistry.handle(ctx, new URL('https://hubcloud.foo/drive/p94k4dccjwxjcx4'));
+
+    expect(urlResults.map(urlResult => [urlResult.label, urlResult.meta?.slow])).toStrictEqual([
+      ['HubCloud (FSL)', true],
+      ['HubCloud (FSLv2)', undefined],
+    ]);
+  });
 });

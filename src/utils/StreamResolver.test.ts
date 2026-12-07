@@ -430,15 +430,15 @@ describe('resolve', () => {
 
       public override readonly useOnlyWithMaxUrlsFound: number | undefined;
 
-      public constructor(public readonly id: string, private readonly results: { host: string; height: number; unreliable?: boolean }[], useOnlyWithMaxUrlsFound?: number) {
+      public constructor(public readonly id: string, private readonly results: { host: string; height: number; unreliable?: boolean; slow?: boolean }[], useOnlyWithMaxUrlsFound?: number) {
         super();
         this.label = id;
         this.useOnlyWithMaxUrlsFound = useOnlyWithMaxUrlsFound;
       }
 
-      public readonly handleInternal = async (): Promise<SourceResult[]> => this.results.map(({ host, height, unreliable }) => ({
+      public readonly handleInternal = async (): Promise<SourceResult[]> => this.results.map(({ host, height, unreliable, slow }) => ({
         url: new URL(`https://${host}.example.com`),
-        meta: { countryCodes: [CountryCode.de], height, ...(unreliable && { unreliable }) },
+        meta: { countryCodes: [CountryCode.de], height, ...(unreliable && { unreliable }), ...(slow && { slow }) },
       }));
     }
 
@@ -464,6 +464,27 @@ describe('resolve', () => {
       expect(result.streams.map(stream => stream.url)).toStrictEqual(['https://stable720.example.com/', 'https://quota4k.example.com/', 'https://quota1080.example.com/']);
       expect(result.streams[0]?.title).not.toContain('⚠️');
       expect(result.streams[1]?.title).toContain('⚠️ May fail when the hoster download quota is exceeded');
+    });
+
+    test('ranks slow results after fast ones regardless of height and adds a note', async () => {
+      const streamResolver = new StreamResolver(logger, new ExtractorRegistry(logger, [new MetaPassThroughExtractor(fetcher)]));
+
+      const result = await streamResolver.resolve(ctx, [
+        new MetaSource('slowsource', [{ host: 'slow4k', height: 2160, slow: true }, { host: 'fast1080', height: 1080 }]),
+        new MetaSource('quotasource', [{ host: 'quotaslow720', height: 720, unreliable: true, slow: true }, { host: 'quota480', height: 480, unreliable: true }]),
+        new MetaSource('fastsource', [{ host: 'fast720', height: 720 }, { host: 'slow480', height: 480, slow: true }]),
+      ], 'movie', new ImdbId('tt22220005', undefined, undefined));
+
+      expect(result.streams.map(stream => stream.url)).toStrictEqual([
+        'https://fast1080.example.com/',
+        'https://fast720.example.com/',
+        'https://slow4k.example.com/',
+        'https://slow480.example.com/',
+        'https://quota480.example.com/',
+        'https://quotaslow720.example.com/',
+      ]);
+      expect(result.streams[0]?.title).not.toContain('🐢');
+      expect(result.streams[2]?.title).toContain('🐢 Slow hoster, may buffer');
     });
 
     test('uses fallback sources if only unreliable results were found', async () => {

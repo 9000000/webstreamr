@@ -88,6 +88,8 @@ export interface Meta {
   sourceId?: string | undefined;
   sourceLabel?: string | undefined;
   title?: string | undefined;
+  // the hoster delivers too slowly for smooth playback, ranked after fast results
+  slow?: boolean | undefined;
   // the hoster often refuses playback (e.g. Google Drive download quota), ranked after reliable results
   unreliable?: boolean | undefined;
 }

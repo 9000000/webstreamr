@@ -2,7 +2,7 @@
 import { Agent as HttpAgent } from 'node:http';
 import { Agent as HttpsAgent } from 'node:https';
 import { Mutex, Semaphore, SemaphoreInterface, withTimeout } from 'async-mutex';
-import { AxiosError, AxiosInstance, AxiosRequestConfig, AxiosResponse } from 'axios';
+import { AxiosError, AxiosInstance, AxiosRequestConfig, AxiosResponse, CanceledError } from 'axios';
 import { Cacheable, CacheableMemory, Keyv } from 'cacheable';
 import { HttpProxyAgent } from 'http-proxy-agent';
 import { HttpsProxyAgent } from 'https-proxy-agent';
@@ -60,6 +60,8 @@ export class Fetcher {
   private readonly TIMEOUT_CACHE_TTL = 60 * 60 * 1000; // 1h
   private readonly FLARESOLVERR_CACHE_TTL = 15 * 60 * 1000; // 15m
   private readonly MAX_WAIT_RETRY_AFTER = 10000;
+  private readonly SPEED_PROBE_BYTES = 1048576; // 1 MB
+  private readonly SPEED_PROBE_TIMEOUT = 2000;
 
   private readonly axios: AxiosInstance;
   private readonly logger: winston.Logger;
@@ -103,6 +105,28 @@ export class Fetcher {
 
   public async textPost(ctx: Context, url: URL, data: string, requestConfig?: CustomRequestConfig): Promise<string> {
     return (await this.queuedFetch(ctx, url, { ...requestConfig, method: 'POST', data })).data;
+  };
+
+  /**
+   * Downloads the first megabyte of a file. Hosters throttled to a few Mbps cannot deliver it in time, their files buffer on playback.
+   * Other errors are left to playback, the probe only judges the speed.
+   */
+  public async isSlowDownload(ctx: Context, url: URL, requestConfig?: CustomRequestConfig): Promise<boolean> {
+    try {
+      await this.queuedFetch(ctx, url, {
+        ...requestConfig,
+        headers: { ...requestConfig?.headers, Range: `bytes=0-${this.SPEED_PROBE_BYTES - 1}` },
+        // also stops servers ignoring the Range header early
+        maxContentLength: this.SPEED_PROBE_BYTES * 2,
+        responseType: 'arraybuffer',
+        // a trickling download keeps the socket busy, so the axios timeout would not cut it off
+        signal: AbortSignal.timeout(this.SPEED_PROBE_TIMEOUT),
+      });
+    } catch (error) {
+      return error instanceof CanceledError || error instanceof TimeoutError || error instanceof TooManyTimeoutsError;
+    }
+
+    return false;
   };
 
   public async head(ctx: Context, url: URL, requestConfig?: CustomRequestConfig): Promise<AxiosResponse['headers']> {

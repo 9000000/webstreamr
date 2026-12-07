@@ -93,10 +93,28 @@ export const rewriteHlsPlaylist = (content: string, playlistUrl: URL, hostUrl: U
     .join('\n');
 };
 
+/** Lists the segment URLs of a media playlist in playback order, empty for a master playlist. */
+export const listHlsSegmentUrls = (content: string, playlistUrl: URL): URL[] => {
+  if (content.includes('#EXT-X-STREAM-INF')) {
+    return [];
+  }
+
+  return content
+    .split(/\r?\n/)
+    .map(line => line.trim())
+    .filter(line => line && !line.startsWith('#'))
+    .map(line => new URL(line, playlistUrl));
+};
+
 const PNG_SIGNATURE = Buffer.from([0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]);
 const TS_PACKET_SIZE = 188;
 const TS_SYNC_BYTE = 0x47;
 const TS_SYNC_CHECKS = 5;
+
+export const HLS_SEGMENT_SNIFF_LENGTH = PNG_SIGNATURE.length;
+
+/** Whether a segment starting with these bytes is disguised and has to be unwrapped by stripHlsSegmentDisguise. */
+export const isHlsSegmentDisguised = (head: Buffer): boolean => head.subarray(0, PNG_SIGNATURE.length).equals(PNG_SIGNATURE);
 
 /**
  * Some hosters disguise MPEG-TS segments as images by prepending a PNG header. Desktop players resync and play them,

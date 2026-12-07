@@ -45,6 +45,11 @@ export class FetcherMock extends Fetcher {
     return (await this.fetchInternal(path, ctx, url, { ...requestConfig, method: 'POST', data })).data;
   };
 
+  /** Fast unless a "slow-" marker fixture exists, probes would otherwise need a fixture for every download link. */
+  public override async isSlowDownload(_ctx: Context, url: URL): Promise<boolean> {
+    return fs.existsSync(`${this.fixturePath}/slow-${this.slugifyUrl(url)}`);
+  };
+
   public override async head(ctx: Context, url: URL, init?: CustomRequestConfig): Promise<AxiosResponse['headers']> {
     const path = `${this.fixturePath}/head-${this.slugifyUrl(url)}`;
 
