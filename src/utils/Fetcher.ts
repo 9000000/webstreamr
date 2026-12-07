@@ -2,7 +2,7 @@
 import { Agent as HttpAgent } from 'node:http';
 import { Agent as HttpsAgent } from 'node:https';
 import { Mutex, Semaphore, SemaphoreInterface, withTimeout } from 'async-mutex';
-import { AxiosError, AxiosInstance, AxiosRequestConfig, AxiosResponse, CanceledError } from 'axios';
+import { AxiosError, AxiosHeaders, AxiosInstance, AxiosRequestConfig, AxiosResponse, CanceledError } from 'axios';
 import { Cacheable, CacheableMemory, Keyv } from 'cacheable';
 import { HttpProxyAgent } from 'http-proxy-agent';
 import { HttpsProxyAgent } from 'https-proxy-agent';
@@ -43,6 +43,8 @@ interface FlareSolverrResult {
 
 type ProxyConfig = Pick<AxiosRequestConfig, 'httpAgent' | 'httpsAgent' | 'proxy'>;
 
+type GotScraping = typeof import('got-scraping').gotScraping;
+
 export type CustomRequestConfig = AxiosRequestConfig & {
   minCacheTtl?: number;
   noProxyHeaders?: boolean;
@@ -62,6 +64,7 @@ export class Fetcher {
   private readonly MAX_WAIT_RETRY_AFTER = 10000;
   private readonly SPEED_PROBE_BYTES = 1048576; // 1 MB
   private readonly SPEED_PROBE_TIMEOUT = 2000;
+  private readonly GOT_SCRAPING_FAILURE_TTL = 60 * 60 * 1000; // 1h
 
   private readonly axios: AxiosInstance;
   private readonly logger: winston.Logger;
@@ -82,6 +85,10 @@ export class Fetcher {
   private readonly flareSolverrCache = new Cacheable({ primary: new Keyv({ store: new CacheableMemory({ lruSize: 1024 }) }) });
   private readonly flareSolverrMutexes = new Map<string, Mutex>();
 
+  private gotScraping: Promise<GotScraping | undefined> | undefined;
+  private readonly gotScrapingFailedHosts = new Cacheable({ primary: new Keyv({ store: new CacheableMemory({ lruSize: 1024 }) }) });
+  private readonly gotScrapingBypassedHosts = new Set<string>();
+
   public constructor(axios: AxiosInstance, logger: winston.Logger) {
     this.axios = axios;
     this.logger = logger;
@@ -92,6 +99,7 @@ export class Fetcher {
       httpStatus: Object.fromEntries(this.httpStatus),
       hostUserAgentMap: Object.fromEntries(this.hostUserAgentMap),
       cookieJar: this.cookieJar.toJSON(),
+      gotScrapingBypassedHosts: [...this.gotScrapingBypassedHosts],
     };
   };
 
@@ -368,6 +376,11 @@ export class Fetcher {
         throw new BlockedError(url, BlockedReason.media_flow_proxy_auth, response.headers);
       }
 
+      const gotScrapingResponse = await this.fallbackToGotScraping(ctx, url, proxyUrl, requestConfig);
+      if (gotScrapingResponse) {
+        return gotScrapingResponse;
+      }
+
       throw new BlockedError(url, BlockedReason.unknown, response.headers);
     }
 
@@ -497,5 +510,103 @@ export class Fetcher {
       httpStatusCounts[status] = (httpStatusCounts[status] ?? 0) + 1;
       this.httpStatus.set(url.host, httpStatusCounts);
     });
+  }
+
+  private async loadGotScraping(ctx: Context): Promise<GotScraping | undefined> {
+    // got-scraping is ESM-only, load it lazily and only once it is needed
+    this.gotScraping ??= import('got-scraping')
+      .then(mod => mod.gotScraping)
+      .catch((error: unknown) => {
+        this.logger.warn(`Could not load got-scraping: ${error}`, ctx);
+        return undefined;
+      });
+
+    return await this.gotScraping;
+  }
+
+  /**
+   * Some sites answer plain clients with 403 based on the TLS and header fingerprint.
+   * got-scraping retries with a browser-like fingerprint. Hosts it cannot help are skipped for an hour.
+   */
+  private async fallbackToGotScraping(ctx: Context, url: URL, proxyUrl: URL | undefined, requestConfig?: CustomRequestConfig): Promise<AxiosResponse | undefined> {
+    if ((requestConfig?.method ?? 'GET').toUpperCase() !== 'GET' || (requestConfig?.responseType && requestConfig.responseType !== 'text')) {
+      return undefined;
+    }
+
+    // got-scraping only supports http(s) proxies, never go around a configured proxy
+    if (proxyUrl && !['http:', 'https:'].includes(proxyUrl.protocol)) {
+      return undefined;
+    }
+
+    if (await this.gotScrapingFailedHosts.get<true>(url.host)) {
+      return undefined;
+    }
+
+    const gotScraping = await this.loadGotScraping(ctx);
+    if (!gotScraping) {
+      return undefined;
+    }
+
+    this.logger.info(`Retry ${url} with got-scraping`, ctx);
+
+    try {
+      const finalUrl = new URL(url.href);
+      finalUrl.username = '';
+      finalUrl.password = '';
+
+      const cookieString = this.cookieJar.getCookieStringSync(url.href);
+
+      // keep the caller's headers (e.g. Referer) but let got-scraping generate the browser headers
+      const headers: Record<string, string> = {};
+      for (const [key, value] of Object.entries(requestConfig?.headers ?? {})) {
+        if (typeof value === 'string' && key.toLowerCase() !== 'user-agent') {
+          headers[key] = value;
+        }
+      }
+
+      const resp = await gotScraping.get(finalUrl.href, {
+        headers: {
+          ...(url.username && { Authorization: 'Basic ' + Buffer.from(`${url.username}:${url.password}`).toString('base64') }),
+          ...(cookieString && { Cookie: cookieString }),
+          ...headers,
+        },
+        ...(proxyUrl && { proxyUrl: proxyUrl.href }),
+        ...(requestConfig?.maxRedirects === 0 && { followRedirect: false }),
+        ...(requestConfig?.signal instanceof AbortSignal && { signal: requestConfig.signal }),
+        https: { rejectUnauthorized: false },
+        timeout: { request: requestConfig?.timeout ?? this.DEFAULT_TIMEOUT },
+        throwHttpErrors: false,
+      });
+
+      await this.trackHttpStatus(ctx, url, resp.statusCode);
+      this.logger.info(`Got ${resp.statusCode} (${resp.statusMessage}) for ${url} with got-scraping`, ctx);
+
+      if (resp.statusCode >= 200 && resp.statusCode <= 399) {
+        this.gotScrapingBypassedHosts.add(url.host);
+
+        const setCookie = resp.headers['set-cookie'] ?? [];
+        for (const cookie of setCookie) {
+          try {
+            this.cookieJar.setCookieSync(cookie, resp.url);
+          } catch { /* ignore invalid cookies */ }
+        }
+
+        return {
+          status: resp.statusCode,
+          statusText: resp.statusMessage ?? '',
+          headers: resp.headers,
+          data: resp.body,
+          config: { ...requestConfig, headers: new AxiosHeaders(headers), url: finalUrl.href },
+          request: { res: { responseUrl: resp.url } },
+        } as AxiosResponse;
+      }
+    } catch (error) {
+      this.logger.info(`got-scraping failed for ${url}: ${error}`, ctx);
+    }
+
+    this.gotScrapingBypassedHosts.delete(url.host);
+    await this.gotScrapingFailedHosts.set<true>(url.host, true, this.GOT_SCRAPING_FAILURE_TTL);
+
+    return undefined;
   }
 }
