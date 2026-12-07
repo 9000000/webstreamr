@@ -836,7 +836,7 @@ export function landingTemplate(manifest: CustomManifest) {
       ${supportedGroups ? `<details class="supported"><summary>Supported languages, sources &amp; extractors</summary>${supportedGroups}</details>` : ''}
 
       <div class="footer-links">
-        <a href="https://github.com/webstreamr/webstreamr" target="_blank" rel="noopener">Source on GitHub</a>
+        <a href="https://github.com/hjelev/webstreamr" target="_blank" rel="noopener">Source on GitHub</a>
         ${contactHTML}
       </div>
     </aside>
